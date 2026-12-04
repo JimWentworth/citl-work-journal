@@ -51,13 +51,13 @@ def main():
     for d,s in weeks.items():
         page("journal/"+d+".html",title(s),render("\n".join(s.splitlines()[1:])),1)
     recent=list(weeks.items())
-    home='<p class="intro">A professional record of teaching innovation, AI strategy, development and collaboration.</p>'
+    home='<section class="profile"><p class="eyebrow">About me</p><h2>Jim Wentworth</h2><p class="role">Associate Director, AI Strategist · Center for Innovation in Teaching &amp; Learning · University of Illinois Urbana-Champaign</p><p>My work focuses on responsible generative AI integration in higher education, faculty development, instructional innovation, and institutional strategy. I collaborate with colleagues across campus to explore emerging technologies, develop learning resources, and support practical applications in teaching and learning.</p><p>This journal is an evolving record of that work: a place to document progress, reconnect with resources I have created, follow projects over time, and reflect on contributions and outcomes. It is a personal professional record rather than an official university publication or an exhaustive account of my work.</p><div class="profile-links">'+link("projects/index.html","Explore projects")+' · '+link("artifacts/index.html","Find artifacts")+' · '+link("reports/index.html","Generate a report")+'</div></section>'
     if recent:
         d,s=recent[0]
         home+='<section class="latest"><p class="eyebrow">LATEST WEEK · '+d+'</p><h2>'+link("journal/"+d+".html",title(s))+'</h2>'+render("\n".join(s.splitlines()[1:]))+'</section>'
     home+='<h2>Earlier entries</h2>'+''.join('<p>'+link("journal/"+d+".html",title(s))+'</p>' for d,s in recent[1:6])
     home+='<p>'+link("archive/index.html","Browse all years")+'</p>'
-    page("index.html","Journal",home)
+    page("index.html","Professional journal",home)
     years=sorted(set(d[:4] for d in weeks)|{p.stem for p in (ROOT/"archive").glob("????.md")},reverse=True)
     page("archive/index.html","Annual archives","".join('<p>'+link(y+".html",y)+'</p>' for y in years),1)
     for y in years:
@@ -81,15 +81,10 @@ def main():
         dest=link(a["live_url"],"Open artifact") if a.get("live_url") and a.get("url_status")=="verified" else '<span class="meta">Destination not verified</span>'
         cards.append(card(esc(a["title"]),image+'<p class="meta">'+esc(a["collection"])+' · '+esc(a["type"])+'</p><p>'+esc(a.get("description") or "Description pending")+'</p>'+dest,a["collection"]," ".join([a["title"],a["collection"],a.get("description") or ""]+a.get("tags",[]))))
     page("artifacts/index.html","Artifact library",'<p>'+str(len(visible))+' visible records. '+('Local review mode: public-source candidates are not publication approvals.' if args.review else 'Only approved records appear here.')+'</p>'+controls("Collection",[a["collection"] for a in visible])+'<div class="cards">'+''.join(cards)+'</div>',1)
-    reportlinks=[]
-    for y in years:
-        for q in [None,1,2,3,4]:
-            label=y if q is None else y+" Q"+str(q)
-            fname=y+(".html" if q is None else "-q"+str(q)+".html")
-            selected=[d for d in weeks if d.startswith(y) and (q is None or (int(d[5:7])-1)//3+1==q)]
-            n=sum(a["journal_date"] in selected for a in activities)
-            body='<p class="note">Documentation coverage only. Week-ending dates are not necessarily event dates. No audited impact observations are available.</p><div class="cards">'+card("Weekly records","<p class=\"number\">"+str(len(selected))+"</p>")+card("Indexed activities","<p class=\"number\">"+str(n)+"</p>")+'</div><h2>Evidence of reach and impact</h2><p>Not yet available; missing is not zero.</p><h2>Source entries</h2>'+''.join('<p>'+link("../journal/"+d+".html",title(weeks[d]))+'</p>' for d in selected)
-            page("reports/"+fname,label+" report",body,1);reportlinks.append('<p>'+link(fname,label)+'</p>')
-    page("reports/index.html","Reports","<p>Quarterly and annual documentation coverage. Impact metrics await verified observations.</p>"+''.join(reportlinks),1)
+    report_data={"weeks":[{"date":d,"title":title(s)} for d,s in weeks.items()],"projects":projects,"activities":activities,"metrics":[m for m in metrics if m.get("visibility")=="public" and m.get("verification_status")=="verified"]}
+    payload=json.dumps(report_data,ensure_ascii=False).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
+    body='<p>Generate a report from documented journal activity. Select a period, project or category, then print or save the result as PDF.</p><div class="report-controls"><label>Period <select id="period"><option value="all">All recorded weeks</option><option value="year">Calendar year</option><option value="quarter">Calendar quarter</option><option value="custom">Custom dates</option></select></label><label>Year <select id="year">'+''.join('<option>'+esc(y)+'</option>' for y in years)+'</select></label><label>Quarter <select id="quarter">'+''.join('<option value="'+str(q)+'">Q'+str(q)+'</option>' for q in range(1,5))+'</select></label><label>From <input type="date" id="from"></label><label>Through <input type="date" id="through"></label><label>Project <select id="project"><option value="">All projects</option>'+''.join('<option value="'+esc(p["id"])+'">'+esc(p["name"])+'</option>' for p in projects)+'<option value="unclassified">Unclassified activities</option></select></label><label>Category <select id="report-category"><option value="">All categories</option>'+''.join('<option>'+esc(c)+'</option>' for c in sorted({p["category"] for p in projects}))+'</select></label><label>Keyword <input type="search" id="report-keyword" placeholder="Activity or project title"></label><label class="check"><input type="checkbox" id="include-activities" checked> Include activity details</label><button id="generate" type="button">Generate report</button><button id="print-report" type="button">Print / save PDF</button></div><section id="report-result" aria-live="polite"></section><script type="application/json" id="report-data">'+payload+'</script><script src="../report.js" defer></script><noscript>Enable JavaScript to generate a report.</noscript>'
+    shutil.copyfile(ROOT/"v2/report.js",out/"report.js")
+    page("reports/index.html","Generate a report",body,1)
     print(json.dumps({"weeks":len(weeks),"years":len(years),"projects":len(projects),"activities":len(activities),"artifact_candidates":len(artifacts),"visible_artifacts":len(visible),"metric_observations":len(metrics),"html_pages":len(list(out.rglob("*.html")))},indent=2))
 if __name__=="__main__": main()
