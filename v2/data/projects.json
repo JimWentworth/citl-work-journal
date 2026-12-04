@@ -5,37 +5,43 @@
       "id": "learning-brain",
       "name": "The Learning Brain",
       "category": "Research and experimentation",
-      "status": "development"
+      "status": "development",
+      "display": "featured"
     },
     {
       "id": "curriculum-coordination",
       "name": "CITL curriculum coordination",
       "category": "Institutional initiatives",
-      "status": "planning"
+      "status": "planning",
+      "display": "featured"
     },
     {
       "id": "campus-ai-infrastructure",
       "name": "Campus AI infrastructure",
       "category": "Institutional initiatives",
-      "status": "exploration"
+      "status": "exploration",
+      "display": "standard"
     },
     {
       "id": "summer-ai-studio",
       "name": "Summer AI Studio",
       "category": "Faculty development",
-      "status": "ongoing"
+      "status": "ongoing",
+      "display": "featured"
     },
     {
       "id": "ai-fluency",
       "name": "AI Fluency Certificate",
       "category": "AI fluency and literacy",
-      "status": "ongoing"
+      "status": "ongoing",
+      "display": "featured"
     },
     {
       "id": "professional-journal",
       "name": "Professional weekly journal",
       "category": "Professional documentation",
-      "status": "development"
+      "status": "development",
+      "display": "standard"
     }
   ]
 }
