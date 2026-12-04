@@ -2,7 +2,7 @@
 No login, credentials, interaction, external origins or downloads.
 HTTP success and screenshot are evidence of page reachability, not functional validation.
 """
-import asyncio, hashlib, json
+import asyncio, hashlib, json, os
 from pathlib import Path
 from urllib.parse import urlsplit
 from playwright.async_api import async_playwright
@@ -16,18 +16,23 @@ paths=[
 "Models/model_taxonomy7.html","Models/genai-model-taxonomy.html",
 "Prompting/prompt-patterns-flipcards.html","Training/glossary.html"]
 records=json.loads((ROOT/"v2/data/artifacts.json").read_text())["artifacts"]
-selected=[a for a in records if a["id"] in {"genai:"+p for p in paths}]
-assert len(selected)==len(paths)
+selected=[a for a in records if a.get("visibility") in {"public-source-unreviewed","public"} and a.get("display")!="hidden"]
+assert len({a["id"] for a in selected})==len(selected)
 output=ROOT/"v2-captures"; output.mkdir(exist_ok=True)
 def allowed(url):
     u=urlsplit(url)
-    return u.scheme=="https" and u.netloc=="jimwentworth.github.io" and u.path.startswith("/GenAI/")
+    return u.scheme=="https" and u.netloc=="jimwentworth.github.io" and any(u.path.startswith("/"+r+"/") for r in ("GenAI","AI-Fluency","CITL"))
 async def run():
-    results={}
+    manifest=output/"results.json"
+    results=json.loads(manifest.read_text()) if manifest.exists() else {}
     async with async_playwright() as p:
         browser=await p.chromium.launch()
         for a in selected:
             url=a["candidate_url"]; key=hashlib.sha256(a["id"].encode()).hexdigest()[:16]
+            previous=results.get(a["id"],{})
+            if previous.get("url")==url and previous.get("thumbnail")==key+".jpg" and (output/(key+".jpg")).is_file():
+                print(a["id"],"cached",flush=True)
+                continue
             row={"status":"unreachable","url":url,"thumbnail":None}
             context=await browser.new_context(viewport={"width":1280,"height":720},device_scale_factor=1,accept_downloads=False,service_workers="block")
             async def route(r):
@@ -56,7 +61,9 @@ async def run():
                 await context.close()
             results[a["id"]]=row
             print(a["id"],row["status"],bool(row["thumbnail"]),flush=True)
+            manifest.write_text(json.dumps(results,indent=2)+"\n")
         await browser.close()
+    results={a["id"]:results[a["id"]] for a in selected if a["id"] in results}
     (output/"results.json").write_text(json.dumps(results,indent=2)+"\n")
     print("Captured",sum(bool(r["thumbnail"]) for r in results.values()),"of",len(results))
 asyncio.run(run())
