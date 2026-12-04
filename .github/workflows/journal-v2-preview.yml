@@ -14,7 +14,7 @@ jobs:
   preview:
     if: github.ref == 'refs/heads/knowledge-repository-v2'
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,7 +39,13 @@ jobs:
         run: |
           python -m pip install playwright==1.52.0
           python -m playwright install --with-deps chromium
-      - name: Capture representative public artifacts
+      - name: Restore cached thumbnails
+        uses: actions/cache@v4
+        with:
+          path: v2-captures
+          key: journal-thumbnails-v2-${{ github.sha }}
+          restore-keys: journal-thumbnails-v2-
+      - name: Capture public gallery artifacts
         run: python v2/capture.py
       - name: Build and validate public-source candidate review
         run: |
