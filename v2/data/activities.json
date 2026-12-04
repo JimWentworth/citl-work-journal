@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "activities": [
+    {
+      "id": "2026-12-04-1",
+      "journal_date": "2026-12-04",
+      "section": "The Learning Brain — Development",
+      "project_id": "learning-brain",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "2026-12-04-2",
+      "journal_date": "2026-12-04",
+      "section": "CITL workshop coordination — Exploration and design",
+      "project_id": "curriculum-coordination",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "2026-12-04-3",
+      "journal_date": "2026-12-04",
+      "section": "AI faculty development communications — Submitted for review",
+      "project_id": null,
+      "classification_status": "unclassified"
+    },
+    {
+      "id": "2026-12-04-4",
+      "journal_date": "2026-12-04",
+      "section": "Speech and Hearing Science — Presentation prepared",
+      "project_id": null,
+      "classification_status": "unclassified"
+    },
+    {
+      "id": "2026-12-04-5",
+      "journal_date": "2026-12-04",
+      "section": "Professional documentation — Created and tested",
+      "project_id": "professional-journal",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "2026-12-04-6",
+      "journal_date": "2026-12-04",
+      "section": "Uni High AI Day — Collaboration",
+      "project_id": null,
+      "classification_status": "unclassified"
+    },
+    {
+      "id": "2026-12-04-7",
+      "journal_date": "2026-12-04",
+      "section": "Campus AI infrastructure — AI Gateways and Agentic AI",
+      "project_id": "campus-ai-infrastructure",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "2026-12-04-8",
+      "journal_date": "2026-12-04",
+      "section": "CITL curriculum coordination and AI integration",
+      "project_id": "curriculum-coordination",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "2026-11-20-1",
+      "journal_date": "2026-11-20",
+      "section": "CITL AI initiatives retrospective — November 13",
+      "project_id": null,
+      "classification_status": "unclassified"
+    },
+    {
+      "id": "2026-11-20-2",
+      "journal_date": "2026-11-20",
+      "section": "AI Fluency module visual identity — November 13–14",
+      "project_id": "ai-fluency",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "2026-11-20-3",
+      "journal_date": "2026-11-20",
+      "section": "Asian American Studies workshop — November 16",
+      "project_id": null,
+      "classification_status": "unclassified"
+    },
+    {
+      "id": "2026-11-20-4",
+      "journal_date": "2026-11-20",
+      "section": "Speech and Hearing Science workshop — Initial planning",
+      "project_id": null,
+      "classification_status": "unclassified"
+    },
+    {
+      "id": "2026-11-20-5",
+      "journal_date": "2026-11-20",
+      "section": "The Learning Brain — November 19",
+      "project_id": "learning-brain",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "2026-11-13-1",
+      "journal_date": "2026-11-13",
+      "section": "November 9 assessment workshop — Delivered",
+      "project_id": "summer-ai-studio",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "2026-11-13-2",
+      "journal_date": "2026-11-13",
+      "section": "Framework alignment — Preparation",
+      "project_id": "ai-fluency",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "2026-11-13-3",
+      "journal_date": "2026-11-13",
+      "section": "Module and badge development",
+      "project_id": "ai-fluency",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "2026-11-13-4",
+      "journal_date": "2026-11-13",
+      "section": "Flexible faculty development pathways — Design",
+      "project_id": null,
+      "classification_status": "unclassified"
+    },
+    {
+      "id": "2026-11-13-5",
+      "journal_date": "2026-11-13",
+      "section": "Learning science media — Exploration",
+      "project_id": "learning-brain",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "2026-11-06-1",
+      "journal_date": "2026-11-06",
+      "section": "Assessment workshop and project library — Preparation",
+      "project_id": "summer-ai-studio",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "2026-11-06-2",
+      "journal_date": "2026-11-06",
+      "section": "CITL AI Weekly — Prototype",
+      "project_id": null,
+      "classification_status": "unclassified"
+    },
+    {
+      "id": "2026-11-06-3",
+      "journal_date": "2026-11-06",
+      "section": "AI Horizons — November 5",
+      "project_id": null,
+      "classification_status": "unclassified"
+    },
+    {
+      "id": "2026-11-06-4",
+      "journal_date": "2026-11-06",
+      "section": "AI tool-selection graphic — Concept development",
+      "project_id": null,
+      "classification_status": "unclassified"
+    },
+    {
+      "id": "2026-11-06-5",
+      "journal_date": "2026-11-06",
+      "section": "Assessment activity prototypes — Development",
+      "project_id": null,
+      "classification_status": "unclassified"
+    }
+  ]
+}
