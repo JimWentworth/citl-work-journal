@@ -155,7 +155,9 @@ def main():
         record["url"]="../"+record["url"] if not record["url"].startswith("artifacts/") else record["url"].removeprefix("artifacts/")
     payload=json.dumps(index,ensure_ascii=False).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
     search_box=search_box.split('<script type="application/json" id="global-data">',1)[0]+'<script type="application/json" id="global-data">'+payload+'</script><script src="../global-search.js" defer></script>'
-    page("artifacts/index.html","Artifact library",search_box+'<div id="journal-default">'+artifact_body+'</div>',1)
+    shutil.copyfile(ROOT/"v2/curation.js",out/"curation.js")
+    shutil.copyfile(ROOT/"v2/curation.css",out/"curation.css")
+    page("artifacts/index.html","Artifact library",search_box+'<div id="journal-default">'+artifact_body+'</div><link rel="stylesheet" href="../curation.css"><script src="../curation.js" defer></script>',1)
     page("index.html","Professional journal",home)
     report_data={"weeks":[{"date":d,"title":title(s)} for d,s in weeks.items()],"projects":projects,"activities":activities,"metrics":[m for m in metrics if m.get("visibility")=="public" and m.get("verification_status")=="verified"]}
     payload=json.dumps(report_data,ensure_ascii=False).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
