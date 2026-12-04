@@ -13,7 +13,7 @@ permissions:
 jobs:
   preview:
     if: github.ref == 'refs/heads/knowledge-repository-v2'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -28,6 +28,13 @@ jobs:
         run: |
           python v2/build.py --output v2-preview
           python v2/validate.py v2-preview
+      - name: Upload approved-only preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: journal-v2-preview
+          path: v2-preview/
+          retention-days: 14
+          if-no-files-found: error
       - name: Install isolated browser for screenshot pilot
         run: |
           python -m pip install playwright==1.52.0
@@ -38,13 +45,6 @@ jobs:
         run: |
           python v2/build.py --review --output v2-review
           python v2/validate.py v2-review
-      - name: Upload approved-only preview
-        uses: actions/upload-artifact@v4
-        with:
-          name: journal-v2-preview
-          path: v2-preview/
-          retention-days: 14
-          if-no-files-found: error
       - name: Upload candidate review
         uses: actions/upload-artifact@v4
         with:
