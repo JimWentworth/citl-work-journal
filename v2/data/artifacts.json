@@ -6515,6 +6515,118 @@
       "visibility": "public",
       "group_id": "citl:Website",
       "display": "standard"
+    },
+    {
+      "id": "docs:1xuTYwJ6oEjuocUBs1rKsh5kg-JgHrBMh0BlEfDBjbhI",
+      "project_id": null,
+      "title": "CITL Prompt Examples",
+      "type": "Prompt collection",
+      "collection": "Prompt collections",
+      "description": "Six comparative exercises exploring framing, language variance, hallucinations, false confidence, word choice and reasoning.",
+      "tags": [
+        "prompting",
+        "AI literacy",
+        "workshop"
+      ],
+      "source": {
+        "platform": "Google Docs",
+        "date_basis": "document creation date"
+      },
+      "created_date": "2026-02-16",
+      "candidate_url": "https://docs.google.com/document/d/1xuTYwJ6oEjuocUBs1rKsh5kg-JgHrBMh0BlEfDBjbhI/edit",
+      "live_url": "https://docs.google.com/document/d/1xuTYwJ6oEjuocUBs1rKsh5kg-JgHrBMh0BlEfDBjbhI/edit",
+      "url_status": "verified",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "prompt-collections",
+      "display": "standard",
+      "verification_basis": "Drive anyone-reader permission checked 2026-12-04",
+      "preview_type": "text"
+    },
+    {
+      "id": "docs:1CMw7TLlG3QNUXa1vMNWMEeTKXa2S4ZJFCibJy6D7uLc",
+      "project_id": null,
+      "title": "Extended GenAI Prompt Examples",
+      "type": "Prompt collection",
+      "collection": "Prompt collections",
+      "description": "Eight instructional categories including hallucinations, temperature, information retrieval, context windows, few-shot learning and common failures.",
+      "tags": [
+        "prompting",
+        "RAG",
+        "AI literacy"
+      ],
+      "source": {
+        "platform": "Google Docs",
+        "date_basis": "document creation date"
+      },
+      "created_date": "2026-02-12",
+      "candidate_url": "https://docs.google.com/document/d/1CMw7TLlG3QNUXa1vMNWMEeTKXa2S4ZJFCibJy6D7uLc/edit",
+      "live_url": "https://docs.google.com/document/d/1CMw7TLlG3QNUXa1vMNWMEeTKXa2S4ZJFCibJy6D7uLc/edit",
+      "url_status": "verified",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "prompt-collections",
+      "display": "standard",
+      "verification_basis": "Drive anyone-reader permission checked 2026-12-04",
+      "preview_type": "text"
+    },
+    {
+      "id": "docs:13QSor9Mpe-q_505uGFoHbeVJDLjd2o8GZe4_dY4Cy8Y",
+      "project_id": null,
+      "title": "GenAI Jeopardy — Quick Guide",
+      "type": "Facilitation guide",
+      "collection": "Facilitation guides",
+      "description": "Instructions for a collaborative 40-minute faculty AI kickoff activity.",
+      "tags": [
+        "faculty development",
+        "workshop",
+        "AI literacy"
+      ],
+      "source": {
+        "platform": "Google Docs",
+        "date_basis": "document creation date"
+      },
+      "created_date": "2026-06-15",
+      "candidate_url": "https://docs.google.com/document/d/13QSor9Mpe-q_505uGFoHbeVJDLjd2o8GZe4_dY4Cy8Y/edit",
+      "live_url": "https://docs.google.com/document/d/13QSor9Mpe-q_505uGFoHbeVJDLjd2o8GZe4_dY4Cy8Y/edit",
+      "url_status": "verified",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "facilitation-guides",
+      "display": "standard",
+      "verification_basis": "Drive anyone-reader permission checked 2026-12-04",
+      "preview_type": "text"
+    },
+    {
+      "id": "link:ai-fluency-certificate",
+      "project_id": "ai-fluency",
+      "title": "Generative AI Fluency Certificate — Canvas",
+      "type": "Learning program",
+      "collection": "Learning programs",
+      "description": "Certificate enrollment and learning resources in Canvas; university access may be required.",
+      "tags": [
+        "AI literacy",
+        "certificate",
+        "Canvas"
+      ],
+      "source": {
+        "platform": "Canvas",
+        "date_basis": null
+      },
+      "created_date": null,
+      "candidate_url": "https://go.illinois.edu/ai-fluency",
+      "live_url": "https://go.illinois.edu/ai-fluency",
+      "url_status": "verified",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-programs",
+      "display": "standard",
+      "verification_basis": "Canvas redirect verified 2026-12-04",
+      "preview_type": "text"
     }
   ],
   "sources": [
