@@ -78,11 +78,21 @@ def main():
     if args.review: visible += [a for a in artifacts if a.get("visibility")=="public-source-unreviewed"]
     import hashlib
     def artifact_anchor(a): return "artifact-"+hashlib.sha256(a["id"].encode()).hexdigest()[:16]
+    capture_dir=ROOT/"v2-captures"
+    captures=json.loads((capture_dir/"results.json").read_text()) if args.review and (capture_dir/"results.json").exists() else {}
     cards=[]
     for a in visible:
         image='<div class="placeholder">Preview not captured</div>'
         # Do not load remote thumbnails or expose unverified destinations.
         dest=link(a["live_url"],"Open artifact") if a.get("live_url") and a.get("url_status")=="verified" else '<span class="meta">Destination not verified</span>'
+        capture=captures.get(a["id"],{})
+        name=capture.get("thumbnail")
+        if args.review and capture.get("status")=="reachable" and name and re.fullmatch(r"[a-f0-9]{16}\.jpg",name) and (capture_dir/name).is_file():
+            (out/"thumbnails").mkdir(exist_ok=True)
+            shutil.copyfile(capture_dir/name,out/"thumbnails"/name)
+            image='<img class="artifact-preview" loading="lazy" src="../thumbnails/'+esc(name)+'" alt="'+esc(a["title"])+' screenshot">'
+            if capture.get("url")==a.get("candidate_url"):
+                dest=link(capture["url"],"Open reachable page")+'<p class="meta">Screenshot pilot; functionality and publication approval pending.</p>'
         cards.append(card(esc(a["title"]),image+'<p class="meta">'+esc(a["collection"])+' · '+esc(a["type"])+'</p><p>'+esc(a.get("description") or "Description pending")+'</p>'+dest,a["collection"]," ".join([a["title"],a["collection"],a.get("description") or ""]+a.get("tags",[]))).replace('<article class="item"','<article id="'+artifact_anchor(a)+'" class="item"',1))
     page("artifacts/index.html","Artifact library",'<p>'+str(len(visible))+' visible records. '+('Local review mode: public-source candidates are not publication approvals.' if args.review else 'Only approved records appear here.')+'</p>'+controls("Collection",[a["collection"] for a in visible])+'<div class="cards">'+''.join(cards)+'</div>',1)
     # Build a self-contained search index (works when opened from a ZIP).
