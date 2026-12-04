@@ -49,17 +49,146 @@
       "kind": "collection",
       "basis": "Shared tool resource directory",
       "classification_status": "provisional"
+    },
+    {
+      "id": "ai-fluency:Canvas Embeds",
+      "name": "AI-Fluency · Canvas Embeds",
+      "kind": "collection",
+      "classification_status": "provisional",
+      "basis": "Original gallery category"
+    },
+    {
+      "id": "ai-fluency:Certificate",
+      "name": "AI-Fluency · Certificate",
+      "kind": "collection",
+      "classification_status": "provisional",
+      "basis": "Original gallery category"
+    },
+    {
+      "id": "ai-fluency:Main",
+      "name": "AI-Fluency · Main",
+      "kind": "collection",
+      "classification_status": "provisional",
+      "basis": "Original gallery category"
+    },
+    {
+      "id": "ai-fluency:Rag Docs",
+      "name": "AI-Fluency · Rag Docs",
+      "kind": "collection",
+      "classification_status": "provisional",
+      "basis": "Original gallery category"
+    },
+    {
+      "id": "ai-fluency:Tools",
+      "name": "AI-Fluency · Tools",
+      "kind": "collection",
+      "classification_status": "provisional",
+      "basis": "Original gallery category"
+    },
+    {
+      "id": "ai-fluency:Tutorials",
+      "name": "AI-Fluency · Tutorials",
+      "kind": "collection",
+      "classification_status": "provisional",
+      "basis": "Original gallery category"
+    },
+    {
+      "id": "ai-fluency:Workshops",
+      "name": "AI-Fluency · Workshops",
+      "kind": "collection",
+      "classification_status": "provisional",
+      "basis": "Original gallery category"
+    },
+    {
+      "id": "citl:Ai-Fluency",
+      "name": "CITL · Ai-Fluency",
+      "kind": "collection",
+      "classification_status": "provisional",
+      "basis": "Original gallery category"
+    },
+    {
+      "id": "citl:Customizing Output Feb24",
+      "name": "CITL · Customizing Output Feb24",
+      "kind": "collection",
+      "classification_status": "provisional",
+      "basis": "Original gallery category"
+    },
+    {
+      "id": "citl:Hands-On-Intro",
+      "name": "CITL · Hands-On-Intro",
+      "kind": "collection",
+      "classification_status": "provisional",
+      "basis": "Original gallery category"
+    },
+    {
+      "id": "citl:Main",
+      "name": "CITL · Main",
+      "kind": "collection",
+      "classification_status": "provisional",
+      "basis": "Original gallery category"
+    },
+    {
+      "id": "citl:Studio",
+      "name": "CITL · Studio",
+      "kind": "collection",
+      "classification_status": "provisional",
+      "basis": "Original gallery category"
+    },
+    {
+      "id": "citl:Website",
+      "name": "CITL · Website",
+      "kind": "collection",
+      "classification_status": "provisional",
+      "basis": "Original gallery category"
     }
   ],
   "possible_version_families": [
     {
+      "title": "ai for faculty course design - university of illinois",
+      "artifact_ids": [
+        "genai:Course-Design/Faculty_AI_Course_Design_Library.html",
+        "ai-fluency:Tutorials/Faculty_AI_Course_Design_Library.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; comparison pending"
+    },
+    {
       "title": "ai fluency certificate faq",
       "artifact_ids": [
         "genai:Demos/FAQs.html",
-        "genai:Demos/faq.html"
+        "genai:Demos/faq.html",
+        "ai-fluency:canvas_embeds/certification_faqs.html",
+        "ai-fluency:cert_faqs.html"
       ],
       "status": "possible-related-version",
-      "basis": "Matching normalized title; equivalence and version order not verified"
+      "basis": "Matching normalized title; comparison pending"
+    },
+    {
+      "title": "ai-supported individualized pathways for neurodiverse learners | illinois",
+      "artifact_ids": [
+        "genai:Demos/ind_learning.html",
+        "ai-fluency:Tutorials/Indy_learn.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; comparison pending"
+    },
+    {
+      "title": "mechanics",
+      "artifact_ids": [
+        "genai:Demos/mechanics.html",
+        "ai-fluency:mechanics.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; comparison pending"
+    },
+    {
+      "title": "module 2: collaborative iteration - copilot multi-stakeholder refiner",
+      "artifact_ids": [
+        "genai:Demos/copilot_draft.html",
+        "ai-fluency:Tutorials/Copilot_stepbystep.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; comparison pending"
     },
     {
       "title": "qm proposal - weighted scoring sheet (0-10 scale)",
@@ -68,7 +197,7 @@
         "genai:Demos/qm_proposal_rubric.html"
       ],
       "status": "possible-related-version",
-      "basis": "Matching normalized title; equivalence and version order not verified"
+      "basis": "Matching normalized title; comparison pending"
     },
     {
       "title": "ai collaboration: three-way division of labor",
@@ -77,16 +206,37 @@
         "genai:H5P-Library/activity2.1.html"
       ],
       "status": "possible-related-version",
-      "basis": "Matching normalized title; equivalence and version order not verified"
+      "basis": "Matching normalized title; comparison pending"
+    },
+    {
+      "title": "choosing the right level of customization",
+      "artifact_ids": [
+        "genai:H5P-Library/customize.html",
+        "ai-fluency:Tutorials/customization.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; comparison pending"
+    },
+    {
+      "title": "temperature & creativity (standalone canvas activity)",
+      "artifact_ids": [
+        "genai:H5P-Library/temp.html",
+        "ai-fluency:canvas_embeds/temperature.html",
+        "ai-fluency:temp.html",
+        "citl:Hands-on-intro/temp.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; comparison pending"
     },
     {
       "title": "ai model explorer",
       "artifact_ids": [
         "genai:LLMs/llm_explorer.html",
-        "genai:Models/AI_model_explorer.html"
+        "genai:Models/AI_model_explorer.html",
+        "ai-fluency:canvas_embeds/llm_explorer.html"
       ],
       "status": "possible-related-version",
-      "basis": "Matching normalized title; equivalence and version order not verified"
+      "basis": "Matching normalized title; comparison pending"
     },
     {
       "title": "ai models - flip cards (accessible)",
@@ -95,7 +245,7 @@
         "genai:Models/model_flipcards.html"
       ],
       "status": "possible-related-version",
-      "basis": "Matching normalized title; equivalence and version order not verified"
+      "basis": "Matching normalized title; comparison pending"
     },
     {
       "title": "ai models: four lenses for a clear taxonomy",
@@ -104,7 +254,7 @@
         "genai:Models/model_taxonomy.html"
       ],
       "status": "possible-related-version",
-      "basis": "Matching normalized title; equivalence and version order not verified"
+      "basis": "Matching normalized title; comparison pending"
     },
     {
       "title": "beginner bias-testing scripts for llms",
@@ -113,7 +263,98 @@
         "genai:Prompting/beginner_bias_testing_scripts.html"
       ],
       "status": "possible-related-version",
-      "basis": "Matching normalized title; equivalence and version order not verified"
+      "basis": "Matching normalized title; comparison pending"
+    },
+    {
+      "title": "problem-solving patterns - minimal uiuc app",
+      "artifact_ids": [
+        "genai:Prompting/problem-solving-patterns-UIUC-standalone-single-select.html",
+        "ai-fluency:Tutorials/problem-solving-patterns-UIUC-standalone-show-all.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; comparison pending"
+    },
+    {
+      "title": "ai terms - university of illinois",
+      "artifact_ids": [
+        "ai-fluency:AI_Tools_and_Terms.html",
+        "citl:AI_Tools_and_Terms.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; comparison pending"
+    },
+    {
+      "title": "expanding cognitive bandwidth without outsourcing judgment",
+      "artifact_ids": [
+        "ai-fluency:Tutorials/cognitive_case_studies.html",
+        "ai-fluency:Workshops/page4.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; comparison pending"
+    },
+    {
+      "title": "illinois ai tool picker",
+      "artifact_ids": [
+        "ai-fluency:Tutorials/tool_decision2.html",
+        "ai-fluency:Tutorials/tool_choice.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; comparison pending"
+    },
+    {
+      "title": "using chatgpt voice mode in higher education",
+      "artifact_ids": [
+        "ai-fluency:Tutorials/chat.html",
+        "ai-fluency:Tutorials/chat2.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; comparison pending"
+    },
+    {
+      "title": "workshop feedback",
+      "artifact_ids": [
+        "ai-fluency:Workshops/feb16/feedback.html",
+        "citl:Hands-on-intro/feedback.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; comparison pending"
+    },
+    {
+      "title": "notebooklm module",
+      "artifact_ids": [
+        "citl:ai-fluency/notebooklm.html",
+        "citl:ai-fluency/inline_css_template.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; comparison pending"
+    },
+    {
+      "title": "hands-on introduction to generative ai - temperature & creativity",
+      "artifact_ids": [
+        "citl:Hands-on-intro/temperature3.html",
+        "citl:Hands-on-intro/temperature.html",
+        "citl:Hands-on-intro/temperature2.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; comparison pending"
+    },
+    {
+      "title": "hands-on introduction to generative ai - tools & context windows",
+      "artifact_ids": [
+        "citl:Hands-on-intro/page6_comparison_matrix.html",
+        "citl:Hands-on-intro/matrix.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; comparison pending"
+    },
+    {
+      "title": "hands-on introduction to generative ai - workshop overview",
+      "artifact_ids": [
+        "citl:Hands-on-intro/index_old.html",
+        "citl:Hands-on-intro/index2.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; comparison pending"
     }
   ],
   "notes": "Groups are navigational collections, not confirmed projects. Same title is a review signal, not proof of duplication. All files retained."
