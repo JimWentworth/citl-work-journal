@@ -111,17 +111,17 @@ def main():
             shutil.copyfile(capture_dir/name,out/"thumbnails"/name)
             image='<img class="artifact-preview" loading="lazy" src="../thumbnails/'+esc(name)+'" alt="'+esc(a["title"])+' screenshot">'
             if capture.get("url")==a.get("candidate_url"):
-                dest=link(capture["url"],"Open artifact")+'<p class="meta">'+("Screenshot pilot; functionality and publication approval pending." if args.review else "Captured public page; functionality not independently verified.")+'</p>'
+                dest=link(capture["url"],"Open artifact")+'<p class="meta">'+("Screenshot pilot; functionality and publication approval pending." if args.review else " ")+'</p>'
         gid=a.get("group_id") or "ungrouped"
         groupname=groups.get(gid,{}).get("name","Unclassified artifacts")
         flag='<p class="meta">Possible related version — comparison pending</p>' if a["id"] in possible_versions else ""
-        cards_by_group.setdefault(gid,[]).append(card(esc(a["title"]),image+flag+'<p class="meta">'+esc(a["collection"])+' · '+esc(a["type"])+'</p><p>'+esc(a.get("description") or "Description pending")+'</p>'+dest,groupname," ".join([a["title"],groupname,a["collection"],a.get("description") or ""]+a.get("tags",[]))).replace('<article class="item"','<article id="'+artifact_anchor(a)+'" data-display="'+esc(a.get("display","standard"))+'" class="item"',1))
+        cards_by_group.setdefault(gid,[]).append(card(esc(a["title"]),image+flag+'<p class="meta">'+esc(a["collection"])+' · '+esc(a["type"])+'</p>'+('<p>'+esc(a["description"])+'</p>' if a.get("description") else "")+dest,groupname," ".join([a["title"],groupname,a["collection"],a.get("description") or ""]+a.get("tags",[]))).replace('<article class="item"','<article id="'+artifact_anchor(a)+'" data-display="'+esc(a.get("display","standard"))+'" class="item"',1))
     group_sections=[]
     for gid,groupcards in sorted(cards_by_group.items(),key=lambda item:(item[0]=="ungrouped",groups.get(item[0],{}).get("name","Unclassified artifacts"))):
         groupname=groups.get(gid,{}).get("name","Unclassified artifacts")
-        group_sections.append('<details class="artifact-group" open><summary>'+esc(groupname)+' <span class="meta">· '+str(len(groupcards))+' records</span></summary><div class="cards">'+''.join(groupcards)+'</div></details>')
+        group_sections.append('<details class="artifact-group"><summary>'+esc(groupname)+' <span class="meta">· '+str(len(groupcards))+' records</span></summary><div class="cards">'+''.join(groupcards)+'</div></details>')
     names=[groups.get(gid,{}).get("name","Unclassified artifacts") for gid in cards_by_group]
-    artifact_body='<p>'+str(len(visible))+' visible records. '+('Local review mode: public-source candidates are not publication approvals. Collections and possible versions are provisional.' if args.review else 'Only approved records appear here.')+'</p>'+controls("Collection",names)+'<div class="group-actions"><button type="button" id="expand-groups">Expand all</button><button type="button" id="collapse-groups">Collapse all</button></div>'+''.join(group_sections)
+    artifact_body='<p>'+str(len(visible))+' visible records. '+('Local review mode: public-source candidates are not publication approvals. Collections and possible versions are provisional.' if args.review else 'Public-source resources. Page reachability checked; functionality and version comparisons remain under review.')+'</p>'+controls("Collection",names)+'<div class="group-actions"><button type="button" id="expand-groups">Expand all</button><button type="button" id="collapse-groups">Collapse all</button></div>'+''.join(group_sections)
     # Build a self-contained search index (works when opened from a ZIP).
     from html.parser import HTMLParser
     class Plain(HTMLParser):
