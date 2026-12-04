@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "projects": [
+    {
+      "id": "learning-brain",
+      "name": "The Learning Brain",
+      "category": "Research and experimentation",
+      "status": "development"
+    },
+    {
+      "id": "curriculum-coordination",
+      "name": "CITL curriculum coordination",
+      "category": "Institutional initiatives",
+      "status": "planning"
+    },
+    {
+      "id": "campus-ai-infrastructure",
+      "name": "Campus AI infrastructure",
+      "category": "Institutional initiatives",
+      "status": "exploration"
+    },
+    {
+      "id": "summer-ai-studio",
+      "name": "Summer AI Studio",
+      "category": "Faculty development",
+      "status": "ongoing"
+    },
+    {
+      "id": "ai-fluency",
+      "name": "AI Fluency Certificate",
+      "category": "AI fluency and literacy",
+      "status": "ongoing"
+    },
+    {
+      "id": "professional-journal",
+      "name": "Professional weekly journal",
+      "category": "Professional documentation",
+      "status": "development"
+    }
+  ]
+}
