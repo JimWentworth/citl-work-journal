@@ -101,7 +101,7 @@ def main():
     possible_versions={aid for family in grouping["possible_version_families"] for aid in family["artifact_ids"]}
     cards_by_group={}
     for a in visible:
-        image='<div class="placeholder">Preview not captured</div>'
+        image='<div class="placeholder">'+esc(a["type"] if a.get("preview_type")=="text" else "Preview not captured")+'</div>'
         # Do not load remote thumbnails or expose unverified destinations.
         dest=link(a["live_url"],"Open artifact") if a.get("live_url") and a.get("url_status")=="verified" else '<span class="meta">Destination not verified</span>'
         capture=captures.get(a["id"],{})
@@ -147,7 +147,7 @@ def main():
     for p in projects:
         index.append({"type":"Project","title":p["name"],"year":None,"projects":[p["id"]],"text":p["category"]+" · "+p["status"],"url":"projects/"+p["id"]+".html"})
     for a in visible:
-        index.append({"type":"Artifact","title":a["title"],"year":None,"projects":[a["project_id"]] if a.get("project_id") else [],"text":" · ".join([a["collection"],a.get("description") or "Description pending"]+a.get("tags",[])),"url":"artifacts/index.html#"+artifact_anchor(a)})
+        index.append({"type":"Artifact","title":a["title"],"year":a["created_date"][:4] if a.get("created_date") else None,"projects":[a["project_id"]] if a.get("project_id") else [],"text":" · ".join([a["collection"],a.get("description") or "Description pending"]+a.get("tags",[])),"url":"artifacts/index.html#"+artifact_anchor(a)})
     payload=json.dumps(index,ensure_ascii=False).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
     search_box='<section class="global-search" aria-labelledby="explore-title"><h2 id="explore-title">Explore my work</h2><label>Search across the repository<input type="search" id="global-query" placeholder="Activities, projects, topics and artifacts"></label><div class="global-filters"><label>Year<select id="global-year"><option value="">All years</option>'+''.join('<option>'+esc(y)+'</option>' for y in years)+'</select></label><label>Project<select id="global-project"><option value="">All projects</option>'+''.join('<option value="'+esc(p["id"])+'">'+esc(p["name"])+'</option>' for p in projects)+'</select></label><label>Content<select id="global-type"><option value="">Everything</option>'+''.join('<option>'+t+'</option>' for t in ["Journal","Project","Artifact","Archive"])+'</select></label><button type="button" id="global-reset">Clear filters</button></div><p class="meta">Dates and project associations are shown only when recorded; unknown values are excluded by corresponding filters.</p></section><section id="global-results" hidden aria-live="polite"><h2>Search results</h2><p id="global-count"></p><div id="global-items"></div><button type="button" id="global-more" hidden>Show more</button></section><script type="application/json" id="global-data">'+payload+'</script><script src="global-search.js" defer></script>'
     shutil.copyfile(ROOT/"v2/global-search.js",out/"global-search.js")
