@@ -1,4 +1,4 @@
-# CITL Work Journal
+# CITL Weekly Journal
 
 A public professional portfolio and chronological archive. The site uses GitHub Pages and Jekyll. Weekly entries are stored in journal/YYYY-MM-DD.md.
 
