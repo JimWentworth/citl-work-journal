@@ -28,7 +28,11 @@ def main():
     for rows in (projects,activities,artifacts,metrics):
         ids=[r["id"] for r in rows]
         assert len(ids)==len(set(ids)), "Duplicate ID"
+    states={"featured","standard","archived","hidden"}
+    assert all(x.get("display","standard") in states for x in projects+artifacts), "Invalid display state"
     pids={p["id"] for p in projects}
+    projects=[p for p in projects if p.get("display")!="hidden"]
+    activities=[a for a in activities if a.get("project_id") is None or a["project_id"] in {p["id"] for p in projects}]
     for r in activities+artifacts+metrics:
         assert r.get("project_id") is None or r["project_id"] in pids, "Invalid project reference"
     weeks={p.stem:read(p) for p in sorted((ROOT/"journal").glob("????-??-??.md"),reverse=True)}
@@ -45,7 +49,7 @@ def main():
         p=out/path; p.parent.mkdir(parents=True,exist_ok=True)
         p.write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(heading)+' | Professional knowledge repository</title><link rel="stylesheet" href="'+prefix+'site.css"></head><body><header><div class="shell"><p class="eyebrow">AI STRATEGIST · DEVELOPMENT PREVIEW</p><a class="brand" href="'+prefix+'index.html">Weekly Journal</a><nav aria-label="Main navigation">'+nav+'</nav></div></header><main class="shell"><h1>'+esc(heading)+'</h1>'+body+'</main><footer class="shell">Personal professional record · Development preview · Not an official university publication</footer><script src="'+prefix+'search.js"></script></body></html>',encoding="utf-8")
     def controls(label,options):
-        return '<div class="filters"><label>Search <input type="search" id="query" placeholder="Search titles and descriptions"></label><label>'+esc(label)+' <select id="category"><option value="">All</option>'+''.join('<option>'+esc(o)+'</option>' for o in sorted(set(options)))+'</select></label><p id="count" aria-live="polite"></p></div>'
+        return '<div class="filters"><label>Search <input type="search" id="query" placeholder="Search titles and descriptions"></label><label>'+esc(label)+' <select id="category"><option value="">All</option>'+''.join('<option>'+esc(o)+'</option>' for o in sorted(set(options)))+'</select></label><p id="count" aria-live="polite"></p><label class="archive-toggle"><input type="checkbox" id="show-archived"> Include archived</label></div>'
     def card(heading,body,category="",search=""):
         return '<article class="item" data-category="'+esc(category)+'" data-search="'+esc(search)+'"><h2>'+heading+'</h2>'+body+'</article>'
     for d,s in weeks.items():
@@ -57,6 +61,7 @@ def main():
     if recent:
         d,s=recent[0]
         home+='<section class="latest"><p class="eyebrow">LATEST WEEK · '+d+'</p><h2>'+link("journal/"+d+".html",title(s))+'</h2>'+render("\n".join(s.splitlines()[1:]))+'</section>'
+    home+='<section class="featured-projects"><h2>Featured initiatives</h2><div class="cards">'+''.join(card(link("projects/"+p["id"]+".html",p["name"]),"<p>"+esc(p["category"])+"</p>") for p in projects if p.get("display")=="featured")+'</div></section>'
     home+='<h2>Earlier entries</h2>'+''.join('<p>'+link("journal/"+d+".html",title(s))+'</p>' for d,s in recent[1:6])
     home+='<p>'+link("archive/index.html","Browse all years")+'</p>'
     home+="</div>"
@@ -68,14 +73,16 @@ def main():
         if p.exists(): body+='<h2>Historical retrospective</h2>'+render("\n".join(read(p).splitlines()[1:]))
         page("archive/"+y+".html",y+" archive",body,1)
     projectcards=[]
-    for p in projects:
+    for p in sorted(projects,key=lambda p:({"featured":0,"standard":1,"archived":2}.get(p.get("display","standard"),1),p["name"])):
         rows=[a for a in activities if a["project_id"]==p["id"]]
         timeline="".join('<p><span class="meta">'+esc(a["journal_date"])+'</span> '+link("../journal/"+a["journal_date"]+".html",a["section"])+'</p>' for a in sorted(rows,key=lambda a:a["journal_date"],reverse=True))
         page("projects/"+p["id"]+".html",p["name"],'<p class="meta">'+esc(p["category"])+' · '+esc(p["status"])+'</p><h2>Documented activity</h2>'+(timeline or '<p>No linked activities yet.</p>')+'<p class="note">Classifications are provisional.</p>',1)
-        projectcards.append(card(link(p["id"]+".html",p["name"]),'<p>'+esc(p["category"])+'</p><p class="meta">'+str(len(rows))+' linked activities · '+esc(p["status"])+'</p>',p["category"],p["name"]+" "+p["category"]))
+        projectcards.append(card(link(p["id"]+".html",p["name"]),'<p>'+esc(p["category"])+'</p><p class="meta">'+str(len(rows))+' linked activities · '+esc(p["status"])+'</p>',p["category"],p["name"]+" "+p["category"]).replace('<article class="item"','<article data-display="'+esc(p.get("display","standard"))+'" class="item"',1))
     page("projects/index.html","Projects",'<p>Project timelines derived from weekly entries. '+str(sum(a["project_id"] is None for a in activities))+' activities await classification.</p>'+controls("Category",[p["category"] for p in projects])+'<div class="cards">'+''.join(projectcards)+'</div>',1)
     visible=[a for a in artifacts if a.get("visibility")=="public" and a.get("review_status")=="approved"]
     if args.review: visible += [a for a in artifacts if a.get("visibility")=="public-source-unreviewed"]
+    visible=[a for a in visible if a.get("display")!="hidden" and (a.get("project_id") is None or a["project_id"] in {p["id"] for p in projects})]
+    visible.sort(key=lambda a:({"featured":0,"standard":1,"archived":2}.get(a.get("display","standard"),1),a["title"]))
     import hashlib
     def artifact_anchor(a): return "artifact-"+hashlib.sha256(a["id"].encode()).hexdigest()[:16]
     capture_dir=ROOT/"v2-captures"
@@ -100,7 +107,7 @@ def main():
         gid=a.get("group_id") or "ungrouped"
         groupname=groups.get(gid,{}).get("name","Unclassified artifacts")
         flag='<p class="meta">Possible related version — comparison pending</p>' if a["id"] in possible_versions else ""
-        cards_by_group.setdefault(gid,[]).append(card(esc(a["title"]),image+flag+'<p class="meta">'+esc(a["collection"])+' · '+esc(a["type"])+'</p><p>'+esc(a.get("description") or "Description pending")+'</p>'+dest,groupname," ".join([a["title"],groupname,a["collection"],a.get("description") or ""]+a.get("tags",[]))).replace('<article class="item"','<article id="'+artifact_anchor(a)+'" class="item"',1))
+        cards_by_group.setdefault(gid,[]).append(card(esc(a["title"]),image+flag+'<p class="meta">'+esc(a["collection"])+' · '+esc(a["type"])+'</p><p>'+esc(a.get("description") or "Description pending")+'</p>'+dest,groupname," ".join([a["title"],groupname,a["collection"],a.get("description") or ""]+a.get("tags",[]))).replace('<article class="item"','<article id="'+artifact_anchor(a)+'" data-display="'+esc(a.get("display","standard"))+'" class="item"',1))
     group_sections=[]
     for gid,groupcards in sorted(cards_by_group.items(),key=lambda item:(item[0]=="ungrouped",groups.get(item[0],{}).get("name","Unclassified artifacts"))):
         groupname=groups.get(gid,{}).get("name","Unclassified artifacts")
