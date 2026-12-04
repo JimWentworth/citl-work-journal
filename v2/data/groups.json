@@ -140,6 +140,27 @@
       "kind": "collection",
       "classification_status": "provisional",
       "basis": "Original gallery category"
+    },
+    {
+      "id": "prompt-collections",
+      "name": "Prompt collections",
+      "kind": "collection",
+      "classification_status": "provisional",
+      "basis": "Resource type"
+    },
+    {
+      "id": "facilitation-guides",
+      "name": "Facilitation guides",
+      "kind": "collection",
+      "classification_status": "provisional",
+      "basis": "Resource type"
+    },
+    {
+      "id": "learning-programs",
+      "name": "Learning programs",
+      "kind": "collection",
+      "classification_status": "provisional",
+      "basis": "Resource type"
     }
   ],
   "possible_version_families": [
