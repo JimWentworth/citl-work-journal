@@ -115,7 +115,7 @@ def main():
         gid=a.get("group_id") or "ungrouped"
         groupname=groups.get(gid,{}).get("name","Unclassified artifacts")
         flag='<p class="meta">Possible related version — comparison pending</p>' if a["id"] in possible_versions else ""
-        cards_by_group.setdefault(gid,[]).append(card(esc(a["title"]),image+flag+'<p class="meta">'+esc(a["collection"])+' · '+esc(a["type"])+'</p>'+('<p>'+esc(a["description"])+'</p>' if a.get("description") else "")+dest,groupname," ".join([a["title"],groupname,a["collection"],a.get("description") or ""]+a.get("tags",[]))).replace('<article class="item"','<article id="'+artifact_anchor(a)+'" data-display="'+esc(a.get("display","standard"))+'" class="item"',1))
+        cards_by_group.setdefault(gid,[]).append(card(esc(a["title"]),image+flag+'<p class="meta">'+esc(a["collection"])+' · '+esc(a["type"])+'</p>'+('<p>'+esc(a["description"])+'</p>' if a.get("description") else "")+dest,groupname," ".join([a["title"],groupname,a["collection"],a.get("description") or ""]+a.get("tags",[]))).replace('<article class="item"','<article id="'+artifact_anchor(a)+'" data-display="'+esc(a.get("display","standard"))+'" data-pin-order="'+str(int(a.get("pin_order",0)))+'" class="item"',1))
     group_sections=[]
     for gid,groupcards in sorted(cards_by_group.items(),key=lambda item:(item[0]=="ungrouped",groups.get(item[0],{}).get("name","Unclassified artifacts"))):
         groupname=groups.get(gid,{}).get("name","Unclassified artifacts")
