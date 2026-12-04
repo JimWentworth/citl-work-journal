@@ -80,7 +80,11 @@ def main():
     def artifact_anchor(a): return "artifact-"+hashlib.sha256(a["id"].encode()).hexdigest()[:16]
     capture_dir=ROOT/"v2-captures"
     captures=json.loads((capture_dir/"results.json").read_text()) if args.review and (capture_dir/"results.json").exists() else {}
-    cards=[]
+    grouping=json.loads((DATA/"groups.json").read_text())
+    groups={g["id"]:g for g in grouping["groups"]}
+    assert all(a.get("group_id") is None or a["group_id"] in groups for a in artifacts), "Invalid collection reference"
+    possible_versions={aid for family in grouping["possible_version_families"] for aid in family["artifact_ids"]}
+    cards_by_group={}
     for a in visible:
         image='<div class="placeholder">Preview not captured</div>'
         # Do not load remote thumbnails or expose unverified destinations.
@@ -93,8 +97,16 @@ def main():
             image='<img class="artifact-preview" loading="lazy" src="../thumbnails/'+esc(name)+'" alt="'+esc(a["title"])+' screenshot">'
             if capture.get("url")==a.get("candidate_url"):
                 dest=link(capture["url"],"Open reachable page")+'<p class="meta">Screenshot pilot; functionality and publication approval pending.</p>'
-        cards.append(card(esc(a["title"]),image+'<p class="meta">'+esc(a["collection"])+' · '+esc(a["type"])+'</p><p>'+esc(a.get("description") or "Description pending")+'</p>'+dest,a["collection"]," ".join([a["title"],a["collection"],a.get("description") or ""]+a.get("tags",[]))).replace('<article class="item"','<article id="'+artifact_anchor(a)+'" class="item"',1))
-    page("artifacts/index.html","Artifact library",'<p>'+str(len(visible))+' visible records. '+('Local review mode: public-source candidates are not publication approvals.' if args.review else 'Only approved records appear here.')+'</p>'+controls("Collection",[a["collection"] for a in visible])+'<div class="cards">'+''.join(cards)+'</div>',1)
+        gid=a.get("group_id") or "ungrouped"
+        groupname=groups.get(gid,{}).get("name","Unclassified artifacts")
+        flag='<p class="meta">Possible related version — comparison pending</p>' if a["id"] in possible_versions else ""
+        cards_by_group.setdefault(gid,[]).append(card(esc(a["title"]),image+flag+'<p class="meta">'+esc(a["collection"])+' · '+esc(a["type"])+'</p><p>'+esc(a.get("description") or "Description pending")+'</p>'+dest,groupname," ".join([a["title"],groupname,a["collection"],a.get("description") or ""]+a.get("tags",[]))).replace('<article class="item"','<article id="'+artifact_anchor(a)+'" class="item"',1))
+    group_sections=[]
+    for gid,groupcards in sorted(cards_by_group.items(),key=lambda item:(item[0]=="ungrouped",groups.get(item[0],{}).get("name","Unclassified artifacts"))):
+        groupname=groups.get(gid,{}).get("name","Unclassified artifacts")
+        group_sections.append('<details class="artifact-group" open><summary>'+esc(groupname)+' <span class="meta">· '+str(len(groupcards))+' records</span></summary><div class="cards">'+''.join(groupcards)+'</div></details>')
+    names=[groups.get(gid,{}).get("name","Unclassified artifacts") for gid in cards_by_group]
+    page("artifacts/index.html","Artifact library",'<p>'+str(len(visible))+' visible records. '+('Local review mode: public-source candidates are not publication approvals. Collections and possible versions are provisional.' if args.review else 'Only approved records appear here.')+'</p>'+controls("Collection",names)+'<div class="group-actions"><button type="button" id="expand-groups">Expand all</button><button type="button" id="collapse-groups">Collapse all</button></div>'+''.join(group_sections),1)
     # Build a self-contained search index (works when opened from a ZIP).
     from html.parser import HTMLParser
     class Plain(HTMLParser):
