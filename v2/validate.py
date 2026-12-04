@@ -33,7 +33,9 @@ for p in ["index.html","projects/index.html","artifacts/index.html","reports/ind
     if not (root/p).is_file(): errors.append("Missing "+p)
 data=Path(__file__).resolve().parent/"data"
 artifacts=json.loads((data/"artifacts.json").read_text())["artifacts"]
-expected=sum(a.get("visibility")=="public" and a.get("review_status")=="approved" or (root.name=="v2-review" and a.get("visibility")=="public-source-unreviewed") for a in artifacts)
+projects=json.loads((data/"projects.json").read_text())["projects"]
+visible_projects={p["id"] for p in projects if p.get("display")!="hidden"}
+expected=sum(a.get("display")!="hidden" and (a.get("project_id") is None or a["project_id"] in visible_projects) and ((a.get("visibility")=="public" and a.get("review_status")=="approved") or (root.name=="v2-review" and a.get("visibility")=="public-source-unreviewed")) for a in artifacts)
 if pages.get(root/"artifacts/index.html") and pages[root/"artifacts/index.html"].cards!=expected: errors.append("Artifact count mismatch")
 if errors: raise SystemExit("\n".join(errors))
 print(f"PASS: {len(pages)} HTML pages; {expected} artifact cards; local navigation and anchors checked. External links not verified.")
