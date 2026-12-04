@@ -16,7 +16,7 @@ paths=[
 "Models/model_taxonomy7.html","Models/genai-model-taxonomy.html",
 "Prompting/prompt-patterns-flipcards.html","Training/glossary.html"]
 records=json.loads((ROOT/"v2/data/artifacts.json").read_text())["artifacts"]
-selected=[a for a in records if a.get("visibility") in {"public-source-unreviewed","public"} and a.get("display")!="hidden"]
+selected=[a for a in records if a.get("visibility") in {"public-source-unreviewed","public"} and a.get("display")!="hidden" and a.get("preview_type")!="text"]
 assert len({a["id"] for a in selected})==len(selected)
 output=ROOT/"v2-captures"; output.mkdir(exist_ok=True)
 def allowed(url):
