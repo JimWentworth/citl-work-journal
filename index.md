@@ -1,8 +1,8 @@
 ---
 layout: default
-title: Professional Work Journal
+title: Professional Weekly Journal
 ---
-# Professional Work Journal
+# Professional Weekly Journal
 
 A public-facing record of professional contributions in teaching innovation, AI strategy and faculty development at the University of Illinois Urbana-Champaign.
 
