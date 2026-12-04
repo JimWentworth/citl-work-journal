@@ -1,0 +1,2 @@
+## Local prototype
+From repository root: `python -m pip install -r v2/requirements.txt` then `python v2/build.py --review --output v2-review`. Open `v2-review/index.html`. Without `--review`, build into `v2-preview` and only approved artifacts appear. Do not publish the review output. Original weekly and annual Markdown are read directly. No deployment is configured. Metrics currently show documentation coverage only; verified outcome observations must be implemented before impact reporting.
