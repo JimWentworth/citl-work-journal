@@ -46,7 +46,7 @@ jobs:
           p=Path("v2/data/artifacts.json")
           d=json.loads(p.read_text())
           d["artifacts"]=[a for a in d["artifacts"] if a.get("visibility")=="public" and a.get("review_status")=="approved" and a.get("display")!="hidden"]
-          assert len(d["artifacts"])==305
+          assert len(d["artifacts"])==309
           p.write_text(json.dumps(d))
           PY
           python v2/capture.py
