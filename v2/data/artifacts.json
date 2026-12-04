@@ -2724,7 +2724,8 @@
       "review_status": "approved",
       "visibility": "public",
       "group_id": "ai-fluency:Tools",
-      "display": "standard"
+      "display": "featured",
+      "pin_order": 1
     },
     {
       "id": "ai-fluency:Tools/firefly.html",
@@ -3039,7 +3040,8 @@
       "review_status": "approved",
       "visibility": "public",
       "group_id": "ai-fluency:Tutorials",
-      "display": "standard"
+      "display": "featured",
+      "pin_order": 2
     },
     {
       "id": "ai-fluency:Tutorials/teachme2.html",
@@ -6115,7 +6117,8 @@
       "review_status": "approved",
       "visibility": "public",
       "group_id": "citl:Studio",
-      "display": "standard"
+      "display": "featured",
+      "pin_order": 3
     },
     {
       "id": "citl:Studio/Summer_AI_Studio_Outcomes.html",
