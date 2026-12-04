@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "GenAI/index.html",
   "source_blob_sha": "e57fbbdf32990e2c60282b2c75f204b2522acfae",
-  "notes": "Candidate records from existing public gallery. Not verified live destinations, approved public portfolio, unique projects, or version-deduplicated artifacts.",
+  "notes": "Public gallery candidates only; publication approval, live verification and deduplication are separate. Display states: featured, standard, archived, hidden. Hidden is not private.",
   "artifacts": [
     {
       "id": "genai:Canvas/canvas-cc-creator.html",
@@ -24,7 +24,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-cartridge-tools"
+      "group_id": "canvas-cartridge-tools",
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/canvas-cc-packager.html",
@@ -46,7 +47,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-cartridge-tools"
+      "group_id": "canvas-cartridge-tools",
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/Canvas_Page.html",
@@ -66,7 +68,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/canvas_page2.html",
@@ -86,7 +89,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/web_resources/week10.html",
@@ -106,7 +110,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-course-weekly"
+      "group_id": "canvas-course-weekly",
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/web_resources/week11.html",
@@ -126,7 +131,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-course-weekly"
+      "group_id": "canvas-course-weekly",
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/web_resources/week12.html",
@@ -146,7 +152,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-course-weekly"
+      "group_id": "canvas-course-weekly",
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/web_resources/week13.html",
@@ -166,7 +173,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-course-weekly"
+      "group_id": "canvas-course-weekly",
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/web_resources/week14.html",
@@ -186,7 +194,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-course-weekly"
+      "group_id": "canvas-course-weekly",
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/web_resources/week15.html",
@@ -206,7 +215,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-course-weekly"
+      "group_id": "canvas-course-weekly",
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/web_resources/week01.html",
@@ -226,7 +236,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-course-weekly"
+      "group_id": "canvas-course-weekly",
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/web_resources/week02.html",
@@ -246,7 +257,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-course-weekly"
+      "group_id": "canvas-course-weekly",
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/web_resources/week03.html",
@@ -266,7 +278,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-course-weekly"
+      "group_id": "canvas-course-weekly",
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/web_resources/week04.html",
@@ -286,7 +299,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-course-weekly"
+      "group_id": "canvas-course-weekly",
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/web_resources/week05.html",
@@ -306,7 +320,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-course-weekly"
+      "group_id": "canvas-course-weekly",
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/web_resources/week06.html",
@@ -326,7 +341,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-course-weekly"
+      "group_id": "canvas-course-weekly",
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/web_resources/week07.html",
@@ -346,7 +362,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-course-weekly"
+      "group_id": "canvas-course-weekly",
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/web_resources/week08.html",
@@ -366,7 +383,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-course-weekly"
+      "group_id": "canvas-course-weekly",
+      "display": "standard"
     },
     {
       "id": "genai:Canvas/web_resources/week09.html",
@@ -386,7 +404,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "canvas-course-weekly"
+      "group_id": "canvas-course-weekly",
+      "display": "standard"
     },
     {
       "id": "genai:Course-Design/Faculty_AI_Course_Design_Library.html",
@@ -409,7 +428,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "faculty-course-design"
+      "group_id": "faculty-course-design",
+      "display": "standard"
     },
     {
       "id": "genai:Course-Design/Blooms-Sorterv1.html",
@@ -432,7 +452,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "faculty-course-design"
+      "group_id": "faculty-course-design",
+      "display": "standard"
     },
     {
       "id": "genai:Course-Design/workload-calculator.html",
@@ -452,7 +473,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "faculty-course-design"
+      "group_id": "faculty-course-design",
+      "display": "standard"
     },
     {
       "id": "genai:Course-Design/qm_check.html",
@@ -472,7 +494,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "faculty-course-design"
+      "group_id": "faculty-course-design",
+      "display": "standard"
     },
     {
       "id": "genai:Demos/FAQs.html",
@@ -492,7 +515,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
     },
     {
       "id": "genai:Demos/faq.html",
@@ -512,7 +536,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
     },
     {
       "id": "genai:Demos/etext.html",
@@ -532,7 +557,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
     },
     {
       "id": "genai:Demos/ind_learning.html",
@@ -552,7 +578,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
     },
     {
       "id": "genai:Demos/info.html",
@@ -572,7 +599,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
     },
     {
       "id": "genai:Demos/mechanics.html",
@@ -592,7 +620,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
     },
     {
       "id": "genai:Demos/copilot_draft.html",
@@ -612,7 +641,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
     },
     {
       "id": "genai:Demos/qmproposal_rubric.html",
@@ -632,7 +662,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
     },
     {
       "id": "genai:Demos/qm_proposal_rubric.html",
@@ -652,7 +683,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
     },
     {
       "id": "genai:Demos/read_aloud_cognitive_concern_highlight.html",
@@ -672,7 +704,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/activity2.html",
@@ -692,7 +725,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/activity2.1.html",
@@ -712,7 +746,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/interaction_workflow_builder.html",
@@ -732,7 +767,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/17_adaptive_followup.html",
@@ -752,7 +788,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/27_audio_prompt_response.html",
@@ -772,7 +809,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/08_bias_probe_next_word.html",
@@ -792,7 +830,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/22_categorize_buckets.html",
@@ -812,7 +851,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/26_chat_simulation_role_prompt.html",
@@ -832,7 +872,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/customize.html",
@@ -852,7 +893,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/inquiry.html",
@@ -872,7 +914,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/23_concept_map_builder.html",
@@ -892,7 +935,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/15_confidence_question.html",
@@ -912,7 +956,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/interaction_layers_match.html",
@@ -932,7 +977,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/11_pairs_click_match.html",
@@ -952,7 +998,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/interaction_ethics_risk.html",
@@ -972,7 +1019,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/12_ethics_self_check.html",
@@ -992,7 +1040,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/09_flashcards_model_tool_agent.html",
@@ -1012,7 +1061,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/01_mcq_basics.html",
@@ -1032,7 +1082,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/20_generate_evaluate_compare.html",
@@ -1052,7 +1103,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/02_true_false_guardrails.html",
@@ -1072,7 +1124,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/10_hotspots_risks.html",
@@ -1092,7 +1145,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/13_image_mcq.html",
@@ -1112,7 +1166,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/21_timeline_milestones.html",
@@ -1132,7 +1187,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/25_interactive_video.html",
@@ -1152,7 +1208,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/loop.html",
@@ -1172,7 +1229,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/branch.html",
@@ -1192,7 +1250,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/04_fill_in_blank.html",
@@ -1212,7 +1271,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/03_drag_match_terms.html",
@@ -1232,7 +1292,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/07_prompt_improvement_lab.html",
@@ -1252,7 +1313,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/refinement.html",
@@ -1272,7 +1334,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/19_scenario_reflection_journal.html",
@@ -1292,7 +1355,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/06_scenario_branching.html",
@@ -1312,7 +1376,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/14_select_all_apply.html",
@@ -1332,7 +1397,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/18_short_answer_keywords.html",
@@ -1352,7 +1418,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/05_sort_workflow.html",
@@ -1372,7 +1439,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/24_step_by_step_accordion.html",
@@ -1392,7 +1460,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/temp.html",
@@ -1412,7 +1481,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/16_timed_quickfire.html",
@@ -1432,7 +1502,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:H5P-Library/critique.html",
@@ -1452,7 +1523,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "h5p-interactions"
+      "group_id": "h5p-interactions",
+      "display": "standard"
     },
     {
       "id": "genai:LLMs/llm_explorer.html",
@@ -1472,7 +1544,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
     },
     {
       "id": "genai:LLMs/llm_context_window_comparison.html",
@@ -1492,7 +1565,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
     },
     {
       "id": "genai:genai-teaching-learning-hybrid.html",
@@ -1512,7 +1586,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
     },
     {
       "id": "genai:Models/AI_model_explorer.html",
@@ -1536,7 +1611,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "model-taxonomy"
+      "group_id": "model-taxonomy",
+      "display": "standard"
     },
     {
       "id": "genai:Models/model_flipcards_accessible.html",
@@ -1556,7 +1632,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "model-taxonomy"
+      "group_id": "model-taxonomy",
+      "display": "standard"
     },
     {
       "id": "genai:Models/model_flipcards.html",
@@ -1576,7 +1653,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "model-taxonomy"
+      "group_id": "model-taxonomy",
+      "display": "standard"
     },
     {
       "id": "genai:Models/model_taxonomy4.html",
@@ -1596,7 +1674,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "model-taxonomy"
+      "group_id": "model-taxonomy",
+      "display": "standard"
     },
     {
       "id": "genai:Models/model_taxonomy.html",
@@ -1616,7 +1695,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "model-taxonomy"
+      "group_id": "model-taxonomy",
+      "display": "standard"
     },
     {
       "id": "genai:Models/model_taxonomy7.html",
@@ -1636,7 +1716,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "model-taxonomy"
+      "group_id": "model-taxonomy",
+      "display": "standard"
     },
     {
       "id": "genai:Models/genai-model-taxonomy.html",
@@ -1656,7 +1737,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "model-taxonomy"
+      "group_id": "model-taxonomy",
+      "display": "standard"
     },
     {
       "id": "genai:Prompting/bias_testing_script.html",
@@ -1679,7 +1761,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "prompting-resources"
+      "group_id": "prompting-resources",
+      "display": "standard"
     },
     {
       "id": "genai:Prompting/beginner_bias_testing_scripts.html",
@@ -1699,7 +1782,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "prompting-resources"
+      "group_id": "prompting-resources",
+      "display": "standard"
     },
     {
       "id": "genai:Prompting/pattern_match_exercise.html",
@@ -1719,7 +1803,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "prompting-resources"
+      "group_id": "prompting-resources",
+      "display": "standard"
     },
     {
       "id": "genai:Prompting/problem-solving-patterns-UIUC-standalone-single-select.html",
@@ -1739,7 +1824,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "prompting-resources"
+      "group_id": "prompting-resources",
+      "display": "standard"
     },
     {
       "id": "genai:Prompting/prompt-patterns-flipcards.html",
@@ -1759,7 +1845,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "prompting-resources"
+      "group_id": "prompting-resources",
+      "display": "standard"
     },
     {
       "id": "genai:Prompting/uncertainty_prompts.html",
@@ -1782,7 +1869,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "prompting-resources"
+      "group_id": "prompting-resources",
+      "display": "standard"
     },
     {
       "id": "genai:Tools/ai-tools-flipcards.html",
@@ -1806,7 +1894,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "ai-tools"
+      "group_id": "ai-tools",
+      "display": "standard"
     },
     {
       "id": "genai:Tools/ai_tools_cards.html",
@@ -1826,7 +1915,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "ai-tools"
+      "group_id": "ai-tools",
+      "display": "standard"
     },
     {
       "id": "genai:Tools/GenAI_Tools.html",
@@ -1850,7 +1940,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": "ai-tools"
+      "group_id": "ai-tools",
+      "display": "standard"
     },
     {
       "id": "genai:Training/individualized_learning.html",
@@ -1870,7 +1961,8 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
     },
     {
       "id": "genai:Training/glossary.html",
@@ -1890,7 +1982,4553 @@
       "thumbnail": null,
       "review_status": "candidate",
       "visibility": "public-source-unreviewed",
-      "group_id": null
+      "group_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:canvas_embeds/certification_faqs.html",
+      "project_id": null,
+      "title": "AI Fluency Certificate FAQ",
+      "type": "HTML",
+      "collection": "Canvas Embeds",
+      "description": null,
+      "tags": [
+        "Fluency"
+      ],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "canvas_embeds/certification_faqs.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/canvas_embeds/certification_faqs.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Canvas Embeds",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:canvas_embeds/llm_explorer.html",
+      "project_id": null,
+      "title": "AI Model Explorer",
+      "type": "HTML",
+      "collection": "Canvas Embeds",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "canvas_embeds/llm_explorer.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/canvas_embeds/llm_explorer.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Canvas Embeds",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:canvas_embeds/ai_tools_cards.html",
+      "project_id": null,
+      "title": "AI Tool Flipcards",
+      "type": "HTML",
+      "collection": "Canvas Embeds",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "canvas_embeds/ai_tools_cards.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/canvas_embeds/ai_tools_cards.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Canvas Embeds",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:canvas_embeds/course_mechanics.html",
+      "project_id": null,
+      "title": "Course Mechanics",
+      "type": "HTML",
+      "collection": "Canvas Embeds",
+      "description": null,
+      "tags": [
+        "Fluency"
+      ],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "canvas_embeds/course_mechanics.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/canvas_embeds/course_mechanics.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Canvas Embeds",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:canvas_embeds/temperature.html",
+      "project_id": null,
+      "title": "Temperature & Creativity (Standalone Canvas Activity)",
+      "type": "HTML",
+      "collection": "Canvas Embeds",
+      "description": null,
+      "tags": [
+        "Fluency"
+      ],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "canvas_embeds/temperature.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/canvas_embeds/temperature.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Canvas Embeds",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:certificate/ai_uses_survey.html",
+      "project_id": null,
+      "title": "Everyday AI Awareness — How Many Uses Can You Name?",
+      "type": "HTML",
+      "collection": "Certificate",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "certificate/ai_uses_survey.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/certificate/ai_uses_survey.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Certificate",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:certificate/how-to-use-this-course.html",
+      "project_id": null,
+      "title": "How To Use This Course",
+      "type": "HTML",
+      "collection": "Certificate",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "certificate/how-to-use-this-course.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/certificate/how-to-use-this-course.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Certificate",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:cert_faqs.html",
+      "project_id": null,
+      "title": "AI Fluency Certificate FAQ",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "cert_faqs.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/cert_faqs.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Main",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:glossary.html",
+      "project_id": null,
+      "title": "AI Fluency Certificate Glossary",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "glossary.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/glossary.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Main",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:etext.html",
+      "project_id": null,
+      "title": "AI Fluency: eText",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "etext.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/etext.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Main",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:AI_Tools_and_Terms.html",
+      "project_id": null,
+      "title": "AI Terms - University of Illinois",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "AI_Tools_and_Terms.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/AI_Tools_and_Terms.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Main",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:ai_decision.html",
+      "project_id": null,
+      "title": "AI Tool Decision Guide – Illinois",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "ai_decision.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/ai_decision.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Main",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:NLP.html",
+      "project_id": null,
+      "title": "AI and the Student Learning Experience",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "NLP.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/NLP.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Main",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:matrix7.html",
+      "project_id": null,
+      "title": "AI and the Student Learning Experience (UDL + Future-Oriented, Varied)",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "matrix7.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/matrix7.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Main",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:matrix6.html",
+      "project_id": null,
+      "title": "AI and the Student Learning Experience (UDL Emphasis)",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "matrix6.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/matrix6.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Main",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:certificate_completion_checklist_v1.html",
+      "project_id": null,
+      "title": "Certificate Completion Checklist",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "certificate_completion_checklist_v1.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/certificate_completion_checklist_v1.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Main",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:resource_hub.html",
+      "project_id": null,
+      "title": "Faculty AI Resources | CITL",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "resource_hub.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/resource_hub.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Main",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:notion.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Notion",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "notion.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/notion.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Main",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:journaling.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Reflective Journaling with Notion",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "journaling.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/journaling.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Main",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:mechanics.html",
+      "project_id": null,
+      "title": "Mechanics",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "mechanics.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/mechanics.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Main",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:temp.html",
+      "project_id": null,
+      "title": "Temperature & Creativity (Standalone Canvas Activity)",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "temp.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/temp.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Main",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Using Notion for Your Learning Journal.html",
+      "project_id": null,
+      "title": "Using Notion for Your Learning Journal - Quick Guide",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Using Notion for Your Learning Journal.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Using%20Notion%20for%20Your%20Learning%20Journal.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Main",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:voice.html",
+      "project_id": null,
+      "title": "Voice",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "voice.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/voice.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Main",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:RAG_docs/docs/09-faqs-living-document.html",
+      "project_id": null,
+      "title": "AI Fluency Certificate — Frequently Asked Questions (Living Document) — RAG Docs",
+      "type": "HTML",
+      "collection": "Rag Docs",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "RAG_docs/docs/09-faqs-living-document.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/RAG_docs/docs/09-faqs-living-document.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Rag Docs",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:RAG_docs/docs/00-readme.html",
+      "project_id": null,
+      "title": "AI Fluency Certificate — RAG Pack (Institutional Design Corpus) — RAG Docs",
+      "type": "HTML",
+      "collection": "Rag Docs",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "RAG_docs/docs/00-readme.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/RAG_docs/docs/00-readme.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Rag Docs",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:RAG_docs/docs/06-canvas-designplus-implementation-guide.html",
+      "project_id": null,
+      "title": "Canvas + DesignPLUS Implementation Guide — RAG Docs",
+      "type": "HTML",
+      "collection": "Rag Docs",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "RAG_docs/docs/06-canvas-designplus-implementation-guide.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/RAG_docs/docs/06-canvas-designplus-implementation-guide.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Rag Docs",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:RAG_docs/docs/08-content-and-prompt-templates.html",
+      "project_id": null,
+      "title": "Content & Prompt Templates — RAG Docs",
+      "type": "HTML",
+      "collection": "Rag Docs",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "RAG_docs/docs/08-content-and-prompt-templates.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/RAG_docs/docs/08-content-and-prompt-templates.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Rag Docs",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:RAG_docs/docs/02-design-process-transparency-provenance.html",
+      "project_id": null,
+      "title": "Design Process, Transparency, and Provenance — RAG Docs",
+      "type": "HTML",
+      "collection": "Rag Docs",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "RAG_docs/docs/02-design-process-transparency-provenance.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/RAG_docs/docs/02-design-process-transparency-provenance.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Rag Docs",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:RAG_docs/docs/03-design-rationale-and-decisions.html",
+      "project_id": null,
+      "title": "Design Rationale & Decisions — RAG Docs",
+      "type": "HTML",
+      "collection": "Rag Docs",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "RAG_docs/docs/03-design-rationale-and-decisions.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/RAG_docs/docs/03-design-rationale-and-decisions.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Rag Docs",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:RAG_docs/docs/07-example-canvas-page-designplus.html",
+      "project_id": null,
+      "title": "Example Page Title (H2) — RAG Docs",
+      "type": "HTML",
+      "collection": "Rag Docs",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "RAG_docs/docs/07-example-canvas-page-designplus.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/RAG_docs/docs/07-example-canvas-page-designplus.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Rag Docs",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:RAG_docs/docs/01-certificate-canonical-overview.html",
+      "project_id": null,
+      "title": "Generative AI Fluency Certificate — RAG Docs",
+      "type": "HTML",
+      "collection": "Rag Docs",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "RAG_docs/docs/01-certificate-canonical-overview.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/RAG_docs/docs/01-certificate-canonical-overview.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Rag Docs",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:RAG_docs/index2.html",
+      "project_id": null,
+      "title": "RAG Docs — AI Fluency Certificate",
+      "type": "HTML",
+      "collection": "Rag Docs",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "RAG_docs/index2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/RAG_docs/index2.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Rag Docs",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:RAG_docs/docs/05-tool-documentation-references.html",
+      "project_id": null,
+      "title": "Tool Documentation References (Official) — RAG Docs",
+      "type": "HTML",
+      "collection": "Rag Docs",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "RAG_docs/docs/05-tool-documentation-references.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/RAG_docs/docs/05-tool-documentation-references.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Rag Docs",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:RAG_docs/docs/04-uiuc-branding-and-accessibility-guardrails.html",
+      "project_id": null,
+      "title": "University of Illinois Branding & Accessibility Guardrails — RAG Docs",
+      "type": "HTML",
+      "collection": "Rag Docs",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "RAG_docs/docs/04-uiuc-branding-and-accessibility-guardrails.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/RAG_docs/docs/04-uiuc-branding-and-accessibility-guardrails.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Rag Docs",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tools/ChatGPT_Edu_Comparison_Sheet.html",
+      "project_id": null,
+      "title": "ChatGPT for Education — Comparison Sheet (UIUC)",
+      "type": "HTML",
+      "collection": "Tools",
+      "description": "One-page comparison of ChatGPT Free/Plus, Teams/Enterprise, and Edu for higher-education stakeholders.",
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tools/ChatGPT_Edu_Comparison_Sheet.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tools/ChatGPT_Edu_Comparison_Sheet.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tools",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tools/firefly.html",
+      "project_id": null,
+      "title": "Tool Highlight: Adobe Firefly in the Browser",
+      "type": "HTML",
+      "collection": "Tools",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tools/firefly.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tools/firefly.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tools",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tools/chatgpt.html",
+      "project_id": null,
+      "title": "Tool Highlight: ChatGPT Free vs ChatGPT Edu (Illinois)",
+      "type": "HTML",
+      "collection": "Tools",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tools/chatgpt.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tools/chatgpt.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tools",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tools/claude.html",
+      "project_id": null,
+      "title": "Tool Highlight: Claude (Free Version in the Browser)",
+      "type": "HTML",
+      "collection": "Tools",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tools/claude.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tools/claude.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tools",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tools/copilot_browser.html",
+      "project_id": null,
+      "title": "Tool Highlight: Copilot Chat in the Browser",
+      "type": "HTML",
+      "collection": "Tools",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tools/copilot_browser.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tools/copilot_browser.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tools",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tools/11labs.html",
+      "project_id": null,
+      "title": "Tool Highlight: ElevenLabs (Free Browser Version)",
+      "type": "HTML",
+      "collection": "Tools",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tools/11labs.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tools/11labs.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tools",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tools/gemini2.html",
+      "project_id": null,
+      "title": "Tool Highlight: Google Gemini in the Browser",
+      "type": "HTML",
+      "collection": "Tools",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tools/gemini2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tools/gemini2.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tools",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tools/notebooklm.html",
+      "project_id": null,
+      "title": "Tool Highlight: Google NotebookLM",
+      "type": "HTML",
+      "collection": "Tools",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tools/notebooklm.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tools/notebooklm.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tools",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tools/heygen.html",
+      "project_id": null,
+      "title": "Tool Highlight: HeyGen (Free Browser Version)",
+      "type": "HTML",
+      "collection": "Tools",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tools/heygen.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tools/heygen.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tools",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tools/illinois_chat.html",
+      "project_id": null,
+      "title": "Tool Highlight: Illinois Chat (Campus-Hosted AI Platform)",
+      "type": "HTML",
+      "collection": "Tools",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tools/illinois_chat.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tools/illinois_chat.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tools",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tools/copilot.html",
+      "project_id": null,
+      "title": "Tool Highlight: Microsoft Copilot (Campus Data-Protected Version)",
+      "type": "HTML",
+      "collection": "Tools",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tools/copilot.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tools/copilot.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tools",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/combined-three-activities.html",
+      "project_id": null,
+      "title": "AI Essentials Workshop - 3 pilot activities",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/combined-three-activities.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/combined-three-activities.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/teachme3.html",
+      "project_id": null,
+      "title": "AI Essentials Workshop - Choose Your Path",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/teachme3.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/teachme3.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/core_concepts_demo.html",
+      "project_id": null,
+      "title": "AI Essentials Workshop - Core Concepts",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/core_concepts_demo.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/core_concepts_demo.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/hallucinations-rag-activity.html",
+      "project_id": null,
+      "title": "AI Essentials Workshop - Hallucinations and Rag",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/hallucinations-rag-activity.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/hallucinations-rag-activity.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/prompts-temperature-activity.html",
+      "project_id": null,
+      "title": "AI Essentials Workshop - Prompts & Temperature",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/prompts-temperature-activity.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/prompts-temperature-activity.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/teachme2.html",
+      "project_id": null,
+      "title": "AI Essentials Workshop Pilot- Core Concepts",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/teachme2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/teachme2.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/action_toolkit.html",
+      "project_id": null,
+      "title": "AI Faculty Action Toolkit",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/action_toolkit.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/action_toolkit.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/settings_sandbox.html",
+      "project_id": null,
+      "title": "AI Settings Sandbox – Interaction",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/settings_sandbox.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/settings_sandbox.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/workflows.html",
+      "project_id": null,
+      "title": "AI Workflow Guides for Faculty | University of Illinois",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/workflows.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/workflows.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/Faculty_AI_Course_Design_Library.html",
+      "project_id": null,
+      "title": "AI for Faculty Course Design - University of Illinois",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/Faculty_AI_Course_Design_Library.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/Faculty_AI_Course_Design_Library.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/Indy_learn.html",
+      "project_id": null,
+      "title": "AI-Supported Individualized Pathways for Neurodiverse Learners | Illinois",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/Indy_learn.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/Indy_learn.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/boundary_builder.html",
+      "project_id": null,
+      "title": "Boundary‑Setting Builder – Interaction",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/boundary_builder.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/boundary_builder.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/customization.html",
+      "project_id": null,
+      "title": "Choosing the Right Level of Customization",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/customization.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/customization.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/coding_with_claude.html",
+      "project_id": null,
+      "title": "Coding with Claude - UIUC AI Fluency",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/coding_with_claude.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/coding_with_claude.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/copilot_interative_loop.html",
+      "project_id": null,
+      "title": "Copilot Iterative Loop (EERD) • Canvas Activity",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/copilot_interative_loop.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/copilot_interative_loop.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/CustomizingAI.html",
+      "project_id": null,
+      "title": "Customizing AI for Consistency & Personalization – Workshop",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/CustomizingAI.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/CustomizingAI.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/cognitive_case_studies.html",
+      "project_id": null,
+      "title": "Expanding Cognitive Bandwidth Without Outsourcing Judgment",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/cognitive_case_studies.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/cognitive_case_studies.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/tool_decision2.html",
+      "project_id": null,
+      "title": "Illinois AI Tool Picker",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/tool_decision2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/tool_decision2.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/tool_choice.html",
+      "project_id": null,
+      "title": "Illinois AI Tool Picker",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/tool_choice.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/tool_choice.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/Copilot_stepbystep.html",
+      "project_id": null,
+      "title": "Module 2: Collaborative Iteration – Copilot Multi-Stakeholder Refiner",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [
+        "Copilot"
+      ],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/Copilot_stepbystep.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/Copilot_stepbystep.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/Copilot_demo.html",
+      "project_id": null,
+      "title": "Module 2: Copilot Multi-Stakeholder Refiner",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [
+        "Copilot"
+      ],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/Copilot_demo.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/Copilot_demo.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/projects-v-chats.html",
+      "project_id": null,
+      "title": "Module 3 – Projects vs Temporary Chats",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/projects-v-chats.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/projects-v-chats.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/projects_temporary.html",
+      "project_id": null,
+      "title": "Module 3: Customizing AI for Consistency – Workspaces",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/projects_temporary.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/projects_temporary.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/personalize_workspace.html",
+      "project_id": null,
+      "title": "Personalizing Your AI Workspace",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/personalize_workspace.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/personalize_workspace.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/problem-solving-patterns-UIUC-standalone-show-all.html",
+      "project_id": null,
+      "title": "Problem-Solving Patterns — Minimal UIUC App",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/problem-solving-patterns-UIUC-standalone-show-all.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/problem-solving-patterns-UIUC-standalone-show-all.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/prompt_components_builder.html",
+      "project_id": null,
+      "title": "Prompt Components Builder – Drag & Drop",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/prompt_components_builder.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/prompt_components_builder.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/prompt_components_builder_side_by_side.html",
+      "project_id": null,
+      "title": "Prompt Components Builder – Side-by-Side",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/prompt_components_builder_side_by_side.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/prompt_components_builder_side_by_side.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/prompt_design_lab_full.html",
+      "project_id": null,
+      "title": "Prompt Design Lab – Full Prompt Builder",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/prompt_design_lab_full.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/prompt_design_lab_full.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/prompt_design_lab_full_v2.html",
+      "project_id": null,
+      "title": "Prompt Design Lab – Optimized Builder",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/prompt_design_lab_full_v2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/prompt_design_lab_full_v2.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/prompt_design_lab_full_v3.html",
+      "project_id": null,
+      "title": "Prompt Design Lab – Optimized Builder (Generic Prompts)",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/prompt_design_lab_full_v3.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/prompt_design_lab_full_v3.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/quick_prompt_builder_live.html",
+      "project_id": null,
+      "title": "Quick Prompt Builder – Live Preview",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/quick_prompt_builder_live.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/quick_prompt_builder_live.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/chat.html",
+      "project_id": null,
+      "title": "Using ChatGPT Voice Mode in Higher Education",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/chat.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/chat.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/chat2.html",
+      "project_id": null,
+      "title": "Using ChatGPT Voice Mode in Higher Education",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/chat2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/chat2.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/human-v-ai.html",
+      "project_id": null,
+      "title": "When to Use AI vs. Human Judgment – Branching Case Study",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/human-v-ai.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/human-v-ai.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Tutorials/flipcard_tool_choice.html",
+      "project_id": null,
+      "title": "Which AI Tool Should I Use? - UIUC AI Fluency",
+      "type": "HTML",
+      "collection": "Tutorials",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Tutorials/flipcard_tool_choice.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Tutorials/flipcard_tool_choice.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Tutorials",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/feb16/voice-mode.html",
+      "project_id": null,
+      "title": "Advanced Voice Mode - LLM Workshop",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/feb16/voice-mode.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/feb16/voice-mode.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/feb16/agent-mode.html",
+      "project_id": null,
+      "title": "Agent Mode Demo - LLM Workshop",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/feb16/agent-mode.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/feb16/agent-mode.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/pedagogy.html",
+      "project_id": null,
+      "title": "Assignment Design Lab | UIUC AI Hub",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/pedagogy.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/pedagogy.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/feb16/campus-tools.html",
+      "project_id": null,
+      "title": "Campus Tools - LLM Workshop",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/feb16/campus-tools.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/feb16/campus-tools.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/page2_concepts.html",
+      "project_id": null,
+      "title": "Conceptual Grounding",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/page2_concepts.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/page2_concepts.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/ethics.html",
+      "project_id": null,
+      "title": "Ethics & Integrity | UIUC AI Hub",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/ethics.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/ethics.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/page4_ethics.html",
+      "project_id": null,
+      "title": "Ethics, Privacy & Risk",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/page4_ethics.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/page4_ethics.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/page4.html",
+      "project_id": null,
+      "title": "Expanding Cognitive Bandwidth Without Outsourcing Judgment",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/page4.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/page4.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/feb16/fact-vs-creative.html",
+      "project_id": null,
+      "title": "Factual vs. Creative Use - LLM Workshop",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/feb16/fact-vs-creative.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/feb16/fact-vs-creative.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/productivity.html",
+      "project_id": null,
+      "title": "Faculty Productivity | UIUC AI Hub",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/productivity.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/productivity.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/genai_workshop_activity.html",
+      "project_id": null,
+      "title": "GenAI Workshop: Hands-On Interactive Activity",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/genai_workshop_activity.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/genai_workshop_activity.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/interactive_workshop.html",
+      "project_id": null,
+      "title": "GenAI on Campus – Interactive Workshop Portal",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/interactive_workshop.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/interactive_workshop.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/feb18.2.html",
+      "project_id": null,
+      "title": "Generative AI Practice Lab — UIUC",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": "Activities and exercises for moving from search-engine habits to iterative, disciplined use of generative AI.",
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/feb18.2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/feb18.2.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/page3_hands_on.html",
+      "project_id": null,
+      "title": "Hands-On Exploration",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/page3_hands_on.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/page3_hands_on.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/genai_workshop.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to GenAI",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [
+        "Fluency",
+        "Claude"
+      ],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/genai_workshop.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/genai_workshop.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/genai_workshop_final.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to GenAI Final",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [
+        "Fluency",
+        "Claude"
+      ],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/genai_workshop_final.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/genai_workshop_final.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/page3.html",
+      "project_id": null,
+      "title": "Iterative Prompting as Structured Exploration",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/page3.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/page3.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/feb16/llm-web-rag.html",
+      "project_id": null,
+      "title": "LLM vs. Web Search vs. RAG - LLM Workshop",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/feb16/llm-web-rag.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/feb16/llm-web-rag.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/wrapup.html",
+      "project_id": null,
+      "title": "Module 2 Wrap-Up",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/wrapup.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/wrapup.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/module2-iterative-collaboration-accordion.html",
+      "project_id": null,
+      "title": "Module 2: Iterative Collaboration with GenAI",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/module2-iterative-collaboration-accordion.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/module2-iterative-collaboration-accordion.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/page1_overview.html",
+      "project_id": null,
+      "title": "Module Overview & Outcomes",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/page1_overview.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/page1_overview.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/page1.html",
+      "project_id": null,
+      "title": "Moving from Input/Output to Inquiry",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/page1.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/page1.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/policy.html",
+      "project_id": null,
+      "title": "Policy & Syllabi | UIUC AI Hub",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/policy.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/policy.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/feb16/project-rag.html",
+      "project_id": null,
+      "title": "Project Folder RAG - LLM Workshop",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/feb16/project-rag.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/feb16/project-rag.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/feb16/prompting-basics.html",
+      "project_id": null,
+      "title": "Prompting Basics - LLM Workshop",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/feb16/prompting-basics.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/feb16/prompting-basics.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/feb16/temperature.html",
+      "project_id": null,
+      "title": "Temperature - LLM Workshop",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/feb16/temperature.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/feb16/temperature.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/page2.html",
+      "project_id": null,
+      "title": "When AI Supports vs. Expertise Must Lead",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/page2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/page2.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/page5_lab_reflection.html",
+      "project_id": null,
+      "title": "Workflow Lab & Reflection",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/page5_lab_reflection.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/page5_lab_reflection.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/feb16/feedback.html",
+      "project_id": null,
+      "title": "Workshop Feedback",
+      "type": "HTML",
+      "collection": "Workshops",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/feb16/feedback.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/feb16/feedback.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-fluency:Workshops",
+      "display": "standard"
+    },
+    {
+      "id": "citl:ai-fluency/documenting-your-use-of-ai-2.html",
+      "project_id": null,
+      "title": "Documenting Your Use of AI",
+      "type": "HTML",
+      "collection": "Ai-Fluency",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "ai-fluency/documenting-your-use-of-ai-2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/ai-fluency/documenting-your-use-of-ai-2.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Ai-Fluency",
+      "display": "standard"
+    },
+    {
+      "id": "citl:ai-fluency/from-search-to-co-creation.html",
+      "project_id": null,
+      "title": "From Search to Co-Creation",
+      "type": "HTML",
+      "collection": "Ai-Fluency",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "ai-fluency/from-search-to-co-creation.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/ai-fluency/from-search-to-co-creation.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Ai-Fluency",
+      "display": "standard"
+    },
+    {
+      "id": "citl:ai-fluency/generating-audio-with-ai.html",
+      "project_id": null,
+      "title": "Generating Audio with AI",
+      "type": "HTML",
+      "collection": "Ai-Fluency",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "ai-fluency/generating-audio-with-ai.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/ai-fluency/generating-audio-with-ai.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Ai-Fluency",
+      "display": "standard"
+    },
+    {
+      "id": "citl:ai-fluency/notebooklm.html",
+      "project_id": null,
+      "title": "NotebookLM Module",
+      "type": "HTML",
+      "collection": "Ai-Fluency",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "ai-fluency/notebooklm.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/ai-fluency/notebooklm.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Ai-Fluency",
+      "display": "standard"
+    },
+    {
+      "id": "citl:ai-fluency/inline_css_template.html",
+      "project_id": null,
+      "title": "NotebookLM Module",
+      "type": "HTML",
+      "collection": "Ai-Fluency",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "ai-fluency/inline_css_template.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/ai-fluency/inline_css_template.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Ai-Fluency",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/capstone.html",
+      "project_id": null,
+      "title": "Capstone",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/capstone.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/capstone.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/uncertainty/example_1.html",
+      "project_id": null,
+      "title": "Example 1: Evidence tagging (KNOWN vs INFERRED vs UNKNOWN)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/uncertainty/example_1.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/uncertainty/example_1.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/context/example_1.html",
+      "project_id": null,
+      "title": "Example 1: Priority stack (what matters most)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/context/example_1.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/context/example_1.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/reasoning/example_1.html",
+      "project_id": null,
+      "title": "Example 1: Reasoning strategy switch (same task, different approach)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/reasoning/example_1.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/reasoning/example_1.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/prompt/example_1.html",
+      "project_id": null,
+      "title": "Example 1: Teach a specific definition (concept conditioning)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/prompt/example_1.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/prompt/example_1.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/context/example_2.html",
+      "project_id": null,
+      "title": "Example 2: Context filtering (what to ignore)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/context/example_2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/context/example_2.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/reasoning/example_2.html",
+      "project_id": null,
+      "title": "Example 2: Forced decomposition (prevent big jumps)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/reasoning/example_2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/reasoning/example_2.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/uncertainty/example_2.html",
+      "project_id": null,
+      "title": "Example 2: Missing-information checklist (gap detection)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/uncertainty/example_2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/uncertainty/example_2.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/prompt/example_2.html",
+      "project_id": null,
+      "title": "Example 2: Teach a pattern using examples (few-shot learning)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/prompt/example_2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/prompt/example_2.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/uncertainty/example_3.html",
+      "project_id": null,
+      "title": "Example 3: Confidence calibration (0–100 with a scale)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/uncertainty/example_3.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/uncertainty/example_3.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/context/example_3.html",
+      "project_id": null,
+      "title": "Example 3: Persona + audience model injection",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/context/example_3.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/context/example_3.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/reasoning/example_3.html",
+      "project_id": null,
+      "title": "Example 3: Representation engineering (change the output structure)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/reasoning/example_3.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/reasoning/example_3.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/prompt/example_3.html",
+      "project_id": null,
+      "title": "Example 3: Teach a writing style (behavior shaping)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/prompt/example_3.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/prompt/example_3.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/reasoning/example_4.html",
+      "project_id": null,
+      "title": "Example 4: Attention constraints (focus only on X, ignore Y)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/reasoning/example_4.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/reasoning/example_4.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/uncertainty/example_4.html",
+      "project_id": null,
+      "title": "Example 4: Refusal protocol (when not to answer)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/uncertainty/example_4.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/uncertainty/example_4.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/prompt/example_4.html",
+      "project_id": null,
+      "title": "Example 4: Teach a grading rubric and calibration (consistent evaluation)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/prompt/example_4.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/prompt/example_4.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/context/example_4.html",
+      "project_id": null,
+      "title": "Example 4: Temporal context + state (history matters)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/context/example_4.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/context/example_4.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/uncertainty/example_5.html",
+      "project_id": null,
+      "title": "Example 5: Competing hypotheses (structured uncertainty)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/uncertainty/example_5.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/uncertainty/example_5.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/context/example_5.html",
+      "project_id": null,
+      "title": "Example 5: Grounding to a provided reference (bounded knowledge)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/context/example_5.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/context/example_5.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/reasoning/example_5.html",
+      "project_id": null,
+      "title": "Example 5: Iterative refinement loop (draft → critique → revise)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/reasoning/example_5.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/reasoning/example_5.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/prompt/example_5.html",
+      "project_id": null,
+      "title": "Example 5: Teach a custom labeling schema (taxonomy + edge cases)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/prompt/example_5.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/prompt/example_5.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/context/example_6.html",
+      "project_id": null,
+      "title": "Example 6: Conflict resolution via authority weighting",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/context/example_6.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/context/example_6.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/reasoning/example_6.html",
+      "project_id": null,
+      "title": "Example 6: Evaluation engineering (rank answers using a rubric)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/reasoning/example_6.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/reasoning/example_6.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/prompt/example_6.html",
+      "project_id": null,
+      "title": "Example 6: Teach a response protocol (process constraints + self-check)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/prompt/example_6.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/prompt/example_6.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/uncertainty/example_6.html",
+      "project_id": null,
+      "title": "Example 6: Uncertainty propagation (track it through conclusions)",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/uncertainty/example_6.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/uncertainty/example_6.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/facilitator_guide.html",
+      "project_id": null,
+      "title": "Facilitator guide",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/facilitator_guide.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/facilitator_guide.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules.html",
+      "project_id": null,
+      "title": "Modules",
+      "type": "HTML",
+      "collection": "Customizing Output Feb24",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Customizing Output Feb24",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/tool_decision.html",
+      "project_id": null,
+      "title": "Choose the Right AI Tool – Decision Wizard",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/tool_decision.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/tool_decision.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/integrity.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Academic Integrity Beyond Detection",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/integrity.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/integrity.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/academic_integrity.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Academic Integrity for Faculty",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/academic_integrity.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/academic_integrity.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/accessibility.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Accessibility + AI",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/accessibility.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/accessibility.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/objectives.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Aligning Learning Objectives",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/objectives.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/objectives.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/alignment.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Alignment Lab (UIUC Outcomes)",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/alignment.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/alignment.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/chatgpt.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – ChatGPT Edu",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/chatgpt.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/chatgpt.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/page4_chatgpt_projects.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – ChatGPT Projects & Collaborative Workflows",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/page4_chatgpt_projects.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/page4_chatgpt_projects.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/claude.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Claude",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/claude.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/claude.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/coding.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Claude and Basic Coding",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/coding.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/coding.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/page2_notebooklm_rag.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Context Window Demo",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/page2_notebooklm_rag.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/page2_notebooklm_rag.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/image_generation.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Creative Prompting for Images & Video",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/image_generation.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/image_generation.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/transparent_use.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Designing AI-Transparent Assignments",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/transparent_use.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/transparent_use.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/supporting_students.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Faculty, Students, and Academic Integrity",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/supporting_students.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/supporting_students.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/page5_gemini_alttext.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Gemini Multimodal + Alt Text",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/page5_gemini_alttext.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/page5_gemini_alttext.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/gemini.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Google Gemini",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/gemini.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/gemini.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/individualized_learning.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Individualizing Learning (Student Guide)",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/individualized_learning.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/individualized_learning.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/metacognition.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Metacognition & Reflection",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/metacognition.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/metacognition.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/copilot.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Microsoft Copilot",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/copilot.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/copilot.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/multimedia_prompting.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Multimodal Prompting Basics (Images + Video)",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/multimedia_prompting.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/multimedia_prompting.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/notebook.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – NotebookLM",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/notebook.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/notebook.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/page3_notebooklm_portal.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – NotebookLM as a Learning Activity Portal",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/page3_notebooklm_portal.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/page3_notebooklm_portal.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/page1_copilot.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Prompt Evolution",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/page1_copilot.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/page1_copilot.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/evaluation.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Prompting for Evaluation",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/evaluation.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/evaluation.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/context_rag_comparison.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Retrieval vs. Long-Context Models",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/context_rag_comparison.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/context_rag_comparison.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/fakes.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Spotting AI Fakes",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/fakes.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/fakes.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/temperature3.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Temperature & Creativity",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/temperature3.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/temperature3.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/temperature.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Temperature & Creativity",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/temperature.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/temperature.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/temperature2.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Temperature & Creativity",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/temperature2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/temperature2.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/page6_comparison_matrix.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Tools & Context Windows",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/page6_comparison_matrix.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/page6_comparison_matrix.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/matrix.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Tools & Context Windows",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/matrix.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/matrix.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/models.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Understanding AI Models",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/models.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/models.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/assignments.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Updating Assignments",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/assignments.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/assignments.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/verification.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Verification & Confidence",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/verification.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/verification.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/video_generation.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Video Generation Tools & Digital Avatars",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/video_generation.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/video_generation.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/index_old.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Workshop Overview",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/index_old.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/index_old.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/index2.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI – Workshop Overview",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/index2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/index2.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/temp.html",
+      "project_id": null,
+      "title": "Temperature & Creativity (Standalone Canvas Activity)",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/temp.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/temp.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/citations.html",
+      "project_id": null,
+      "title": "Using AI Responsibly – Academic Integrity & Citation for Students",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/citations.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/citations.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/feedback.html",
+      "project_id": null,
+      "title": "Workshop Feedback",
+      "type": "HTML",
+      "collection": "Hands-On-Intro",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/feedback.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/feedback.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Hands-On-Intro",
+      "display": "standard"
+    },
+    {
+      "id": "citl:soft_skills.html",
+      "project_id": null,
+      "title": "25 Essential Soft Skills",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "soft_skills.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/soft_skills.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Main",
+      "display": "standard"
+    },
+    {
+      "id": "citl:AI-education.html",
+      "project_id": null,
+      "title": "AI & Education: The Coming Impact",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "AI-education.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/AI-education.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Main",
+      "display": "standard"
+    },
+    {
+      "id": "citl:AI-matrix7.html",
+      "project_id": null,
+      "title": "AI Capabilities, Bloom’s Taxonomy, and Cognitive Offloading",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "AI-matrix7.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/AI-matrix7.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Main",
+      "display": "standard"
+    },
+    {
+      "id": "citl:linkedin-learning-ai-courses.html",
+      "project_id": null,
+      "title": "AI Courses at LinkedIn Learning | UIUC",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "linkedin-learning-ai-courses.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/linkedin-learning-ai-courses.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Main",
+      "display": "standard"
+    },
+    {
+      "id": "citl:AI_Tools_and_Terms.html",
+      "project_id": null,
+      "title": "AI Terms - University of Illinois",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "AI_Tools_and_Terms.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/AI_Tools_and_Terms.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Main",
+      "display": "standard"
+    },
+    {
+      "id": "citl:ai_course_design.html",
+      "project_id": null,
+      "title": "AI-Integrated Course Design",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "ai_course_design.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/ai_course_design.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Main",
+      "display": "standard"
+    },
+    {
+      "id": "citl:AI_pilot.html",
+      "project_id": null,
+      "title": "CITL AI Pilot",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "AI_pilot.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/AI_pilot.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Main",
+      "display": "standard"
+    },
+    {
+      "id": "citl:CITL_pilot.html",
+      "project_id": null,
+      "title": "CITL AI Pilot — first draft",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "CITL_pilot.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/CITL_pilot.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Main",
+      "display": "standard"
+    },
+    {
+      "id": "citl:risk_assessment.html",
+      "project_id": null,
+      "title": "CITL AI Tool Risk Assessment",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "risk_assessment.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/risk_assessment.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Main",
+      "display": "standard"
+    },
+    {
+      "id": "citl:multimodal-workshop-standalone.html",
+      "project_id": null,
+      "title": "Multimodal AI Workshop - University of Illinois",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "multimodal-workshop-standalone.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/multimodal-workshop-standalone.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Main",
+      "display": "standard"
+    },
+    {
+      "id": "citl:AIStudio.html",
+      "project_id": null,
+      "title": "Summer AI Studio – University of Illinois",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "AIStudio.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/AIStudio.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Main",
+      "display": "standard"
+    },
+    {
+      "id": "citl:fluency-results.html",
+      "project_id": null,
+      "title": "Survey Dashboard",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "fluency-results.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/fluency-results.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Main",
+      "display": "standard"
+    },
+    {
+      "id": "citl:fluency-results2.html",
+      "project_id": null,
+      "title": "Survey Dashboard — Initials Only",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "fluency-results2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/fluency-results2.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Main",
+      "display": "standard"
+    },
+    {
+      "id": "citl:responsible_ai_faculty_explorer.html",
+      "project_id": null,
+      "title": "UIUC Responsible AI Panel Planning Dashboard",
+      "type": "HTML",
+      "collection": "Main",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "responsible_ai_faculty_explorer.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/responsible_ai_faculty_explorer.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Main",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Studio/ai-integration-activity.html",
+      "project_id": null,
+      "title": "8 Lenses for AI Integration — Summer AI Studio",
+      "type": "HTML",
+      "collection": "Studio",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Studio/ai-integration-activity.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Studio/ai-integration-activity.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Studio",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Studio/Summer_AI_Studio_Outcomes.html",
+      "project_id": null,
+      "title": "A Field Guide to AI in the Classroom — Summer AI Studio 2026 — Illinois",
+      "type": "HTML",
+      "collection": "Studio",
+      "description": "An unofficial taxonomy of 31 AI course-integration designs from the University of Illinois Urbana-Champaign Summer AI Studio, sorted by the pedagogical role AI plays in each design.",
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Studio/Summer_AI_Studio_Outcomes.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Studio/Summer_AI_Studio_Outcomes.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Studio",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Studio/Summer_AI_Studio_Outcomes_2026.html",
+      "project_id": null,
+      "title": "AI in the Classroom",
+      "type": "HTML",
+      "collection": "Studio",
+      "description": "An unofficial taxonomy of 31 AI course-integration designs from the University of Illinois Urbana-Champaign Summer AI Studio, sorted by the pedagogical role AI plays in each design.",
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Studio/Summer_AI_Studio_Outcomes_2026.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Studio/Summer_AI_Studio_Outcomes_2026.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Studio",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Studio/Summer_AI_Studio_Outcomes_final.html",
+      "project_id": null,
+      "title": "AI in the Classroom — Summer AI Studio 2026 — Illinois",
+      "type": "HTML",
+      "collection": "Studio",
+      "description": "An unofficial taxonomy of 31 AI course-integration designs from the University of Illinois Urbana-Champaign Summer AI Studio, sorted by the pedagogical role AI plays in each design.",
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Studio/Summer_AI_Studio_Outcomes_final.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Studio/Summer_AI_Studio_Outcomes_final.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Studio",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Studio/integration-design-assignment.html",
+      "project_id": null,
+      "title": "Integration Design Assignment",
+      "type": "HTML",
+      "collection": "Studio",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Studio/integration-design-assignment.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Studio/integration-design-assignment.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Studio",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Studio/marginalia.html",
+      "project_id": null,
+      "title": "Marginalia",
+      "type": "HTML",
+      "collection": "Studio",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Studio/marginalia.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Studio/marginalia.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Studio",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Studio/Summer_AI_Studio_Participant_Survey_Results_2026.html",
+      "project_id": null,
+      "title": "Participant Survey Results | Summer AI Studio 2026",
+      "type": "HTML",
+      "collection": "Studio",
+      "description": "End-of-Studio survey results from the University of Illinois Urbana-Champaign CITL Summer AI Studio 2026: 33 of 34 participants responded. Every question and every comment participants agreed to share.",
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Studio/Summer_AI_Studio_Participant_Survey_Results_2026.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Studio/Summer_AI_Studio_Participant_Survey_Results_2026.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Studio",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Studio/sandbox-activity-new.html",
+      "project_id": null,
+      "title": "Sandbox Activity New",
+      "type": "HTML",
+      "collection": "Studio",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Studio/sandbox-activity-new.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Studio/sandbox-activity-new.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Studio",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Studio/start-with-your-context.html",
+      "project_id": null,
+      "title": "Start With Your Context",
+      "type": "HTML",
+      "collection": "Studio",
+      "description": "Individual activity for the CITL workshop Assessing What Students Know in the Age of AI.",
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Studio/start-with-your-context.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Studio/start-with-your-context.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Studio",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Studio/AI-Studio-Survey-Results.html",
+      "project_id": null,
+      "title": "Summer AI Studio Results",
+      "type": "HTML",
+      "collection": "Studio",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Studio/AI-Studio-Survey-Results.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Studio/AI-Studio-Survey-Results.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Studio",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Studio/ai-sandbox-activity.html",
+      "project_id": null,
+      "title": "Summer AI Studio — AI Sandbox",
+      "type": "HTML",
+      "collection": "Studio",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Studio/ai-sandbox-activity.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Studio/ai-sandbox-activity.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Studio",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Studio/strategy_to_prototype.html",
+      "project_id": null,
+      "title": "Summer AI Studio — From Strategy to Prototype",
+      "type": "HTML",
+      "collection": "Studio",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Studio/strategy_to_prototype.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Studio/strategy_to_prototype.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Studio",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Studio/no_ai_presentation_guide.html",
+      "project_id": null,
+      "title": "Summer AI Studio — Presentation Guide",
+      "type": "HTML",
+      "collection": "Studio",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Studio/no_ai_presentation_guide.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Studio/no_ai_presentation_guide.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Studio",
+      "display": "standard"
+    },
+    {
+      "id": "citl:website/ai-curriculum-catalog.html",
+      "project_id": null,
+      "title": "AI Curriculum Catalog | CITL",
+      "type": "HTML",
+      "collection": "Website",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "website/ai-curriculum-catalog.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/website/ai-curriculum-catalog.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Website",
+      "display": "standard"
+    },
+    {
+      "id": "citl:website/ai-events-archive.html",
+      "project_id": null,
+      "title": "AI Events Archive | CITL",
+      "type": "HTML",
+      "collection": "Website",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "website/ai-events-archive.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/website/ai-events-archive.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Website",
+      "display": "standard"
+    },
+    {
+      "id": "citl:website/citl_ai_modules.html",
+      "project_id": null,
+      "title": "AI Learning Modules | CITL",
+      "type": "HTML",
+      "collection": "Website",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "website/citl_ai_modules.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/website/citl_ai_modules.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Website",
+      "display": "standard"
+    },
+    {
+      "id": "citl:website/ai-newsletter.html",
+      "project_id": null,
+      "title": "AI Newsletter | CITL",
+      "type": "HTML",
+      "collection": "Website",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "website/ai-newsletter.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/website/ai-newsletter.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Website",
+      "display": "standard"
+    },
+    {
+      "id": "citl:website/ai-resource-library.html",
+      "project_id": null,
+      "title": "AI Resource Library | CITL",
+      "type": "HTML",
+      "collection": "Website",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "website/ai-resource-library.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/website/ai-resource-library.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Website",
+      "display": "standard"
+    },
+    {
+      "id": "citl:website/citl-ai-resources.html",
+      "project_id": null,
+      "title": "AI Resources & Support | CITL",
+      "type": "HTML",
+      "collection": "Website",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "website/citl-ai-resources.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/website/citl-ai-resources.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Website",
+      "display": "standard"
+    },
+    {
+      "id": "citl:website/ai-fluency-certificate.html",
+      "project_id": null,
+      "title": "Generative AI Fluency Certificate | CITL",
+      "type": "HTML",
+      "collection": "Website",
+      "description": null,
+      "tags": [],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "website/ai-fluency-certificate.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/website/ai-fluency-certificate.html",
+      "live_url": null,
+      "url_status": "unverified",
+      "thumbnail": null,
+      "review_status": "candidate",
+      "visibility": "public-source-unreviewed",
+      "group_id": "citl:Website",
+      "display": "standard"
+    }
+  ],
+  "sources": [
+    {
+      "repository": "JimWentworth/GenAI",
+      "source_blob_sha": "e57fbbdf32990e2c60282b2c75f204b2522acfae"
+    },
+    {
+      "repository": "JimWentworth/AI-Fluency",
+      "source_blob_sha": "7b1285a07f9e71ea6cfeb87c503c2150bc8fd45f"
+    },
+    {
+      "repository": "JimWentworth/CITL",
+      "source_blob_sha": "03c617f0a462a87d35a943909312999771c4876b"
     }
   ]
 }
