@@ -121,7 +121,7 @@ def main():
         groupname=groups.get(gid,{}).get("name","Unclassified artifacts")
         group_sections.append('<details class="artifact-group"><summary>'+esc(groupname)+' <span class="meta">· '+str(len(groupcards))+' records</span></summary><div class="cards">'+''.join(groupcards)+'</div></details>')
     names=[groups.get(gid,{}).get("name","Unclassified artifacts") for gid in cards_by_group]
-    artifact_body='<p>'+str(len(visible))+' visible records. '+('Local review mode: public-source candidates are not publication approvals. Collections and possible versions are provisional.' if args.review else 'Public-source resources. Page reachability checked; functionality and version comparisons remain under review.')+'</p>'+controls("Collection",names)+'<div class="group-actions"><button type="button" id="expand-groups">Expand all</button><button type="button" id="collapse-groups">Collapse all</button></div>'+''.join(group_sections)
+    artifact_body=''.join(group_sections)
     # Build a self-contained search index (works when opened from a ZIP).
     from html.parser import HTMLParser
     class Plain(HTMLParser):
