@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "id": "canvas-course-weekly",
+      "name": "Canvas course — weekly learning sequence",
+      "kind": "sequence",
+      "basis": "Numbered weekly pages in the same source directory",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "canvas-cartridge-tools",
+      "name": "Canvas Common Cartridge tools",
+      "kind": "collection",
+      "basis": "Related file upload and multipage packaging tools",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "h5p-interactions",
+      "name": "Interactive learning activities",
+      "kind": "collection",
+      "basis": "Shared H5P-Library source directory",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "model-taxonomy",
+      "name": "AI model taxonomy resources",
+      "kind": "collection",
+      "basis": "Shared model resource directory",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "faculty-course-design",
+      "name": "Faculty course design resources",
+      "kind": "collection",
+      "basis": "Shared course design source directory",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "prompting-resources",
+      "name": "Prompting and problem-solving resources",
+      "kind": "collection",
+      "basis": "Shared prompting source directory",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "ai-tools",
+      "name": "AI tool reference resources",
+      "kind": "collection",
+      "basis": "Shared tool resource directory",
+      "classification_status": "provisional"
+    }
+  ],
+  "possible_version_families": [
+    {
+      "title": "ai fluency certificate faq",
+      "artifact_ids": [
+        "genai:Demos/FAQs.html",
+        "genai:Demos/faq.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; equivalence and version order not verified"
+    },
+    {
+      "title": "qm proposal - weighted scoring sheet (0-10 scale)",
+      "artifact_ids": [
+        "genai:Demos/qmproposal_rubric.html",
+        "genai:Demos/qm_proposal_rubric.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; equivalence and version order not verified"
+    },
+    {
+      "title": "ai collaboration: three-way division of labor",
+      "artifact_ids": [
+        "genai:H5P-Library/activity2.html",
+        "genai:H5P-Library/activity2.1.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; equivalence and version order not verified"
+    },
+    {
+      "title": "ai model explorer",
+      "artifact_ids": [
+        "genai:LLMs/llm_explorer.html",
+        "genai:Models/AI_model_explorer.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; equivalence and version order not verified"
+    },
+    {
+      "title": "ai models - flip cards (accessible)",
+      "artifact_ids": [
+        "genai:Models/model_flipcards_accessible.html",
+        "genai:Models/model_flipcards.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; equivalence and version order not verified"
+    },
+    {
+      "title": "ai models: four lenses for a clear taxonomy",
+      "artifact_ids": [
+        "genai:Models/model_taxonomy4.html",
+        "genai:Models/model_taxonomy.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; equivalence and version order not verified"
+    },
+    {
+      "title": "beginner bias-testing scripts for llms",
+      "artifact_ids": [
+        "genai:Prompting/bias_testing_script.html",
+        "genai:Prompting/beginner_bias_testing_scripts.html"
+      ],
+      "status": "possible-related-version",
+      "basis": "Matching normalized title; equivalence and version order not verified"
+    }
+  ],
+  "notes": "Groups are navigational collections, not confirmed projects. Same title is a review signal, not proof of duplication. All files retained."
+}
