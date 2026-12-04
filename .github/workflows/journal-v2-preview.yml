@@ -14,7 +14,7 @@ jobs:
   preview:
     if: github.ref == 'refs/heads/knowledge-repository-v2'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
@@ -28,6 +28,12 @@ jobs:
         run: |
           python v2/build.py --output v2-preview
           python v2/validate.py v2-preview
+      - name: Install isolated browser for screenshot pilot
+        run: |
+          python -m pip install playwright==1.52.0
+          python -m playwright install --with-deps chromium
+      - name: Capture representative public artifacts
+        run: python v2/capture.py
       - name: Build and validate public-source candidate review
         run: |
           python v2/build.py --review --output v2-review
@@ -44,5 +50,12 @@ jobs:
         with:
           name: journal-v2-candidate-review
           path: v2-review/
+          retention-days: 14
+          if-no-files-found: error
+      - name: Upload capture evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: journal-v2-capture-evidence
+          path: v2-captures/
           retention-days: 14
           if-no-files-found: error
