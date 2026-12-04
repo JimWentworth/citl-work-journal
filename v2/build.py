@@ -52,12 +52,14 @@ def main():
         page("journal/"+d+".html",title(s),render("\n".join(s.splitlines()[1:])),1)
     recent=list(weeks.items())
     home='<section class="profile"><p class="eyebrow">About me</p><h2>Jim Wentworth</h2><p class="role">Associate Director, AI Strategist · Center for Innovation in Teaching &amp; Learning · University of Illinois Urbana-Champaign</p><p>My work focuses on responsible generative AI integration in higher education, faculty development, instructional innovation, and institutional strategy. I collaborate with colleagues across campus to explore emerging technologies, develop learning resources, and support practical applications in teaching and learning.</p><p>This journal is an evolving record of that work: a place to document progress, reconnect with resources I have created, follow projects over time, and reflect on contributions and outcomes. It is a personal professional record rather than an official university publication or an exhaustive account of my work.</p><div class="profile-links">'+link("projects/index.html","Explore projects")+' · '+link("artifacts/index.html","Find artifacts")+' · '+link("reports/index.html","Generate a report")+'</div></section>'
+    home+="<!-- GLOBAL_SEARCH -->"
+    home+='<div id="journal-default">'
     if recent:
         d,s=recent[0]
         home+='<section class="latest"><p class="eyebrow">LATEST WEEK · '+d+'</p><h2>'+link("journal/"+d+".html",title(s))+'</h2>'+render("\n".join(s.splitlines()[1:]))+'</section>'
     home+='<h2>Earlier entries</h2>'+''.join('<p>'+link("journal/"+d+".html",title(s))+'</p>' for d,s in recent[1:6])
     home+='<p>'+link("archive/index.html","Browse all years")+'</p>'
-    page("index.html","Professional journal",home)
+    home+="</div>"
     years=sorted(set(d[:4] for d in weeks)|{p.stem for p in (ROOT/"archive").glob("????.md")},reverse=True)
     page("archive/index.html","Annual archives","".join('<p>'+link(y+".html",y)+'</p>' for y in years),1)
     for y in years:
@@ -74,13 +76,45 @@ def main():
     page("projects/index.html","Projects",'<p>Project timelines derived from weekly entries. '+str(sum(a["project_id"] is None for a in activities))+' activities await classification.</p>'+controls("Category",[p["category"] for p in projects])+'<div class="cards">'+''.join(projectcards)+'</div>',1)
     visible=[a for a in artifacts if a.get("visibility")=="public" and a.get("review_status")=="approved"]
     if args.review: visible += [a for a in artifacts if a.get("visibility")=="public-source-unreviewed"]
+    import hashlib
+    def artifact_anchor(a): return "artifact-"+hashlib.sha256(a["id"].encode()).hexdigest()[:16]
     cards=[]
     for a in visible:
         image='<div class="placeholder">Preview not captured</div>'
         # Do not load remote thumbnails or expose unverified destinations.
         dest=link(a["live_url"],"Open artifact") if a.get("live_url") and a.get("url_status")=="verified" else '<span class="meta">Destination not verified</span>'
-        cards.append(card(esc(a["title"]),image+'<p class="meta">'+esc(a["collection"])+' · '+esc(a["type"])+'</p><p>'+esc(a.get("description") or "Description pending")+'</p>'+dest,a["collection"]," ".join([a["title"],a["collection"],a.get("description") or ""]+a.get("tags",[]))))
+        cards.append(card(esc(a["title"]),image+'<p class="meta">'+esc(a["collection"])+' · '+esc(a["type"])+'</p><p>'+esc(a.get("description") or "Description pending")+'</p>'+dest,a["collection"]," ".join([a["title"],a["collection"],a.get("description") or ""]+a.get("tags",[]))).replace('<article class="item"','<article id="'+artifact_anchor(a)+'" class="item"',1))
     page("artifacts/index.html","Artifact library",'<p>'+str(len(visible))+' visible records. '+('Local review mode: public-source candidates are not publication approvals.' if args.review else 'Only approved records appear here.')+'</p>'+controls("Collection",[a["collection"] for a in visible])+'<div class="cards">'+''.join(cards)+'</div>',1)
+    # Build a self-contained search index (works when opened from a ZIP).
+    from html.parser import HTMLParser
+    class Plain(HTMLParser):
+        def __init__(self): super().__init__(); self.parts=[]
+        def handle_data(self,d): self.parts.append(d)
+    def plain(md):
+        p=Plain(); p.feed(render(md)); return " ".join(" ".join(p.parts).split())
+    def sections(s):
+        chunks=re.split(r"^## (.+)$",s,flags=re.M)
+        return [(chunks[i],chunks[i+1]) for i in range(1,len(chunks),2)]
+    index=[]
+    for d,s in weeks.items():
+        matches=[a for a in activities if a["journal_date"]==d]
+        for heading,content in sections(s):
+            a=next((a for a in matches if a["section"]==heading),{})
+            index.append({"type":"Journal","title":heading,"year":d[:4],"date":d,"projects":[a["project_id"]] if a.get("project_id") else [],"text":plain(content),"url":"journal/"+d+".html"})
+        index.append({"type":"Journal","title":title(s),"year":d[:4],"date":d,"projects":list({a["project_id"] for a in matches if a.get("project_id")}),"text":plain(s.split("\n## ",1)[0]),"url":"journal/"+d+".html"})
+    for y in years:
+        p=ROOT/"archive"/(y+".md")
+        if p.exists():
+            for heading,content in sections(read(p)):
+                index.append({"type":"Archive","title":heading,"year":y,"projects":[],"text":plain(content),"url":"archive/"+y+".html"})
+    for p in projects:
+        index.append({"type":"Project","title":p["name"],"year":None,"projects":[p["id"]],"text":p["category"]+" · "+p["status"],"url":"projects/"+p["id"]+".html"})
+    for a in visible:
+        index.append({"type":"Artifact","title":a["title"],"year":None,"projects":[a["project_id"]] if a.get("project_id") else [],"text":" · ".join([a["collection"],a.get("description") or "Description pending"]+a.get("tags",[])),"url":"artifacts/index.html#"+artifact_anchor(a)})
+    payload=json.dumps(index,ensure_ascii=False).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
+    search_box='<section class="global-search" aria-labelledby="explore-title"><h2 id="explore-title">Explore my work</h2><label>Search across the repository<input type="search" id="global-query" placeholder="Activities, projects, topics and artifacts"></label><div class="global-filters"><label>Year<select id="global-year"><option value="">All years</option>'+''.join('<option>'+esc(y)+'</option>' for y in years)+'</select></label><label>Project<select id="global-project"><option value="">All projects</option>'+''.join('<option value="'+esc(p["id"])+'">'+esc(p["name"])+'</option>' for p in projects)+'</select></label><label>Content<select id="global-type"><option value="">Everything</option>'+''.join('<option>'+t+'</option>' for t in ["Journal","Project","Artifact","Archive"])+'</select></label><button type="button" id="global-reset">Clear filters</button></div><p class="meta">Dates and project associations are shown only when recorded; unknown values are excluded by corresponding filters.</p></section><section id="global-results" hidden aria-live="polite"><h2>Search results</h2><p id="global-count"></p><div id="global-items"></div><button type="button" id="global-more" hidden>Show more</button></section><script type="application/json" id="global-data">'+payload+'</script><script src="global-search.js" defer></script>'
+    shutil.copyfile(ROOT/"v2/global-search.js",out/"global-search.js")
+    page("index.html","Professional journal",home.replace("<!-- GLOBAL_SEARCH -->",search_box))
     report_data={"weeks":[{"date":d,"title":title(s)} for d,s in weeks.items()],"projects":projects,"activities":activities,"metrics":[m for m in metrics if m.get("visibility")=="public" and m.get("verification_status")=="verified"]}
     payload=json.dumps(report_data,ensure_ascii=False).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
     body='<p>Generate a report from documented journal activity. Select a period, project or category, then print or save the result as PDF.</p><div class="report-controls"><label>Period <select id="period"><option value="all">All recorded weeks</option><option value="year">Calendar year</option><option value="quarter">Calendar quarter</option><option value="custom">Custom dates</option></select></label><label>Year <select id="year">'+''.join('<option>'+esc(y)+'</option>' for y in years)+'</select></label><label>Quarter <select id="quarter">'+''.join('<option value="'+str(q)+'">Q'+str(q)+'</option>' for q in range(1,5))+'</select></label><label>From <input type="date" id="from"></label><label>Through <input type="date" id="through"></label><label>Project <select id="project"><option value="">All projects</option>'+''.join('<option value="'+esc(p["id"])+'">'+esc(p["name"])+'</option>' for p in projects)+'<option value="unclassified">Unclassified activities</option></select></label><label>Category <select id="report-category"><option value="">All categories</option>'+''.join('<option>'+esc(c)+'</option>' for c in sorted({p["category"] for p in projects}))+'</select></label><label>Keyword <input type="search" id="report-keyword" placeholder="Activity or project title"></label><label class="check"><input type="checkbox" id="include-activities" checked> Include activity details</label><button id="generate" type="button">Generate report</button><button id="print-report" type="button">Print / save PDF</button></div><section id="report-result" aria-live="polite"></section><script type="application/json" id="report-data">'+payload+'</script><script src="../report.js" defer></script><noscript>Enable JavaScript to generate a report.</noscript>'
