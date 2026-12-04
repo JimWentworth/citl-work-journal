@@ -23,7 +23,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-cartridge-tools"
     },
     {
       "id": "genai:Canvas/canvas-cc-packager.html",
@@ -44,7 +45,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-cartridge-tools"
     },
     {
       "id": "genai:Canvas/Canvas_Page.html",
@@ -63,7 +65,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     },
     {
       "id": "genai:Canvas/canvas_page2.html",
@@ -82,7 +85,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     },
     {
       "id": "genai:Canvas/web_resources/week10.html",
@@ -101,7 +105,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-course-weekly"
     },
     {
       "id": "genai:Canvas/web_resources/week11.html",
@@ -120,7 +125,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-course-weekly"
     },
     {
       "id": "genai:Canvas/web_resources/week12.html",
@@ -139,7 +145,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-course-weekly"
     },
     {
       "id": "genai:Canvas/web_resources/week13.html",
@@ -158,7 +165,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-course-weekly"
     },
     {
       "id": "genai:Canvas/web_resources/week14.html",
@@ -177,7 +185,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-course-weekly"
     },
     {
       "id": "genai:Canvas/web_resources/week15.html",
@@ -196,7 +205,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-course-weekly"
     },
     {
       "id": "genai:Canvas/web_resources/week01.html",
@@ -215,7 +225,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-course-weekly"
     },
     {
       "id": "genai:Canvas/web_resources/week02.html",
@@ -234,7 +245,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-course-weekly"
     },
     {
       "id": "genai:Canvas/web_resources/week03.html",
@@ -253,7 +265,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-course-weekly"
     },
     {
       "id": "genai:Canvas/web_resources/week04.html",
@@ -272,7 +285,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-course-weekly"
     },
     {
       "id": "genai:Canvas/web_resources/week05.html",
@@ -291,7 +305,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-course-weekly"
     },
     {
       "id": "genai:Canvas/web_resources/week06.html",
@@ -310,7 +325,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-course-weekly"
     },
     {
       "id": "genai:Canvas/web_resources/week07.html",
@@ -329,7 +345,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-course-weekly"
     },
     {
       "id": "genai:Canvas/web_resources/week08.html",
@@ -348,7 +365,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-course-weekly"
     },
     {
       "id": "genai:Canvas/web_resources/week09.html",
@@ -367,7 +385,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "canvas-course-weekly"
     },
     {
       "id": "genai:Course-Design/Faculty_AI_Course_Design_Library.html",
@@ -389,7 +408,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "faculty-course-design"
     },
     {
       "id": "genai:Course-Design/Blooms-Sorterv1.html",
@@ -411,7 +431,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "faculty-course-design"
     },
     {
       "id": "genai:Course-Design/workload-calculator.html",
@@ -430,7 +451,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "faculty-course-design"
     },
     {
       "id": "genai:Course-Design/qm_check.html",
@@ -449,7 +471,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "faculty-course-design"
     },
     {
       "id": "genai:Demos/FAQs.html",
@@ -468,7 +491,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     },
     {
       "id": "genai:Demos/faq.html",
@@ -487,7 +511,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     },
     {
       "id": "genai:Demos/etext.html",
@@ -506,7 +531,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     },
     {
       "id": "genai:Demos/ind_learning.html",
@@ -525,7 +551,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     },
     {
       "id": "genai:Demos/info.html",
@@ -544,7 +571,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     },
     {
       "id": "genai:Demos/mechanics.html",
@@ -563,7 +591,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     },
     {
       "id": "genai:Demos/copilot_draft.html",
@@ -582,7 +611,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     },
     {
       "id": "genai:Demos/qmproposal_rubric.html",
@@ -601,7 +631,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     },
     {
       "id": "genai:Demos/qm_proposal_rubric.html",
@@ -620,7 +651,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     },
     {
       "id": "genai:Demos/read_aloud_cognitive_concern_highlight.html",
@@ -639,7 +671,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     },
     {
       "id": "genai:H5P-Library/activity2.html",
@@ -658,7 +691,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/activity2.1.html",
@@ -677,7 +711,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/interaction_workflow_builder.html",
@@ -696,7 +731,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/17_adaptive_followup.html",
@@ -715,7 +751,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/27_audio_prompt_response.html",
@@ -734,7 +771,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/08_bias_probe_next_word.html",
@@ -753,7 +791,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/22_categorize_buckets.html",
@@ -772,7 +811,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/26_chat_simulation_role_prompt.html",
@@ -791,7 +831,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/customize.html",
@@ -810,7 +851,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/inquiry.html",
@@ -829,7 +871,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/23_concept_map_builder.html",
@@ -848,7 +891,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/15_confidence_question.html",
@@ -867,7 +911,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/interaction_layers_match.html",
@@ -886,7 +931,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/11_pairs_click_match.html",
@@ -905,7 +951,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/interaction_ethics_risk.html",
@@ -924,7 +971,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/12_ethics_self_check.html",
@@ -943,7 +991,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/09_flashcards_model_tool_agent.html",
@@ -962,7 +1011,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/01_mcq_basics.html",
@@ -981,7 +1031,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/20_generate_evaluate_compare.html",
@@ -1000,7 +1051,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/02_true_false_guardrails.html",
@@ -1019,7 +1071,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/10_hotspots_risks.html",
@@ -1038,7 +1091,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/13_image_mcq.html",
@@ -1057,7 +1111,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/21_timeline_milestones.html",
@@ -1076,7 +1131,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/25_interactive_video.html",
@@ -1095,7 +1151,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/loop.html",
@@ -1114,7 +1171,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/branch.html",
@@ -1133,7 +1191,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/04_fill_in_blank.html",
@@ -1152,7 +1211,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/03_drag_match_terms.html",
@@ -1171,7 +1231,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/07_prompt_improvement_lab.html",
@@ -1190,7 +1251,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/refinement.html",
@@ -1209,7 +1271,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/19_scenario_reflection_journal.html",
@@ -1228,7 +1291,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/06_scenario_branching.html",
@@ -1247,7 +1311,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/14_select_all_apply.html",
@@ -1266,7 +1331,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/18_short_answer_keywords.html",
@@ -1285,7 +1351,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/05_sort_workflow.html",
@@ -1304,7 +1371,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/24_step_by_step_accordion.html",
@@ -1323,7 +1391,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/temp.html",
@@ -1342,7 +1411,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/16_timed_quickfire.html",
@@ -1361,7 +1431,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:H5P-Library/critique.html",
@@ -1380,7 +1451,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "h5p-interactions"
     },
     {
       "id": "genai:LLMs/llm_explorer.html",
@@ -1399,7 +1471,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     },
     {
       "id": "genai:LLMs/llm_context_window_comparison.html",
@@ -1418,7 +1491,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     },
     {
       "id": "genai:genai-teaching-learning-hybrid.html",
@@ -1437,7 +1511,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     },
     {
       "id": "genai:Models/AI_model_explorer.html",
@@ -1460,7 +1535,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "model-taxonomy"
     },
     {
       "id": "genai:Models/model_flipcards_accessible.html",
@@ -1479,7 +1555,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "model-taxonomy"
     },
     {
       "id": "genai:Models/model_flipcards.html",
@@ -1498,7 +1575,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "model-taxonomy"
     },
     {
       "id": "genai:Models/model_taxonomy4.html",
@@ -1517,7 +1595,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "model-taxonomy"
     },
     {
       "id": "genai:Models/model_taxonomy.html",
@@ -1536,7 +1615,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "model-taxonomy"
     },
     {
       "id": "genai:Models/model_taxonomy7.html",
@@ -1555,7 +1635,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "model-taxonomy"
     },
     {
       "id": "genai:Models/genai-model-taxonomy.html",
@@ -1574,7 +1655,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "model-taxonomy"
     },
     {
       "id": "genai:Prompting/bias_testing_script.html",
@@ -1596,7 +1678,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "prompting-resources"
     },
     {
       "id": "genai:Prompting/beginner_bias_testing_scripts.html",
@@ -1615,7 +1698,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "prompting-resources"
     },
     {
       "id": "genai:Prompting/pattern_match_exercise.html",
@@ -1634,7 +1718,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "prompting-resources"
     },
     {
       "id": "genai:Prompting/problem-solving-patterns-UIUC-standalone-single-select.html",
@@ -1653,7 +1738,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "prompting-resources"
     },
     {
       "id": "genai:Prompting/prompt-patterns-flipcards.html",
@@ -1672,7 +1758,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "prompting-resources"
     },
     {
       "id": "genai:Prompting/uncertainty_prompts.html",
@@ -1694,7 +1781,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "prompting-resources"
     },
     {
       "id": "genai:Tools/ai-tools-flipcards.html",
@@ -1717,7 +1805,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-tools"
     },
     {
       "id": "genai:Tools/ai_tools_cards.html",
@@ -1736,7 +1825,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-tools"
     },
     {
       "id": "genai:Tools/GenAI_Tools.html",
@@ -1759,7 +1849,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": "ai-tools"
     },
     {
       "id": "genai:Training/individualized_learning.html",
@@ -1778,7 +1869,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     },
     {
       "id": "genai:Training/glossary.html",
@@ -1797,7 +1889,8 @@
       "url_status": "unverified",
       "thumbnail": null,
       "review_status": "candidate",
-      "visibility": "public-source-unreviewed"
+      "visibility": "public-source-unreviewed",
+      "group_id": null
     }
   ]
 }
