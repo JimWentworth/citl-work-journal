@@ -18,8 +18,10 @@ def link(url,label): return '<a href="'+esc(url)+'">'+esc(label)+'</a>'
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--output",default=str(ROOT/"v2-preview"))
+    ap.add_argument("--production",action="store_true",help="Generate production styling and preserve legacy journal URLs")
     ap.add_argument("--review",action="store_true",help="Include public-source unreviewed candidates in a local review build")
     args=ap.parse_args()
+    if args.production and args.review: ap.error("Production cannot include review candidates")
     out=Path(args.output).resolve()
     if out==ROOT or ROOT not in out.parents or out.name not in ("v2-preview","v2-review"):
         raise ValueError("Use an isolated v2-preview or v2-review directory inside the repository")
@@ -42,12 +44,19 @@ def main():
     if out.exists(): shutil.rmtree(out)
     out.mkdir()
     shutil.copyfile(ROOT/"v2/site.css",out/"site.css")
+    if args.production:
+        for folder in ("journal","archive"):
+            for source in (ROOT/folder).glob("*.md"):
+                dest=out/folder/source.name; dest.parent.mkdir(parents=True,exist_ok=True); shutil.copyfile(source,dest)
+        for name in ("initiatives.md","resources.md","index.md"):
+            if (ROOT/name).is_file(): shutil.copyfile(ROOT/name,out/name)
+        if (ROOT/"assets").is_dir(): shutil.copytree(ROOT/"assets",out/"assets")
     shutil.copyfile(ROOT/"v2/search.js",out/"search.js")
     def page(path,heading,body,depth=0):
         prefix="../"*depth
         nav="".join(link(prefix+u,t) for u,t in [("index.html","Journal"),("projects/index.html","Projects"),("artifacts/index.html","Artifacts"),("reports/index.html","Reports"),("archive/index.html","Archive")])
         p=out/path; p.parent.mkdir(parents=True,exist_ok=True)
-        p.write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(heading)+' | Professional knowledge repository</title><link rel="stylesheet" href="'+prefix+'site.css"></head><body><header><div class="shell"><p class="eyebrow">AI STRATEGIST · DEVELOPMENT PREVIEW</p><a class="brand" href="'+prefix+'index.html">Weekly Journal</a><nav aria-label="Main navigation">'+nav+'</nav></div></header><main class="shell"><h1>'+esc(heading)+'</h1>'+body+'</main><footer class="shell">Personal professional record · Development preview · Not an official university publication</footer><script src="'+prefix+'search.js"></script></body></html>',encoding="utf-8")
+        p.write_text('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(heading)+' | Professional knowledge repository</title><link rel="stylesheet" href="'+prefix+'site.css"></head><body><header><div class="shell"><p class="eyebrow">AI STRATEGIST'+('' if args.production else ' · DEVELOPMENT PREVIEW')+'</p><a class="brand" href="'+prefix+'index.html">Weekly Journal</a><nav aria-label="Main navigation">'+nav+'</nav></div></header><main class="shell"><h1>'+esc(heading)+'</h1>'+body+'</main><footer class="shell">Personal professional record'+('' if args.production else ' · Development preview')+' · Not an official university publication</footer><script src="'+prefix+'search.js"></script></body></html>',encoding="utf-8")
     def controls(label,options):
         return '<div class="filters"><label>Search <input type="search" id="query" placeholder="Search titles and descriptions"></label><label>'+esc(label)+' <select id="category"><option value="">All</option>'+''.join('<option>'+esc(o)+'</option>' for o in sorted(set(options)))+'</select></label><p id="count" aria-live="polite"></p><label class="archive-toggle"><input type="checkbox" id="show-archived"> Include archived</label></div>'
     def card(heading,body,category="",search=""):
@@ -57,12 +66,12 @@ def main():
     recent=list(weeks.items())
     home='<section class="profile"><p class="eyebrow">About me</p><h2>Jim Wentworth</h2><p class="role">Associate Director, AI Strategist · Center for Innovation in Teaching &amp; Learning · University of Illinois Urbana-Champaign</p><p>My work focuses on responsible generative AI integration in higher education, faculty development, instructional innovation, and institutional strategy. I collaborate with colleagues across campus to explore emerging technologies, develop learning resources, and support practical applications in teaching and learning.</p><p>This journal is an evolving record of that work: a place to document progress, reconnect with resources I have created, follow projects over time, and reflect on contributions and outcomes. It is a personal professional record rather than an official university publication or an exhaustive account of my work.</p><div class="profile-links">'+link("projects/index.html","Explore projects")+' · '+link("artifacts/index.html","Find artifacts")+' · '+link("reports/index.html","Generate a report")+'</div></section>'
     home+="<!-- GLOBAL_SEARCH -->"
-    home+='<div id="journal-default">'
+    home+='<div id="journal-default"><span id="journal"></span>'
     if recent:
         d,s=recent[0]
-        home+='<section class="latest"><p class="eyebrow">LATEST WEEK · '+d+'</p><h2>'+link("journal/"+d+".html",title(s))+'</h2>'+render("\n".join(s.splitlines()[1:]))+'</section>'
+        home+='<section id="'+esc(d)+'" class="latest"><p class="eyebrow">LATEST WEEK · '+d+'</p><h2>'+link("journal/"+d+".html",title(s))+'</h2>'+render("\n".join(s.splitlines()[1:]))+'</section>'
     home+='<section class="featured-projects"><h2>Featured initiatives</h2><div class="cards">'+''.join(card(link("projects/"+p["id"]+".html",p["name"]),"<p>"+esc(p["category"])+"</p>") for p in projects if p.get("display")=="featured")+'</div></section>'
-    home+='<h2>Earlier entries</h2>'+''.join('<p>'+link("journal/"+d+".html",title(s))+'</p>' for d,s in recent[1:6])
+    home+='<h2>Earlier entries</h2>'+''.join('<p id="'+esc(d)+'">'+link("journal/"+d+".html",title(s))+'</p>' for d,s in recent[1:])
     home+='<p>'+link("archive/index.html","Browse all years")+'</p>'
     home+="</div>"
     years=sorted(set(d[:4] for d in weeks)|{p.stem for p in (ROOT/"archive").glob("????.md")},reverse=True)
@@ -86,7 +95,7 @@ def main():
     import hashlib
     def artifact_anchor(a): return "artifact-"+hashlib.sha256(a["id"].encode()).hexdigest()[:16]
     capture_dir=ROOT/"v2-captures"
-    captures=json.loads((capture_dir/"results.json").read_text()) if args.review and (capture_dir/"results.json").exists() else {}
+    captures=json.loads((capture_dir/"results.json").read_text()) if (capture_dir/"results.json").exists() else {}
     grouping=json.loads((DATA/"groups.json").read_text())
     groups={g["id"]:g for g in grouping["groups"]}
     assert all(a.get("group_id") is None or a["group_id"] in groups for a in artifacts), "Invalid collection reference"
@@ -98,12 +107,12 @@ def main():
         dest=link(a["live_url"],"Open artifact") if a.get("live_url") and a.get("url_status")=="verified" else '<span class="meta">Destination not verified</span>'
         capture=captures.get(a["id"],{})
         name=capture.get("thumbnail")
-        if args.review and capture.get("status")=="reachable" and name and re.fullmatch(r"[a-f0-9]{16}\.jpg",name) and (capture_dir/name).is_file():
+        if (args.review or (a.get("visibility")=="public" and a.get("review_status")=="approved")) and capture.get("status")=="reachable" and name and re.fullmatch(r"[a-f0-9]{16}\.jpg",name) and (capture_dir/name).is_file():
             (out/"thumbnails").mkdir(exist_ok=True)
             shutil.copyfile(capture_dir/name,out/"thumbnails"/name)
             image='<img class="artifact-preview" loading="lazy" src="../thumbnails/'+esc(name)+'" alt="'+esc(a["title"])+' screenshot">'
             if capture.get("url")==a.get("candidate_url"):
-                dest=link(capture["url"],"Open reachable page")+'<p class="meta">Screenshot pilot; functionality and publication approval pending.</p>'
+                dest=link(capture["url"],"Open artifact")+'<p class="meta">'+("Screenshot pilot; functionality and publication approval pending." if args.review else "Captured public page; functionality not independently verified.")+'</p>'
         gid=a.get("group_id") or "ungrouped"
         groupname=groups.get(gid,{}).get("name","Unclassified artifacts")
         flag='<p class="meta">Possible related version — comparison pending</p>' if a["id"] in possible_versions else ""
@@ -149,5 +158,6 @@ def main():
     body='<p>Generate a report from documented journal activity. Select a period, project or category, then print or save the result as PDF.</p><div class="report-controls"><label>Period <select id="period"><option value="all">All recorded weeks</option><option value="year">Calendar year</option><option value="quarter">Calendar quarter</option><option value="custom">Custom dates</option></select></label><label>Year <select id="year">'+''.join('<option>'+esc(y)+'</option>' for y in years)+'</select></label><label>Quarter <select id="quarter">'+''.join('<option value="'+str(q)+'">Q'+str(q)+'</option>' for q in range(1,5))+'</select></label><label>From <input type="date" id="from"></label><label>Through <input type="date" id="through"></label><label>Project <select id="project"><option value="">All projects</option>'+''.join('<option value="'+esc(p["id"])+'">'+esc(p["name"])+'</option>' for p in projects)+'<option value="unclassified">Unclassified activities</option></select></label><label>Category <select id="report-category"><option value="">All categories</option>'+''.join('<option>'+esc(c)+'</option>' for c in sorted({p["category"] for p in projects}))+'</select></label><label>Keyword <input type="search" id="report-keyword" placeholder="Activity or project title"></label><label class="check"><input type="checkbox" id="include-activities" checked> Include activity details</label><button id="generate" type="button">Generate report</button><button id="print-report" type="button">Print / save PDF</button></div><section id="report-result" aria-live="polite"></section><script type="application/json" id="report-data">'+payload+'</script><script src="../report.js" defer></script><noscript>Enable JavaScript to generate a report.</noscript>'
     shutil.copyfile(ROOT/"v2/report.js",out/"report.js")
     page("reports/index.html","Generate a report",body,1)
+    if args.production: (out/".nojekyll").touch()
     print(json.dumps({"weeks":len(weeks),"years":len(years),"projects":len(projects),"activities":len(activities),"artifact_candidates":len(artifacts),"visible_artifacts":len(visible),"metric_observations":len(metrics),"html_pages":len(list(out.rglob("*.html")))},indent=2))
 if __name__=="__main__": main()
