@@ -4206,7 +4206,8 @@
       "review_status": "approved",
       "visibility": "public",
       "group_id": "ai-fluency:Workshops",
-      "display": "standard"
+      "display": "featured",
+      "pin_order": 4
     },
     {
       "id": "ai-fluency:Workshops/feb16/temperature.html",
@@ -6160,7 +6161,8 @@
       "review_status": "approved",
       "visibility": "public",
       "group_id": "citl:Studio",
-      "display": "standard"
+      "display": "featured",
+      "pin_order": 5
     },
     {
       "id": "citl:Studio/Summer_AI_Studio_Outcomes_final.html",
