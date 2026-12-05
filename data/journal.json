@@ -14340,7 +14340,7 @@
       "search_text": "Jim Wentworth VR@Illinois VR@Illinois Illinois Media Space",
       "display": "standard",
       "pin_order": 0,
-      "thumbnail": null,
+      "thumbnail": "../thumbnails/VR.png",
       "destination": "https://mediaspace.illinois.edu/channel/channelid/103591181",
       "source_platform": "Illinois Media Space",
       "registered_at": "2026-12-05T19:06:33.656Z"
@@ -14578,6 +14578,42 @@
       "destination": "https://vivo.colorado.edu/vitas/130482.pdf#page=7",
       "source_platform": "University of Colorado",
       "registered_at": "2026-12-05T19:06:33.656Z"
+    },
+    {
+      "id": "artifact-visual-communication-collection",
+      "title": "Visual Communication",
+      "description": "The Publish.Illinois collection of Jim Wentworth’s teaching materials on visual literacy, screen capture, and reflection.",
+      "type": "Website",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "Visual Communication",
+      "url": "../artifacts/index.html#artifact-visual-communication-collection",
+      "search_text": "Visual Communication The Publish.Illinois collection of Jim Wentworth’s teaching materials on visual literacy, screen capture, and reflection.",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/viscom.png",
+      "destination": "https://publish.illinois.edu/teaching-and-learning/visual-communications/author/jwentworillinois-edu/",
+      "source_platform": "Publish.Illinois",
+      "registered_at": "2026-12-05T19:18:11.806Z"
+    },
+    {
+      "id": "artifact-vr-illinois-website",
+      "title": "VR@Illinois — Campus Website",
+      "description": "The University of Illinois resource hub for virtual, augmented, and extended reality, with campus facilities, teaching examples, courses, and equipment resources.",
+      "type": "Website",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "VR@Illinois",
+      "url": "../artifacts/index.html#artifact-vr-illinois-website",
+      "search_text": "VR@Illinois — Campus Website The University of Illinois resource hub for virtual, augmented, and extended reality, with campus facilities, teaching examples, courses, and equipment resources.",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/VR.png",
+      "destination": "https://vr.illinois.edu/",
+      "source_platform": "University of Illinois",
+      "registered_at": "2026-12-05T19:18:11.806Z"
     }
   ],
   "metrics": [
