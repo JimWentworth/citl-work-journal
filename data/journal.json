@@ -485,10 +485,11 @@
       "search_text": "CITL generative AI fluency certificate workshop AI literacy collaboration multimodal YouTube video",
       "display": "standard",
       "pin_order": 0,
-      "thumbnail": null,
+      "thumbnail": "../thumbnails/video-placeholder.svg",
       "destination": "https://www.youtube.com/watch?v=x_eN3xVpqMg",
       "source_platform": "YouTube",
-      "discovered_date": "2026-12-05"
+      "discovered_date": "2026-12-05",
+      "thumbnail_status": "placeholder — actual video preview pending"
     },
     {
       "id": "artifact-video-hands-on-introduction-to-generative-ai",
@@ -503,10 +504,11 @@
       "search_text": "hands-on introduction to generative ai genai workshop uiuc faculty development google vids video",
       "display": "standard",
       "pin_order": 0,
-      "thumbnail": null,
+      "thumbnail": "../thumbnails/video-placeholder.svg",
       "destination": "https://docs.google.com/videos/d/1krzgT6u2kovuIdVvBnaJjYOC2RQmzaKcLjB1AJzLZuI/play",
       "source_platform": "Google Drive",
-      "discovered_date": "2026-12-05"
+      "discovered_date": "2026-12-05",
+      "thumbnail_status": "placeholder — actual video preview pending"
     },
     {
       "title": "8 Lenses for AI Integration — Summer AI Studio",
@@ -13624,11 +13626,12 @@
       "search_text": "mechanisms of visual attention learning science cognition google vids video",
       "display": "standard",
       "pin_order": 0,
-      "thumbnail": null,
+      "thumbnail": "../thumbnails/video-placeholder.svg",
       "destination": "https://docs.google.com/videos/d/1qIP6suFgvb6RC4ZXBijflGQCJ05zpjNms9uUG6bDd7c/play",
       "source_platform": "Google Drive",
       "discovered_date": "2026-12-05",
-      "registered_date": "2026-12-05"
+      "registered_date": "2026-12-05",
+      "thumbnail_status": "placeholder — actual video preview pending"
     },
     {
       "id": "artifact-video-learning-brain-metacognition",
@@ -13645,11 +13648,12 @@
       "search_text": "the learning brain metacognition learning science google vids video",
       "display": "standard",
       "pin_order": 0,
-      "thumbnail": null,
+      "thumbnail": "../thumbnails/video-placeholder.svg",
       "destination": "https://docs.google.com/videos/d/1AYH8qEDignwp3D9Hp03A0ysDInbmUv_rlvoOzC-rC1k/play",
       "source_platform": "Google Drive",
       "discovered_date": "2026-12-05",
-      "registered_date": "2026-12-05"
+      "registered_date": "2026-12-05",
+      "thumbnail_status": "placeholder — actual video preview pending"
     }
   ],
   "metrics": []
