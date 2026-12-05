@@ -309,6 +309,7 @@
         "Plan follow-up applied workshops using faculty-developed examples"
       ],
       "key_artifact_ids": [
+        "artifact-citl-summer-ai-studio-website",
         "artifact-2b4ee28f9c1c83df",
         "artifact-claude-3812de01-4d1a-4f85-98cf-4171cc240aac",
         "artifact-7b5a622ada5ca534",
@@ -356,7 +357,8 @@
         "Develop",
         "Implement"
       ],
-      "program_phases_note": "Studio design sequence; not a measured completion rate for individual faculty projects."
+      "program_phases_note": "Studio design sequence; not a measured completion rate for individual faculty projects.",
+      "thumbnail": "https://citl.illinois.edu/sites/default/files/styles/max_1300x1300/public/SummerAIStudioBanner.png?itok=e1v9IE4_"
     },
     {
       "id": "ai-fluency",
@@ -13889,6 +13891,29 @@
       "discovered_date": "2026-12-05",
       "registered_date": "2026-12-05",
       "thumbnail_status": "placeholder — actual video preview pending"
+    },
+    {
+      "id": "artifact-citl-summer-ai-studio-website",
+      "title": "Summer AI Studio — Official CITL Program Website",
+      "description": "Public program website describing the Provost-initiated five-week Summer AI Studio, its faculty course-redesign goals, weekly program timeline, expected deliverables, AI integration examples and campus support ecosystem. The page documents the planned program rather than completed cohort outcomes.",
+      "type": "HTML",
+      "collection": "Faculty development",
+      "source_platform": "University of Illinois",
+      "destination": "https://citl.illinois.edu/summer-ai-studio",
+      "url": "../artifacts/index.html#artifact-citl-summer-ai-studio-website",
+      "date": null,
+      "year": null,
+      "projects": [
+        "summer-ai-studio"
+      ],
+      "search_text": "Summer AI Studio CITL official program website faculty development AI-enabled course studio curriculum design prototype peer review implementation",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "https://citl.illinois.edu/sites/default/files/styles/max_1300x1300/public/SummerAIStudioBanner.png?itok=e1v9IE4_",
+      "thumbnail_status": "Official page banner URL; image loading not independently verified",
+      "discovered_date": "2026-12-05",
+      "registered_at": "2026-12-05T17:05:37.206Z",
+      "access_status": "Public page text verified"
     }
   ],
   "metrics": [
