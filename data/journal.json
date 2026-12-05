@@ -268,6 +268,16 @@
       "milestones": [],
       "snapshot_updated": "2026-12-05",
       "record_kind": "collection"
+    },
+    {
+      "name": "AAC&U Presentation",
+      "category": "Conference",
+      "status": "planning",
+      "objective": "",
+      "progress": "",
+      "next_steps": "review submission and begin development of resource packet",
+      "display": "standard",
+      "id": "aac-u-presentation"
     }
   ],
   "activities": [
