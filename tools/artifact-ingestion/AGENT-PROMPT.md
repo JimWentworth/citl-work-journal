@@ -41,3 +41,6 @@ Keep private review materials out of the publication tree. Never push, create a 
 
 ## Repeat behavior
 For subsequent runs, accept a pasted list of URLs or an updated input-links.json. Read the newest registry, classify new versus existing, and repeat the same workflow. Only ask for essential missing access or approvals. Do not require the user to provide titles, descriptions or thumbnails that can be obtained through legitimate browser inspection.
+
+## Registration ordering
+For genuinely new artifact records, set registered_at to the actual UTC registration timestamp in ISO 8601 form and append new records to the registry array. Preserve registered_at on existing records during enrichment; never infer creation dates from registration. This ensures the latest three tiles update regardless of source platform.
