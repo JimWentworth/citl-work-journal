@@ -14642,6 +14642,31 @@
       "discovered_date": "2026-12-05",
       "access_status": "Drive anyone-with-link reader permission confirmed",
       "source_filename": "GenAI-Facilitating Learning Together"
+    },
+    {
+      "id": "artifact-drive-1IrPO-66xHWVrVw37KH9lon9xDwVobXVP",
+      "title": "Academic Integrity — Italian and French TA Training",
+      "description": "Six-slide draft presentation for Italian and French teaching assistants outlining the Illinois academic integrity process, evidence and findings, sanctions, appeals, FAIR reporting, limitations of AI detection, and approaches to making student work processes visible.",
+      "type": "PowerPoint",
+      "date": null,
+      "year": null,
+      "projects": [
+        "presentations"
+      ],
+      "collection": "Faculty development",
+      "url": "../artifacts/index.html#artifact-drive-1IrPO-66xHWVrVw37KH9lon9xDwVobXVP",
+      "search_text": "Academic integrity Italian French teaching assistants TA training FAIR Student Code generative AI detection assessment academic misconduct appeals PowerPoint presentation",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "thumbnail_status": "Title slide preview pending",
+      "destination": "https://docs.google.com/presentation/d/1IrPO-66xHWVrVw37KH9lon9xDwVobXVP/edit",
+      "source_platform": "Google Drive",
+      "registered_date": "2026-12-05",
+      "discovered_date": "2026-12-05",
+      "date_basis": "Original creation date unknown; Drive upload date 2026-12-05",
+      "access_status": "Drive anyone-with-link reader permission confirmed; source permissions unchanged",
+      "presentation_status": "Draft presentation material; delivery unverified"
     }
   ],
   "metrics": [
