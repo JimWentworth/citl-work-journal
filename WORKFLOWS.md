@@ -1,0 +1,13 @@
+# Operational workflows
+
+## Weekly review
+Friday 8 AM America/Chicago: prepare a private evidence-based review, not automatic publication. Export browser-local Capture work drafts and provide them to the review explicitly. Reconcile ChatGPT, repository, manual and approved external evidence. Confirm delivery, publication and outcomes separately. Approve public-safe narrative and links before committing.
+
+## Artifact registration and editing
+Search for existing IDs and destination URLs; inspect possible versions instead of automatically merging. Preserve original dates or leave unknown. Record actual date added separately. Verify sharing permission and use live destinations. Use generic thumbnails with explicit placeholder status when no approved preview exists. Export local management changes for reviewed incorporation into the central registry. Preserve pins, associations and unrelated fields. Clear local drafts only after verifying durable publication.
+
+## Build and release
+Use a clean checkout of the intended branch. Run python3 scripts/check_registry.py, then python3 scripts/build_site.py /tmp/citl-journal-stage (use a fresh directory outside the checkout). Review generated artifacts, reports and project pages, including curriculum associations, thumbnails, collapsed groups, search results, local edit/export and report evidence. Verify the GitHub Pages deployment independently. Record commit SHA, checks, limitations and rollback target. Never expose credentials or publish private drafts.
+
+## Reporting
+Select dates and project; distinguish recorded activity, contextual artifacts and outcome metrics. Do not treat newly registered historical artifacts as newly created work. Browser reports are deterministic; export evidence for AI narrative synthesis and review before sharing.
