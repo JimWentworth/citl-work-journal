@@ -7451,6 +7451,3762 @@
       "visibility": "public",
       "group_id": "repository-indexes",
       "display": "standard"
+    },
+    {
+      "id": "learning-brain:site/index.html",
+      "project_id": "learning-brain",
+      "title": "The Learning Brain — Complete collection",
+      "type": "HTML",
+      "collection": "Learning Brain · Collection overview",
+      "description": "Illustrated learning science resources across 11 thematic groups, with topic pages, activities, sources and accompanying videos where available.",
+      "tags": [
+        "Learning Brain",
+        "collection"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:overview",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/map/index.html",
+      "project_id": "learning-brain",
+      "title": "A map of the learning brain",
+      "type": "HTML",
+      "collection": "Learning Brain · Brain regions",
+      "description": "Which parts of the brain handle which parts of learning, and how they work together.",
+      "tags": [
+        "Learning Brain",
+        "Brain regions",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/map/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/map/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/map/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-01",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/hippocampus/index.html",
+      "project_id": "learning-brain",
+      "title": "The hippocampus: making new memories",
+      "type": "HTML",
+      "collection": "Learning Brain · Brain regions",
+      "description": "How new memories of facts and events form, told through the patient H.M.",
+      "tags": [
+        "Learning Brain",
+        "Brain regions",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/hippocampus/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/hippocampus/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/hippocampus/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-01",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/hipmap/index.html",
+      "project_id": "learning-brain",
+      "title": "The hippocampus as a map",
+      "type": "HTML",
+      "collection": "Learning Brain · Brain regions",
+      "description": "How cells in the hippocampus map where you are, and how places help memory.",
+      "tags": [
+        "Learning Brain",
+        "Brain regions",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/hipmap/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/hipmap/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/hipmap/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-01",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/ent/index.html",
+      "project_id": "learning-brain",
+      "title": "The entorhinal cortex: the brain’s grid",
+      "type": "HTML",
+      "collection": "Learning Brain · Brain regions",
+      "description": "The grid-like cells that track where you are as you move, and may help organize ideas.",
+      "tags": [
+        "Learning Brain",
+        "Brain regions",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/ent/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/ent/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/ent/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-01",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/pfc/index.html",
+      "project_id": "learning-brain",
+      "title": "The prefrontal cortex: the mind’s workbench",
+      "type": "HTML",
+      "collection": "Learning Brain · Brain regions",
+      "description": "Holding ideas in mind while you use them, and holding back habits.",
+      "tags": [
+        "Learning Brain",
+        "Brain regions",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/pfc/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/pfc/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/pfc/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-01",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/amy/index.html",
+      "project_id": "learning-brain",
+      "title": "The amygdala: why emotion sticks",
+      "type": "HTML",
+      "collection": "Learning Brain · Brain regions",
+      "description": "Why emotional events are remembered more strongly, and how fears are learned.",
+      "tags": [
+        "Learning Brain",
+        "Brain regions",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/amy/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/amy/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/amy/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-01",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/bg/index.html",
+      "project_id": "learning-brain",
+      "title": "The basal ganglia: habits and skills",
+      "type": "HTML",
+      "collection": "Learning Brain · Brain regions",
+      "description": "How repetition turns actions into habits and skills that run without thinking.",
+      "tags": [
+        "Learning Brain",
+        "Brain regions",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/bg/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/bg/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/bg/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-01",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/cer/index.html",
+      "project_id": "learning-brain",
+      "title": "The cerebellum: timing and practice",
+      "type": "HTML",
+      "collection": "Learning Brain · Brain regions",
+      "description": "How the brain corrects errors to fine-tune timing and movement.",
+      "tags": [
+        "Learning Brain",
+        "Brain regions",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/cer/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/cer/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/cer/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-01",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/see/index.html",
+      "project_id": "learning-brain",
+      "title": "Learning to see: faces and words",
+      "type": "HTML",
+      "collection": "Learning Brain · Brain regions",
+      "description": "How the visual system learns to recognise faces and read words.",
+      "tags": [
+        "Learning Brain",
+        "Brain regions",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/see/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/see/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/see/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-01",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/par/index.html",
+      "project_id": "learning-brain",
+      "title": "The parietal lobe: space, attention and number",
+      "type": "HTML",
+      "collection": "Learning Brain · Brain regions",
+      "description": "How the brain tracks space, directs attention and handles number.",
+      "tags": [
+        "Learning Brain",
+        "Brain regions",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/par/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/par/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/par/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-01",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/rew/index.html",
+      "project_id": "learning-brain",
+      "title": "The reward system: learning from surprise",
+      "type": "HTML",
+      "collection": "Learning Brain · Brain regions",
+      "description": "How surprise, better or worse than expected, drives learning.",
+      "tags": [
+        "Learning Brain",
+        "Brain regions",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/rew/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/rew/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/rew/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-01",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/team/index.html",
+      "project_id": "learning-brain",
+      "title": "Teamwork: how a memory moves through the brain",
+      "type": "HTML",
+      "collection": "Learning Brain · Brain regions",
+      "description": "How a memory travels from first experience to long-term storage.",
+      "tags": [
+        "Learning Brain",
+        "Brain regions",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/team/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/team/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/team/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-01",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb01/index.html",
+      "project_id": "learning-brain",
+      "title": "Neuroplasticity: your brain is not finished",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "How learning physically changes the brain, from single synapses to brain scans.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb01/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb01/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb01/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb02/index.html",
+      "project_id": "learning-brain",
+      "title": "Attention: a competition in the brain",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "Why attention decides what gets learned, and how easily it is pulled away.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb02/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb02/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb02/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb03/index.html",
+      "project_id": "learning-brain",
+      "title": "Priming: warming up the network",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "How a recent experience quietly shapes what you notice and think next.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb03/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb03/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb03/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb04/index.html",
+      "project_id": "learning-brain",
+      "title": "The power of prediction: learning from the gap",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "Why the brain is always predicting, and why errors drive learning.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb04/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb04/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb04/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb05/index.html",
+      "project_id": "learning-brain",
+      "title": "Focused and diffuse modes: why stepping away helps",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "Concentrating hard and letting the mind wander both have a part in solving problems.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb05/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb05/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb05/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb06/index.html",
+      "project_id": "learning-brain",
+      "title": "Working memory limits: why less is more",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "How little the mind can hold at once, and how to design around it.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb06/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb06/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb06/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb07/index.html",
+      "project_id": "learning-brain",
+      "title": "Storytelling: why stories stick",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "Why stories are easier to remember than lists of facts.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb07/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb07/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb07/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb08/index.html",
+      "project_id": "learning-brain",
+      "title": "Spatial memory: give ideas a place",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "How places and routes help us remember, from the hippocampus to memory palaces.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb08/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb08/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb08/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb09/index.html",
+      "project_id": "learning-brain",
+      "title": "Memory systems and automaticity: how skills run on their own",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "How practice turns effortful steps into skills that run on their own.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb09/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb09/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb09/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb10/index.html",
+      "project_id": "learning-brain",
+      "title": "Retrieval practice: pull it out to make it stay",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "Why recalling information builds memory better than rereading it.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb10/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb10/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb10/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb11/index.html",
+      "project_id": "learning-brain",
+      "title": "Spacing and sleep: time apart makes it last",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "Why spreading practice out, and sleeping on it, makes learning last.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb11/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb11/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb11/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb12/index.html",
+      "project_id": "learning-brain",
+      "title": "Errors and feedback: learning from the gap",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "How mistakes, followed by good feedback, help learning.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb12/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb12/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb12/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb13/index.html",
+      "project_id": "learning-brain",
+      "title": "Motivation and reward: make them want to know",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "What drives the effort to learn, and when rewards help or hurt.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb13/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb13/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb13/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb14/index.html",
+      "project_id": "learning-brain",
+      "title": "Stress and emotion: challenge, not threat",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "How stress and emotion strengthen some memories and block others.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb14/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb14/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb14/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb15/index.html",
+      "project_id": "learning-brain",
+      "title": "Adult plasticity and belief: earned, specific, kept by use",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "What adult brains can still change, and why beliefs about ability matter.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb15/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb15/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb15/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb16/index.html",
+      "project_id": "learning-brain",
+      "title": "Social learning: learning from each other",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "How we learn by watching, imitating and explaining to others.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb16/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb16/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb16/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb17/index.html",
+      "project_id": "learning-brain",
+      "title": "Metacognition: feeling you know is not knowing",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "Knowing what you know, and why we so often misjudge it.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb17/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb17/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb17/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/lb18/index.html",
+      "project_id": "learning-brain",
+      "title": "Transfer: same idea, new clothes",
+      "type": "HTML",
+      "collection": "Learning Brain · The Learning Brain",
+      "description": "Using what you learned in one place in a new one.",
+      "tags": [
+        "Learning Brain",
+        "The Learning Brain",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/lb18/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/lb18/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/lb18/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-02",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/m01/index.html",
+      "project_id": "learning-brain",
+      "title": "The life of a memory: encode, consolidate, retrieve",
+      "type": "HTML",
+      "collection": "Learning Brain · Memory",
+      "description": "The three stages of a memory, and how to tell which one failed.",
+      "tags": [
+        "Learning Brain",
+        "Memory",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/m01/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/m01/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/m01/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-03",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/m02/index.html",
+      "project_id": "learning-brain",
+      "title": "Attention is the gate: nothing gets in unattended",
+      "type": "HTML",
+      "collection": "Learning Brain · Memory",
+      "description": "Why splitting attention costs most while learning.",
+      "tags": [
+        "Learning Brain",
+        "Memory",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/m02/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/m02/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/m02/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-03",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/m03/index.html",
+      "project_id": "learning-brain",
+      "title": "Depth and meaning: what you think about is what you keep",
+      "type": "HTML",
+      "collection": "Learning Brain · Memory",
+      "description": "Why questions about meaning beat questions about letters.",
+      "tags": [
+        "Learning Brain",
+        "Memory",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/m03/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/m03/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/m03/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-03",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/m04/index.html",
+      "project_id": "learning-brain",
+      "title": "Make it, don’t take it: the generation effect",
+      "type": "HTML",
+      "collection": "Learning Brain · Memory",
+      "description": "Generating answers yourself, rather than reading them.",
+      "tags": [
+        "Learning Brain",
+        "Memory",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/m04/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/m04/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/m04/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-03",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/m05/index.html",
+      "project_id": "learning-brain",
+      "title": "Building on what’s there: prior knowledge",
+      "type": "HTML",
+      "collection": "Learning Brain · Memory",
+      "description": "How prior knowledge shapes what new learning sticks.",
+      "tags": [
+        "Learning Brain",
+        "Memory",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/m05/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/m05/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/m05/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-03",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/m06/index.html",
+      "project_id": "learning-brain",
+      "title": "From fragile to stable: consolidation",
+      "type": "HTML",
+      "collection": "Learning Brain · Memory",
+      "description": "How new memories are consolidated.",
+      "tags": [
+        "Learning Brain",
+        "Memory",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/m06/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/m06/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/m06/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-03",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/m07/index.html",
+      "project_id": "learning-brain",
+      "title": "What sleep does: filing the day",
+      "type": "HTML",
+      "collection": "Learning Brain · Memory",
+      "description": "Sleep’s part in making memories last.",
+      "tags": [
+        "Learning Brain",
+        "Memory",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/m07/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/m07/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/m07/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-03",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/m08/index.html",
+      "project_id": "learning-brain",
+      "title": "Reconsolidation: remembering opens a memory",
+      "type": "HTML",
+      "collection": "Learning Brain · Memory",
+      "description": "Recalled memories become changeable again.",
+      "tags": [
+        "Learning Brain",
+        "Memory",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/m08/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/m08/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/m08/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-03",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/m09/index.html",
+      "project_id": "learning-brain",
+      "title": "Why we forget: interference and lost paths",
+      "type": "HTML",
+      "collection": "Learning Brain · Memory",
+      "description": "Fading, interference and blocked retrieval.",
+      "tags": [
+        "Learning Brain",
+        "Memory",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/m09/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/m09/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/m09/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-03",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/m10/index.html",
+      "project_id": "learning-brain",
+      "title": "Cues and context: how memories come back",
+      "type": "HTML",
+      "collection": "Learning Brain · Memory",
+      "description": "Why the right cue brings a memory back.",
+      "tags": [
+        "Learning Brain",
+        "Memory",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/m10/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/m10/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/m10/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-03",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/m11/index.html",
+      "project_id": "learning-brain",
+      "title": "Retrieval rewrites memory",
+      "type": "HTML",
+      "collection": "Learning Brain · Memory",
+      "description": "Each recall strengthens and changes a memory.",
+      "tags": [
+        "Learning Brain",
+        "Memory",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/m11/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/m11/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/m11/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-03",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/m12/index.html",
+      "project_id": "learning-brain",
+      "title": "Designing for memory: from science to course",
+      "type": "HTML",
+      "collection": "Learning Brain · Memory",
+      "description": "Putting the memory series to work in teaching.",
+      "tags": [
+        "Learning Brain",
+        "Memory",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/m12/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/m12/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/m12/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-03",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/a01/index.html",
+      "project_id": "learning-brain",
+      "title": "Prediction machines: only one is trying to understand",
+      "type": "HTML",
+      "collection": "Learning Brain · Generative AI",
+      "description": "How brains and language models both predict, and how differently they learn.",
+      "tags": [
+        "Learning Brain",
+        "Generative AI",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/a01/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/a01/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/a01/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-04",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/a02/index.html",
+      "project_id": "learning-brain",
+      "title": "Offloading: what were you meant to learn?",
+      "type": "HTML",
+      "collection": "Learning Brain · Generative AI",
+      "description": "What to hand to notes, devices or AI, and what to keep in your own head.",
+      "tags": [
+        "Learning Brain",
+        "Generative AI",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/a02/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/a02/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/a02/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-04",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/a03/index.html",
+      "project_id": "learning-brain",
+      "title": "The jagged frontier: where AI helps and misleads",
+      "type": "HTML",
+      "collection": "Learning Brain · Generative AI",
+      "description": "Why AI helps on some tasks and misleads on others that look just as hard.",
+      "tags": [
+        "Learning Brain",
+        "Generative AI",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/a03/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/a03/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/a03/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-04",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/a04/index.html",
+      "project_id": "learning-brain",
+      "title": "Crutch or tutor: producing the answer is what teaches",
+      "type": "HTML",
+      "collection": "Learning Brain · Generative AI",
+      "description": "Why AI practice raised scores, then lowered exam results without it.",
+      "tags": [
+        "Learning Brain",
+        "Generative AI",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/a04/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/a04/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/a04/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-04",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/a05/index.html",
+      "project_id": "learning-brain",
+      "title": "A tutor built on learning science: design decides",
+      "type": "HTML",
+      "collection": "Learning Brain · Generative AI",
+      "description": "How a tutor built to make students think doubled learning gains.",
+      "tags": [
+        "Learning Brain",
+        "Generative AI",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/a05/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/a05/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/a05/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-04",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/a06/index.html",
+      "project_id": "learning-brain",
+      "title": "Confident and wrong: fluency is not understanding",
+      "type": "HTML",
+      "collection": "Learning Brain · Generative AI",
+      "description": "Why AI help raised scores, and people’s sense of their scores even more.",
+      "tags": [
+        "Learning Brain",
+        "Generative AI",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/a06/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/a06/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/a06/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-04",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/a07/index.html",
+      "project_id": "learning-brain",
+      "title": "Automation bias: practise disagreeing",
+      "type": "HTML",
+      "collection": "Learning Brain · Generative AI",
+      "description": "Why even experts follow a wrong machine, and how committing first helps.",
+      "tags": [
+        "Learning Brain",
+        "Generative AI",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/a07/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/a07/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/a07/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-04",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/a08/index.html",
+      "project_id": "learning-brain",
+      "title": "Thinking alongside AI: from making to checking",
+      "type": "HTML",
+      "collection": "Learning Brain · Generative AI",
+      "description": "Where critical thinking goes when people work with AI.",
+      "tags": [
+        "Learning Brain",
+        "Generative AI",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/a08/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/a08/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/a08/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-04",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/a09/index.html",
+      "project_id": "learning-brain",
+      "title": "Writing is thinking: protect an unaided stage",
+      "type": "HTML",
+      "collection": "Learning Brain · Generative AI",
+      "description": "What happens to memory and ownership when AI writes the essay.",
+      "tags": [
+        "Learning Brain",
+        "Generative AI",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/a09/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/a09/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/a09/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-04",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/a10/index.html",
+      "project_id": "learning-brain",
+      "title": "Creativity and sameness: keep ideas different",
+      "type": "HTML",
+      "collection": "Learning Brain · Generative AI",
+      "description": "How AI ideas lift each writer but pull everyone toward the same stories.",
+      "tags": [
+        "Learning Brain",
+        "Generative AI",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/a10/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/a10/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/a10/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-04",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/a11/index.html",
+      "project_id": "learning-brain",
+      "title": "Trust, but verify: fabricated citations and lateral reading",
+      "type": "HTML",
+      "collection": "Learning Brain · Generative AI",
+      "description": "How to check AI sources the way professional fact checkers do.",
+      "tags": [
+        "Learning Brain",
+        "Generative AI",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/a11/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/a11/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/a11/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-04",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/a12/index.html",
+      "project_id": "learning-brain",
+      "title": "Designing for both: before, during and after AI",
+      "type": "HTML",
+      "collection": "Learning Brain · Generative AI",
+      "description": "A course design where AI raises performance and learning together.",
+      "tags": [
+        "Learning Brain",
+        "Generative AI",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/a12/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/a12/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/a12/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-04",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/h01/index.html",
+      "project_id": "learning-brain",
+      "title": "Habits, not willpower: how study becomes automatic",
+      "type": "HTML",
+      "collection": "Learning Brain · Habits of the Learner",
+      "description": "Why steady students rely on cues and routines more than willpower.",
+      "tags": [
+        "Learning Brain",
+        "Habits of the Learner",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/h01/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/h01/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/h01/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-05",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/h02/index.html",
+      "project_id": "learning-brain",
+      "title": "Sleep on a schedule: timing matters, not just hours",
+      "type": "HTML",
+      "collection": "Learning Brain · Habits of the Learner",
+      "description": "Why a regular sleep schedule matters as much as sleep length.",
+      "tags": [
+        "Learning Brain",
+        "Habits of the Learner",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/h02/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/h02/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/h02/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-05",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/h03/index.html",
+      "project_id": "learning-brain",
+      "title": "Larks, owls and 8 a.m.: chronotype and learning",
+      "type": "HTML",
+      "collection": "Learning Brain · Habits of the Learner",
+      "description": "How body-clock type shapes alertness, and what owls can do.",
+      "tags": [
+        "Learning Brain",
+        "Habits of the Learner",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/h03/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/h03/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/h03/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-05",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/h04/index.html",
+      "project_id": "learning-brain",
+      "title": "Exercise and the brain: when to move for learning",
+      "type": "HTML",
+      "collection": "Learning Brain · Habits of the Learner",
+      "description": "How movement helps memory, over months and within minutes.",
+      "tags": [
+        "Learning Brain",
+        "Habits of the Learner",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/h04/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/h04/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/h04/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-05",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/h05/index.html",
+      "project_id": "learning-brain",
+      "title": "Food, caffeine and the glucose myth",
+      "type": "HTML",
+      "collection": "Learning Brain · Habits of the Learner",
+      "description": "Why regular meals help, and how to time caffeine around sleep.",
+      "tags": [
+        "Learning Brain",
+        "Habits of the Learner",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/h05/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/h05/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/h05/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-05",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/h06/index.html",
+      "project_id": "learning-brain",
+      "title": "Stress and the exam: two techniques tested with students",
+      "type": "HTML",
+      "collection": "Learning Brain · Habits of the Learner",
+      "description": "Expressive writing and reframing nerves, and what the evidence shows.",
+      "tags": [
+        "Learning Brain",
+        "Habits of the Learner",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/h06/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/h06/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/h06/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-05",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/h07/index.html",
+      "project_id": "learning-brain",
+      "title": "Phones and attention: what really costs you",
+      "type": "HTML",
+      "collection": "Learning Brain · Habits of the Learner",
+      "description": "Why checking, switching and alerts cost the most.",
+      "tags": [
+        "Learning Brain",
+        "Habits of the Learner",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/h07/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/h07/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/h07/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-05",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/h08/index.html",
+      "project_id": "learning-brain",
+      "title": "Illusions of learning: familiar is not learned",
+      "type": "HTML",
+      "collection": "Learning Brain · Habits of the Learner",
+      "description": "Why rereading feels productive, and why recall works better.",
+      "tags": [
+        "Learning Brain",
+        "Habits of the Learner",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/h08/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/h08/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/h08/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-05",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/h09/index.html",
+      "project_id": "learning-brain",
+      "title": "Dunning–Kruger, carefully",
+      "type": "HTML",
+      "collection": "Learning Brain · Habits of the Learner",
+      "description": "What the famous graph does and does not show about confidence.",
+      "tags": [
+        "Learning Brain",
+        "Habits of the Learner",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/h09/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/h09/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/h09/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-05",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/h10/index.html",
+      "project_id": "learning-brain",
+      "title": "Intrinsic motivation: find your own reason",
+      "type": "HTML",
+      "collection": "Learning Brain · Habits of the Learner",
+      "description": "Choice, progress, people and a reason of your own.",
+      "tags": [
+        "Learning Brain",
+        "Habits of the Learner",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/h10/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/h10/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/h10/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-05",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/h11/index.html",
+      "project_id": "learning-brain",
+      "title": "Mindset, with realistic effects",
+      "type": "HTML",
+      "collection": "Learning Brain · Habits of the Learner",
+      "description": "Small average effects, for some students, alongside good strategy.",
+      "tags": [
+        "Learning Brain",
+        "Habits of the Learner",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/h11/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/h11/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/h11/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-05",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/h12/index.html",
+      "project_id": "learning-brain",
+      "title": "Procrastination and the Pomodoro technique",
+      "type": "HTML",
+      "collection": "Learning Brain · Habits of the Learner",
+      "description": "Why we put things off, and how short blocks and breaks help.",
+      "tags": [
+        "Learning Brain",
+        "Habits of the Learner",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/h12/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/h12/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/h12/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-05",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/b01/index.html",
+      "project_id": "learning-brain",
+      "title": "Do I belong here? Belonging uncertainty",
+      "type": "HTML",
+      "collection": "Learning Brain · Belonging",
+      "description": "How a one-hour exercise reframes early struggle as normal and temporary.",
+      "tags": [
+        "Learning Brain",
+        "Belonging",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/b01/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/b01/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/b01/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-06",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/b02/index.html",
+      "project_id": "learning-brain",
+      "title": "Belonging at scale: the message has to be true",
+      "type": "HTML",
+      "collection": "Learning Brain · Belonging",
+      "description": "Why the exercise helped only where the context backed it up.",
+      "tags": [
+        "Learning Brain",
+        "Belonging",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/b02/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/b02/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/b02/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-06",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/b03/index.html",
+      "project_id": "learning-brain",
+      "title": "What the room says: ambient belonging",
+      "type": "HTML",
+      "collection": "Learning Brain · Belonging",
+      "description": "How objects, images and examples signal who belongs.",
+      "tags": [
+        "Learning Brain",
+        "Belonging",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/b03/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/b03/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/b03/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-06",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/b04/index.html",
+      "project_id": "learning-brain",
+      "title": "Stereotype threat, carefully",
+      "type": "HTML",
+      "collection": "Learning Brain · Belonging",
+      "description": "What the evidence supports, and how to lower the stakes of identity.",
+      "tags": [
+        "Learning Brain",
+        "Belonging",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/b04/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/b04/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/b04/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-06",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/b05/index.html",
+      "project_id": "learning-brain",
+      "title": "Values affirmation: a promising idea, tested",
+      "type": "HTML",
+      "collection": "Learning Brain · Belonging",
+      "description": "A brief writing exercise, and what bigger replications found.",
+      "tags": [
+        "Learning Brain",
+        "Belonging",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/b05/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/b05/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/b05/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-06",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/b06/index.html",
+      "project_id": "learning-brain",
+      "title": "Wise feedback: high standards and belief",
+      "type": "HTML",
+      "collection": "Learning Brain · Belonging",
+      "description": "How critical feedback can build trust instead of doubt.",
+      "tags": [
+        "Learning Brain",
+        "Belonging",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/b06/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/b06/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/b06/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-06",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/b07/index.html",
+      "project_id": "learning-brain",
+      "title": "The teacher’s mindset",
+      "type": "HTML",
+      "collection": "Learning Brain · Belonging",
+      "description": "How instructors’ beliefs about ability reach students.",
+      "tags": [
+        "Learning Brain",
+        "Belonging",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/b07/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/b07/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/b07/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-06",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/b08/index.html",
+      "project_id": "learning-brain",
+      "title": "First in the family: the hidden curriculum",
+      "type": "HTML",
+      "collection": "Learning Brain · Belonging",
+      "description": "Teaching the unwritten rules of college out loud.",
+      "tags": [
+        "Learning Brain",
+        "Belonging",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/b08/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/b08/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/b08/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-06",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/b09/index.html",
+      "project_id": "learning-brain",
+      "title": "Seeing yourself: same-race teachers",
+      "type": "HTML",
+      "collection": "Learning Brain · Belonging",
+      "description": "What Tennessee’s STAR experiment showed about long-run outcomes.",
+      "tags": [
+        "Learning Brain",
+        "Belonging",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/b09/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/b09/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/b09/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-06",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/b10/index.html",
+      "project_id": "learning-brain",
+      "title": "Structure is inclusive: active learning narrows gaps",
+      "type": "HTML",
+      "collection": "Learning Brain · Belonging",
+      "description": "Why more active class time helps the students most often left behind.",
+      "tags": [
+        "Learning Brain",
+        "Belonging",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/b10/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/b10/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/b10/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-06",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/b11/index.html",
+      "project_id": "learning-brain",
+      "title": "Impostor feelings: common, real, and not evidence",
+      "type": "HTML",
+      "collection": "Learning Brain · Belonging",
+      "description": "How common impostor feelings are, and how to normalize doubt.",
+      "tags": [
+        "Learning Brain",
+        "Belonging",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/b11/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/b11/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/b11/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-06",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/b12/index.html",
+      "project_id": "learning-brain",
+      "title": "Designing for belonging: before, during and after",
+      "type": "HTML",
+      "collection": "Learning Brain · Belonging",
+      "description": "Putting the series together into one course design.",
+      "tags": [
+        "Learning Brain",
+        "Belonging",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/b12/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/b12/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/b12/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-06",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/n01/index.html",
+      "project_id": "learning-brain",
+      "title": "Why neuromyths stick",
+      "type": "HTML",
+      "collection": "Learning Brain · Neuromyths",
+      "description": "Why brain myths are common, even among experts, and how to check.",
+      "tags": [
+        "Learning Brain",
+        "Neuromyths",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/n01/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/n01/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/n01/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-07",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/n02/index.html",
+      "project_id": "learning-brain",
+      "title": "Learning styles: what the evidence shows",
+      "type": "HTML",
+      "collection": "Learning Brain · Neuromyths",
+      "description": "The crossover test, and why format should fit the content.",
+      "tags": [
+        "Learning Brain",
+        "Neuromyths",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/n02/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/n02/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/n02/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-07",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/n03/index.html",
+      "project_id": "learning-brain",
+      "title": "The 10% myth: you use your whole brain",
+      "type": "HTML",
+      "collection": "Learning Brain · Neuromyths",
+      "description": "Imaging, injury and energy all point the same way.",
+      "tags": [
+        "Learning Brain",
+        "Neuromyths",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/n03/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/n03/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/n03/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-07",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/n04/index.html",
+      "project_id": "learning-brain",
+      "title": "Left brain, right brain: no such types",
+      "type": "HTML",
+      "collection": "Learning Brain · Neuromyths",
+      "description": "What a scan study of 1,011 people found.",
+      "tags": [
+        "Learning Brain",
+        "Neuromyths",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/n04/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/n04/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/n04/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-07",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/n05/index.html",
+      "project_id": "learning-brain",
+      "title": "Brain-training games",
+      "type": "HTML",
+      "collection": "Learning Brain · Neuromyths",
+      "description": "Better at the game, not at everything.",
+      "tags": [
+        "Learning Brain",
+        "Neuromyths",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/n05/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/n05/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/n05/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-07",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/n06/index.html",
+      "project_id": "learning-brain",
+      "title": "The Mozart effect: how a small finding grew",
+      "type": "HTML",
+      "collection": "Learning Brain · Neuromyths",
+      "description": "From one spatial task to a parenting trend.",
+      "tags": [
+        "Learning Brain",
+        "Neuromyths",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/n06/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/n06/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/n06/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-07",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/n07/index.html",
+      "project_id": "learning-brain",
+      "title": "Sugar highs: what we expect to see",
+      "type": "HTML",
+      "collection": "Learning Brain · Neuromyths",
+      "description": "Blind studies, and the power of expectations.",
+      "tags": [
+        "Learning Brain",
+        "Neuromyths",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/n07/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/n07/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/n07/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-07",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/n08/index.html",
+      "project_id": "learning-brain",
+      "title": "Brain Gym and “brain-based” products",
+      "type": "HTML",
+      "collection": "Learning Brain · Neuromyths",
+      "description": "Keep the movement, drop the brain claims.",
+      "tags": [
+        "Learning Brain",
+        "Neuromyths",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/n08/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/n08/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/n08/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-07",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/n09/index.html",
+      "project_id": "learning-brain",
+      "title": "Multiple intelligences in the classroom",
+      "type": "HTML",
+      "collection": "Learning Brain · Neuromyths",
+      "description": "Many ways to show an idea, not eight kinds of student.",
+      "tags": [
+        "Learning Brain",
+        "Neuromyths",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/n09/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/n09/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/n09/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-07",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/n10/index.html",
+      "project_id": "learning-brain",
+      "title": "“It’s all over by age three”",
+      "type": "HTML",
+      "collection": "Learning Brain · Neuromyths",
+      "description": "Synapses, critical periods and enrichment, checked.",
+      "tags": [
+        "Learning Brain",
+        "Neuromyths",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/n10/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/n10/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/n10/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-07",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/n11/index.html",
+      "project_id": "learning-brain",
+      "title": "Digital natives and multitaskers",
+      "type": "HTML",
+      "collection": "Learning Brain · Neuromyths",
+      "description": "Comfort with devices is not skill with information.",
+      "tags": [
+        "Learning Brain",
+        "Neuromyths",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/n11/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/n11/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/n11/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-07",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/n12/index.html",
+      "project_id": "learning-brain",
+      "title": "Spotting the next myth: five questions",
+      "type": "HTML",
+      "collection": "Learning Brain · Neuromyths",
+      "description": "A toolkit for checking any brain claim.",
+      "tags": [
+        "Learning Brain",
+        "Neuromyths",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/n12/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/n12/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/n12/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-07",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/d01/index.html",
+      "project_id": "learning-brain",
+      "title": "Words and pictures: the multimedia principle",
+      "type": "HTML",
+      "collection": "Learning Brain · Digital Learning",
+      "description": "Why words with an explanatory picture beat words alone.",
+      "tags": [
+        "Learning Brain",
+        "Digital Learning",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/d01/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/d01/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/d01/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-08",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/d02/index.html",
+      "project_id": "learning-brain",
+      "title": "Cut the extras: seductive details and coherence",
+      "type": "HTML",
+      "collection": "Learning Brain · Digital Learning",
+      "description": "Why interesting but irrelevant additions can cost learning.",
+      "tags": [
+        "Learning Brain",
+        "Digital Learning",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/d02/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/d02/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/d02/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-08",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/d03/index.html",
+      "project_id": "learning-brain",
+      "title": "Don’t read your slides: redundancy and modality",
+      "type": "HTML",
+      "collection": "Learning Brain · Digital Learning",
+      "description": "Say the words, show the picture, and keep captions available.",
+      "tags": [
+        "Learning Brain",
+        "Digital Learning",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/d03/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/d03/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/d03/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-08",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/d04/index.html",
+      "project_id": "learning-brain",
+      "title": "How long should a video be?",
+      "type": "HTML",
+      "collection": "Learning Brain · Digital Learning",
+      "description": "What 6.9 million viewing sessions showed about length and style.",
+      "tags": [
+        "Learning Brain",
+        "Digital Learning",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/d04/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/d04/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/d04/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-08",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/d05/index.html",
+      "project_id": "learning-brain",
+      "title": "Questions inside the video",
+      "type": "HTML",
+      "collection": "Learning Brain · Digital Learning",
+      "description": "How short quizzes between segments cut mind wandering.",
+      "tags": [
+        "Learning Brain",
+        "Digital Learning",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/d05/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/d05/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/d05/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-08",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/d06/index.html",
+      "project_id": "learning-brain",
+      "title": "Speed-watching: lecture videos at double speed",
+      "type": "HTML",
+      "collection": "Learning Brain · Digital Learning",
+      "description": "What faster playback costs, and how to spend the time saved.",
+      "tags": [
+        "Learning Brain",
+        "Digital Learning",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/d06/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/d06/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/d06/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-08",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/d07/index.html",
+      "project_id": "learning-brain",
+      "title": "Laptop or longhand? The note-taking evidence",
+      "type": "HTML",
+      "collection": "Learning Brain · Digital Learning",
+      "description": "What the replications showed, and why method beats medium.",
+      "tags": [
+        "Learning Brain",
+        "Digital Learning",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/d07/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/d07/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/d07/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-08",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/d08/index.html",
+      "project_id": "learning-brain",
+      "title": "The laptop next to you: devices and attention",
+      "type": "HTML",
+      "collection": "Learning Brain · Digital Learning",
+      "description": "How open screens affect users and the students around them.",
+      "tags": [
+        "Learning Brain",
+        "Digital Learning",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/d08/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/d08/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/d08/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-08",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/d09/index.html",
+      "project_id": "learning-brain",
+      "title": "Paper or screen? Reading comprehension",
+      "type": "HTML",
+      "collection": "Learning Brain · Digital Learning",
+      "description": "When paper helps, and when screens are fine or better.",
+      "tags": [
+        "Learning Brain",
+        "Digital Learning",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/d09/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/d09/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/d09/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-08",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/d10/index.html",
+      "project_id": "learning-brain",
+      "title": "Online, blended, face to face: design over medium",
+      "type": "HTML",
+      "collection": "Learning Brain · Digital Learning",
+      "description": "Why redesign matters more than where a course happens.",
+      "tags": [
+        "Learning Brain",
+        "Digital Learning",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/d10/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/d10/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/d10/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-08",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/d11/index.html",
+      "project_id": "learning-brain",
+      "title": "Lecture recordings: review, don’t replace",
+      "type": "HTML",
+      "collection": "Learning Brain · Digital Learning",
+      "description": "How recordings help as a supplement, not a substitute.",
+      "tags": [
+        "Learning Brain",
+        "Digital Learning",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/d11/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/d11/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/d11/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-08",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/d12/index.html",
+      "project_id": "learning-brain",
+      "title": "Designing for screens: before, during and after",
+      "type": "HTML",
+      "collection": "Learning Brain · Digital Learning",
+      "description": "Putting the series together into one course design.",
+      "tags": [
+        "Learning Brain",
+        "Digital Learning",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/d12/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/d12/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/d12/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-08",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/e01/index.html",
+      "project_id": "learning-brain",
+      "title": "Tests that teach: the testing effect",
+      "type": "HTML",
+      "collection": "Learning Brain · Assessment That Teaches",
+      "description": "Why recalling beats rereading, even though rereading feels better.",
+      "tags": [
+        "Learning Brain",
+        "Assessment That Teaches",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/e01/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/e01/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/e01/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-09",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/e02/index.html",
+      "project_id": "learning-brain",
+      "title": "Quizzing in real classes",
+      "type": "HTML",
+      "collection": "Learning Brain · Assessment That Teaches",
+      "description": "What 222 classroom studies showed about frequent quizzes.",
+      "tags": [
+        "Learning Brain",
+        "Assessment That Teaches",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/e02/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/e02/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/e02/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-09",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/e03/index.html",
+      "project_id": "learning-brain",
+      "title": "Do quizzes cause anxiety?",
+      "type": "HTML",
+      "collection": "Learning Brain · Assessment That Teaches",
+      "description": "Why regular low-stakes quizzing tends to calm nerves.",
+      "tags": [
+        "Learning Brain",
+        "Assessment That Teaches",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/e03/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/e03/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/e03/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-09",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/e04/index.html",
+      "project_id": "learning-brain",
+      "title": "Test before you teach: the pretesting effect",
+      "type": "HTML",
+      "collection": "Learning Brain · Assessment That Teaches",
+      "description": "How a wrong guess, followed by the answer, helps memory.",
+      "tags": [
+        "Learning Brain",
+        "Assessment That Teaches",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/e04/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/e04/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/e04/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-09",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/e05/index.html",
+      "project_id": "learning-brain",
+      "title": "Feedback that works",
+      "type": "HTML",
+      "collection": "Learning Brain · Assessment That Teaches",
+      "description": "Why usable comments about the work beat praise.",
+      "tags": [
+        "Learning Brain",
+        "Assessment That Teaches",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/e05/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/e05/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/e05/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-09",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/e06/index.html",
+      "project_id": "learning-brain",
+      "title": "Specifications grading: promise and evidence",
+      "type": "HTML",
+      "collection": "Learning Brain · Assessment That Teaches",
+      "description": "What a controlled study across nine courses found.",
+      "tags": [
+        "Learning Brain",
+        "Assessment That Teaches",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/e06/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/e06/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/e06/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-09",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/e07/index.html",
+      "project_id": "learning-brain",
+      "title": "Better multiple choice",
+      "type": "HTML",
+      "collection": "Learning Brain · Assessment That Teaches",
+      "description": "How plausible wrong answers make students think.",
+      "tags": [
+        "Learning Brain",
+        "Assessment That Teaches",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/e07/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/e07/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/e07/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-09",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/e08/index.html",
+      "project_id": "learning-brain",
+      "title": "The case for cumulative exams",
+      "type": "HTML",
+      "collection": "Learning Brain · Assessment That Teaches",
+      "description": "Bringing earlier material back helps it last.",
+      "tags": [
+        "Learning Brain",
+        "Assessment That Teaches",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/e08/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/e08/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/e08/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-09",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/e09/index.html",
+      "project_id": "learning-brain",
+      "title": "Mastery and retakes",
+      "type": "HTML",
+      "collection": "Learning Brain · Assessment That Teaches",
+      "description": "Second chances that raise scores and narrow gaps.",
+      "tags": [
+        "Learning Brain",
+        "Assessment That Teaches",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/e09/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/e09/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/e09/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-09",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/e10/index.html",
+      "project_id": "learning-brain",
+      "title": "Make the task transparent",
+      "type": "HTML",
+      "collection": "Learning Brain · Assessment That Teaches",
+      "description": "Purpose, task and criteria, made explicit.",
+      "tags": [
+        "Learning Brain",
+        "Assessment That Teaches",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/e10/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/e10/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/e10/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-09",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/e11/index.html",
+      "project_id": "learning-brain",
+      "title": "Integrity in the age of AI",
+      "type": "HTML",
+      "collection": "Learning Brain · Assessment That Teaches",
+      "description": "Why detectors misfire, and designing so thinking shows.",
+      "tags": [
+        "Learning Brain",
+        "Assessment That Teaches",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/e11/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/e11/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/e11/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-09",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/e12/index.html",
+      "project_id": "learning-brain",
+      "title": "Designing assessment that teaches",
+      "type": "HTML",
+      "collection": "Learning Brain · Assessment That Teaches",
+      "description": "Putting the series together into one course design.",
+      "tags": [
+        "Learning Brain",
+        "Assessment That Teaches",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/e12/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/e12/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/e12/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-09",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/test-that-teaches/index.html",
+      "project_id": "learning-brain",
+      "title": "The test that teaches",
+      "type": "HTML",
+      "collection": "Learning Brain · Assessment That Teaches",
+      "description": "Why answering questions builds memory better than rereading, and how to use it in class.",
+      "tags": [
+        "Learning Brain",
+        "Assessment That Teaches",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/test-that-teaches/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/test-that-teaches/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/test-that-teaches/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-09",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/p01/index.html",
+      "project_id": "learning-brain",
+      "title": "Perception is a best guess",
+      "type": "HTML",
+      "collection": "Learning Brain · Perception",
+      "description": "Why two squares of the same grey look different, and what that means for diagrams.",
+      "tags": [
+        "Learning Brain",
+        "Perception",
+        "Video"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/p01/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/p01/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/p01/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-10",
+      "display": "standard",
+      "has_video": true
+    },
+    {
+      "id": "learning-brain:site/p02/index.html",
+      "project_id": "learning-brain",
+      "title": "Filling in: the blind spot",
+      "type": "HTML",
+      "collection": "Learning Brain · Perception",
+      "description": "Each eye has a hole in its view, and the brain paints over it.",
+      "tags": [
+        "Learning Brain",
+        "Perception"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/p02/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/p02/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/p02/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-10",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/p03/index.html",
+      "project_id": "learning-brain",
+      "title": "Looking without seeing",
+      "type": "HTML",
+      "collection": "Learning Brain · Perception",
+      "description": "Why people miss gorillas, swapped strangers and big changes.",
+      "tags": [
+        "Learning Brain",
+        "Perception"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/p03/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/p03/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/p03/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-10",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/p04/index.html",
+      "project_id": "learning-brain",
+      "title": "Only the centre is sharp: eye movements and reading",
+      "type": "HTML",
+      "collection": "Learning Brain · Perception",
+      "description": "How a small sharp window jumps across every slide you show.",
+      "tags": [
+        "Learning Brain",
+        "Perception"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/p04/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/p04/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/p04/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-10",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/p05/index.html",
+      "project_id": "learning-brain",
+      "title": "The brain corrects the light: colour and contrast",
+      "type": "HTML",
+      "collection": "Learning Brain · Perception",
+      "description": "The dress, relative lightness, colour vision and contrast standards.",
+      "tags": [
+        "Learning Brain",
+        "Perception"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/p05/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/p05/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/p05/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-10",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/p06/index.html",
+      "project_id": "learning-brain",
+      "title": "Gestalt: how the brain groups a page",
+      "type": "HTML",
+      "collection": "Learning Brain · Perception",
+      "description": "Closeness, likeness, boxes and lines tell the eye what goes together.",
+      "tags": [
+        "Learning Brain",
+        "Perception"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/p06/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/p06/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/p06/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-10",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/p07/index.html",
+      "project_id": "learning-brain",
+      "title": "Hearing with your eyes",
+      "type": "HTML",
+      "collection": "Learning Brain · Perception",
+      "description": "Lips, the McGurk effect, and why the speaker’s face and captions matter.",
+      "tags": [
+        "Learning Brain",
+        "Perception"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/p07/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/p07/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/p07/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-10",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/p08/index.html",
+      "project_id": "learning-brain",
+      "title": "Expectation shapes what you see and hear",
+      "type": "HTML",
+      "collection": "Learning Brain · Perception",
+      "description": "B or 13, THE CAT, and the sound that wasn’t there.",
+      "tags": [
+        "Learning Brain",
+        "Perception"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/p08/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/p08/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/p08/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-10",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/p09/index.html",
+      "project_id": "learning-brain",
+      "title": "Learning to see like an expert",
+      "type": "HTML",
+      "collection": "Learning Brain · Perception",
+      "description": "Many quick, mixed examples with feedback train expert seeing.",
+      "tags": [
+        "Learning Brain",
+        "Perception"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/p09/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/p09/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/p09/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-10",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/p10/index.html",
+      "project_id": "learning-brain",
+      "title": "Where experts look",
+      "type": "HTML",
+      "collection": "Learning Brain · Perception",
+      "description": "Experts know where to look; pointing and highlighting pass it on.",
+      "tags": [
+        "Learning Brain",
+        "Perception"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/p10/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/p10/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/p10/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-10",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/p11/index.html",
+      "project_id": "learning-brain",
+      "title": "Graphs that fool the eye",
+      "type": "HTML",
+      "collection": "Learning Brain · Perception",
+      "description": "Position beats area, and a cut-off axis makes small gaps look big.",
+      "tags": [
+        "Learning Brain",
+        "Perception"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/p11/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/p11/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/p11/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-10",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/p12/index.html",
+      "project_id": "learning-brain",
+      "title": "Designing for perception",
+      "type": "HTML",
+      "collection": "Learning Brain · Perception",
+      "description": "Before, during and after: practical moves from the whole series.",
+      "tags": [
+        "Learning Brain",
+        "Perception"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/p12/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/p12/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/p12/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-10",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/w01/index.html",
+      "project_id": "learning-brain",
+      "title": "Language in the brain: a network, not two boxes",
+      "type": "HTML",
+      "collection": "Learning Brain · Language and Learning",
+      "description": "What replaced the two-region model, and why language load is not thinking load.",
+      "tags": [
+        "Learning Brain",
+        "Language and Learning"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/w01/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/w01/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/w01/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-11",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/w02/index.html",
+      "project_id": "learning-brain",
+      "title": "How words are learned",
+      "type": "HTML",
+      "collection": "Learning Brain · Language and Learning",
+      "description": "Encounters, context and recall: how a new term becomes known.",
+      "tags": [
+        "Learning Brain",
+        "Language and Learning"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/w02/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/w02/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/w02/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-11",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/w03/index.html",
+      "project_id": "learning-brain",
+      "title": "Reading is learned, not natural",
+      "type": "HTML",
+      "collection": "Learning Brain · Language and Learning",
+      "description": "How literacy rewires visual cortex, at any age, and why fluency matters.",
+      "tags": [
+        "Learning Brain",
+        "Language and Learning"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/w03/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/w03/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/w03/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-11",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/w04/index.html",
+      "project_id": "learning-brain",
+      "title": "The hidden vocabulary of your discipline",
+      "type": "HTML",
+      "collection": "Learning Brain · Language and Learning",
+      "description": "Everyday words with technical meanings, and the academic word layer.",
+      "tags": [
+        "Learning Brain",
+        "Language and Learning"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/w04/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/w04/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/w04/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-11",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/w05/index.html",
+      "project_id": "learning-brain",
+      "title": "Is younger always better?",
+      "type": "HTML",
+      "collection": "Learning Brain · Language and Learning",
+      "description": "A study of 669,498 people on age and learning a language’s grammar.",
+      "tags": [
+        "Learning Brain",
+        "Language and Learning"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/w05/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/w05/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/w05/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-11",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/w06/index.html",
+      "project_id": "learning-brain",
+      "title": "The bilingual advantage, carefully",
+      "type": "HTML",
+      "collection": "Learning Brain · Language and Learning",
+      "description": "How publication bias made a brain-training benefit look real.",
+      "tags": [
+        "Learning Brain",
+        "Language and Learning"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/w06/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/w06/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/w06/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-11",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/w07/index.html",
+      "project_id": "learning-brain",
+      "title": "Learning a language as an adult",
+      "type": "HTML",
+      "collection": "Learning Brain · Language and Learning",
+      "description": "Why recalling words beats rereading them, even though it feels worse.",
+      "tags": [
+        "Learning Brain",
+        "Language and Learning"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/w07/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/w07/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/w07/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-11",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/w08/index.html",
+      "project_id": "learning-brain",
+      "title": "Lectures in a second language",
+      "type": "HTML",
+      "collection": "Learning Brain · Language and Learning",
+      "description": "Why 95–98% of words must be known, and how captions and key terms help.",
+      "tags": [
+        "Learning Brain",
+        "Language and Learning"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/w08/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/w08/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/w08/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-11",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/w09/index.html",
+      "project_id": "learning-brain",
+      "title": "Writing to learn",
+      "type": "HTML",
+      "collection": "Learning Brain · Language and Learning",
+      "description": "Short prompts that make students explain and reflect.",
+      "tags": [
+        "Learning Brain",
+        "Language and Learning"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/w09/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/w09/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/w09/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-11",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/w10/index.html",
+      "project_id": "learning-brain",
+      "title": "Explaining to learn",
+      "type": "HTML",
+      "collection": "Learning Brain · Language and Learning",
+      "description": "Self-explanation prompts and talk that build understanding.",
+      "tags": [
+        "Learning Brain",
+        "Language and Learning"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/w10/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/w10/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/w10/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-11",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/w11/index.html",
+      "project_id": "learning-brain",
+      "title": "Gesture and learning",
+      "type": "HTML",
+      "collection": "Learning Brain · Language and Learning",
+      "description": "Pointing and picturing with the hands, and why making gestures helps.",
+      "tags": [
+        "Learning Brain",
+        "Language and Learning"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/w11/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/w11/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/w11/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-11",
+      "display": "standard",
+      "has_video": false
+    },
+    {
+      "id": "learning-brain:site/w12/index.html",
+      "project_id": "learning-brain",
+      "title": "Designing for language",
+      "type": "HTML",
+      "collection": "Learning Brain · Language and Learning",
+      "description": "Before, during and after: practical moves from the whole series.",
+      "tags": [
+        "Learning Brain",
+        "Language and Learning"
+      ],
+      "source": {
+        "repository": "JimWentworth/learning-brain",
+        "path": "site/w12/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/learning-brain/w12/",
+      "live_url": "https://jimwentworth.github.io/learning-brain/w12/",
+      "url_status": "verified",
+      "verification_basis": "Source catalog and built page path confirmed; live screenshot capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "learning-brain:series-11",
+      "display": "standard",
+      "has_video": false
     }
   ],
   "sources": [
