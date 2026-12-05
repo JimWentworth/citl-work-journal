@@ -13131,23 +13131,38 @@
     },
     {
       "id": "artifact-daily-ai-insights-spotify",
-      "title": "Daily AI Insights",
-      "description": "Spotify podcast channel; individual episodes are not yet indexed.",
+      "title": "Spotify Podcasts",
+      "description": "Three podcast channels, including Daily AI Insights and Visual Communication. Existing episodes remain available; new episodes are not currently published on a regular schedule.",
       "type": "Podcast",
       "collection": "Podcasts",
-      "destination": "https://open.spotify.com/show/1E9BLsUPSggaacZUwzCspM",
+      "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/spotify.html",
       "source_platform": "Spotify",
       "date": null,
       "year": null,
       "projects": [],
       "url": "../artifacts/index.html#artifact-daily-ai-insights-spotify",
-      "search_text": "Daily AI Insights Spotify podcast channel; individual episodes are not yet indexed. Podcasts",
+      "search_text": "Spotify Podcasts Daily AI Insights Visual Communication audio podcast channels",
       "display": "featured",
       "pin_order": 99,
       "thumbnail": null,
       "discovered_date": "2026-12-05",
       "date_basis": "Original launch date not established",
-      "access_status": "Public-facing source; no permissions changed"
+      "access_status": "Public-facing source; no permissions changed",
+      "source_links": [
+        {
+          "title": "Daily AI Insights",
+          "url": "https://open.spotify.com/show/1E9BLsUPSggaacZUwzCspM"
+        },
+        {
+          "title": "Visual Communication",
+          "url": "https://open.spotify.com/show/3V4uI3Xdr1rDYwGzJ9HXoq"
+        },
+        {
+          "title": "Additional podcast channel (title pending verification)",
+          "url": "https://open.spotify.com/show/3hExD1YThlTJTtjlj4obmn"
+        }
+      ],
+      "publication_status": "No regular publication schedule"
     }
   ],
   "metrics": []
