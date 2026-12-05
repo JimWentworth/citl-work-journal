@@ -80,6 +80,7 @@ jobs:
           assert "Explore my work" in Path("v2-preview/artifacts/index.html").read_text()
           PY
       # Include Presentations project and cumulative project descriptions.
+      # Journal presentation: thumbnails and expandable sections.
       - name: Check artifact search index coverage
         working-directory: source
         run: |
