@@ -42,6 +42,16 @@
       "category": "Professional documentation",
       "status": "development",
       "display": "standard"
+    },
+    {
+      "id": "presentations",
+      "name": "Presentations",
+      "category": "Professional dissemination",
+      "status": "ongoing",
+      "display": "standard",
+      "objective": "Document and organize conference presentations, invited talks, professional symposia and external speaking engagements, with associated slides, handouts and supporting resources.",
+      "progress": "Conference materials identified during the initial Google Drive discovery, including the 2026 UPCEA presentation on AI as co-designer; individual resources await review and classification.",
+      "next_steps": "Review historical conference materials, verify event details and sharing permissions, reconcile presentation versions, and associate approved artifacts with relevant projects."
     }
   ]
 }
