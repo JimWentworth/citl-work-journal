@@ -30,3 +30,19 @@ The reporting dataset contained 516 artifact records, 7 projects, 23 activities 
 ## Acceptance criteria for future changes
 
 Keep existing navigation, artifact links and thumbnails intact. Search returns individual artifact records. Reports distinguish documentation counts from impact and avoid presenting undated resources as period-specific accomplishments. Do not publish private weekly drafts or restricted source content. Verify changed pages and record tests and limitations in the change log.
+
+## MVP release milestone — December 14, 2026
+
+Goal: demonstrate a functional end-to-end AI-assisted professional archiving and reporting workflow, followed by full operational use in January 2027. Historical completeness is not an MVP requirement.
+
+- Dec 5–7: central data model and migration parity checks.
+- Dec 8–9: reconcile existing discovered artifacts and project associations; durable reviewed edits.
+- Dec 10–11: contextual reporting and end-to-end weekly review test. Target feature freeze Dec 11.
+- Dec 12–13: regression testing, accessibility checks, demonstration preparation.
+- Dec 14: MVP demonstration.
+- Dec 15–31: feedback and operational transition.
+- January 2027: routine professional work capture and reporting.
+
+Release gates: demonstrate capture of AI-assisted and manual activities; reviewed weekly publication; individual artifact search and usable links; project creation and associations; persistent curation through reviewed commits; period/project/category reports with evidence and coverage limitations. Verify published browser behavior. Private drafts must not be published automatically. Access control and historical backfill remain deferred; use only public-safe data.
+
+Demonstration: reconstruct a week of work, retrieve a prior presentation, explore a project, generate a quarterly report, generate a project report. Use a real approved example of AI-assisted synthesis and human review. Evaluate retrieval success, source fidelity, completeness, reporting usefulness and actual effort; do not claim time savings or impact without measurement.
