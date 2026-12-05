@@ -11207,6 +11207,356 @@
       "group_id": "learning-brain:series-11",
       "display": "standard",
       "has_video": false
+    },
+    {
+      "id": "demos:ai_frameworks/index.html",
+      "title": "AI Frameworks for Higher Education — Interactive Explorer",
+      "type": "HTML",
+      "collection": "AI literacy",
+      "description": null,
+      "tags": [
+        "AI literacy",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "ai_frameworks/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/ai_frameworks/index.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository HTML inspected; exact-hash deduplicated; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:ai-literacy",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:StudyMaster.html",
+      "title": "StudyMaster — Interactive Learning Hub",
+      "type": "HTML",
+      "collection": "Learning tools",
+      "description": null,
+      "tags": [
+        "Learning tools",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "StudyMaster.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/StudyMaster.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository HTML inspected; exact-hash deduplicated; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:learning-tools",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:study_master/index.html",
+      "title": "Study Master: Design Theory Edition",
+      "type": "HTML",
+      "collection": "Learning tools",
+      "description": null,
+      "tags": [
+        "Learning tools",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "study_master/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/study_master/index.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository HTML inspected; exact-hash deduplicated; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:learning-tools",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:workload_calculator/index.html",
+      "title": "CITL Student Workload Calculator",
+      "type": "HTML",
+      "collection": "Instructional design",
+      "description": null,
+      "tags": [
+        "Instructional design",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "workload_calculator/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/workload_calculator/index.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository HTML inspected; exact-hash deduplicated; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:instructional-design",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:visual_literacy/index.html",
+      "title": "Visual Literacy Terms Flip Cards",
+      "type": "HTML",
+      "collection": "Visual literacy",
+      "description": null,
+      "tags": [
+        "Visual literacy",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "visual_literacy/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/visual_literacy/index.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository HTML inspected; exact-hash deduplicated; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:visual-literacy",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:verb_sorter/index.html",
+      "title": "Bloom's Taxonomy Verb Selector",
+      "type": "HTML",
+      "collection": "Instructional design",
+      "description": null,
+      "tags": [
+        "Instructional design",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "verb_sorter/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/verb_sorter/index.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository HTML inspected; exact-hash deduplicated; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:instructional-design",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:interactions/color_mixing_lab.html",
+      "title": "Color Mixing Laboratory",
+      "type": "HTML",
+      "collection": "Visual literacy",
+      "description": null,
+      "tags": [
+        "Visual literacy",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "interactions/color_mixing_lab.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/interactions/color_mixing_lab.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository HTML inspected; exact-hash deduplicated; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:visual-literacy",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:interactions/design_jeopardy.html",
+      "title": "Design Jeopardy",
+      "type": "HTML",
+      "collection": "Visual literacy",
+      "description": null,
+      "tags": [
+        "Visual literacy",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "interactions/design_jeopardy.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/interactions/design_jeopardy.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository HTML inspected; exact-hash deduplicated; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:visual-literacy",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:uncertainty_prompt_builder.html",
+      "title": "Uncertainty Prompt Builder",
+      "type": "HTML",
+      "collection": "Prompt engineering",
+      "description": null,
+      "tags": [
+        "Prompt engineering",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "uncertainty_prompt_builder.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/uncertainty_prompt_builder.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository HTML inspected; exact-hash deduplicated; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:prompt-engineering",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "genai-testing:ai-essentials/index.html",
+      "title": "AI Essentials for Faculty — Workshop",
+      "type": "HTML",
+      "collection": "AI Essentials",
+      "description": null,
+      "tags": [
+        "AI Essentials",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/GenAI-Testing",
+        "path": "ai-essentials/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/GenAI-Testing/ai-essentials/index.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository HTML inspected; exact-hash deduplicated; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:ai-essentials",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "genai-testing:ai-essentials/activity-hallucinations-rag.html",
+      "title": "Identifying Hallucinations and Using RAG",
+      "type": "HTML",
+      "collection": "AI Essentials",
+      "description": null,
+      "tags": [
+        "AI Essentials",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/GenAI-Testing",
+        "path": "ai-essentials/activity-hallucinations-rag.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/GenAI-Testing/ai-essentials/activity-hallucinations-rag.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository HTML inspected; exact-hash deduplicated; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:ai-essentials",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "genai-testing:ai-essentials/activity-prompts-temperature.html",
+      "title": "Prompts and Temperature — The Foundation",
+      "type": "HTML",
+      "collection": "AI Essentials",
+      "description": null,
+      "tags": [
+        "AI Essentials",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/GenAI-Testing",
+        "path": "ai-essentials/activity-prompts-temperature.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/GenAI-Testing/ai-essentials/activity-prompts-temperature.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository HTML inspected; exact-hash deduplicated; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:ai-essentials",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "genai-testing:ai-essentials/activity-tokens-context.html",
+      "title": "Tokens and Context Windows — Understanding Limits",
+      "type": "HTML",
+      "collection": "AI Essentials",
+      "description": null,
+      "tags": [
+        "AI Essentials",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/GenAI-Testing",
+        "path": "ai-essentials/activity-tokens-context.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/GenAI-Testing/ai-essentials/activity-tokens-context.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository HTML inspected; exact-hash deduplicated; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:ai-essentials",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "genai-testing:ai-essentials/terminology.html",
+      "title": "AI Terminology Reference Guide",
+      "type": "HTML",
+      "collection": "AI literacy",
+      "description": null,
+      "tags": [
+        "AI literacy",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/GenAI-Testing",
+        "path": "ai-essentials/terminology.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/GenAI-Testing/ai-essentials/terminology.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository HTML inspected; exact-hash deduplicated; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:ai-literacy",
+      "project_id": null,
+      "display": "standard"
     }
   ],
   "sources": [
