@@ -9,3 +9,5 @@ For project drafts, merge approved project fields rather than replace unrelated 
 For new artifacts, allocate a stable unique artifact ID, create the artifact-index anchor, preserve destination, type, optional date, tags, collection and project associations. Never invent dates or thumbnail links. Apply reviewed ordering/curation only to known IDs. Manual work drafts belong in the private weekly review until publication is explicitly approved.
 
 Commit the normalized central dataset, check GitHub Actions and verify the published interface. Keep local drafts until confirmation; clear them manually. Do not commit private review packages to the public repository.
+
+Source platform is independent of format and project membership; infer it from the registered destination host, not the AI model that created the resource. Preserve access_status in drafts. Only approved public-safe metadata and links belong in the public dataset. Restricted or unresolved records remain private; do not publish their links or thumbnails even if display is hidden. Never modify sharing permissions as part of registration.
