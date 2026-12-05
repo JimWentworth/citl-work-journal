@@ -44,3 +44,6 @@ For subsequent runs, accept a pasted list of URLs or an updated input-links.json
 
 ## Registration ordering
 For genuinely new artifact records, set registered_at to the actual UTC registration timestamp in ISO 8601 form and append new records to the registry array. Preserve registered_at on existing records during enrichment; never infer creation dates from registration. This ensures the latest three tiles update regardless of source platform.
+
+## Google Vids and video previews (required)
+For each video, open the actual viewer or authorized video library, capture the visible title-slide preview or representative paused frame, remove browser chrome and personal information, and export a 640 × 360 PNG/JPEG. Include the actual image file under repo-changes/thumbnails/ and set the record's thumbnail to ../thumbnails/<filename>. A metadata-only video record is partial, not complete. If capture is blocked, use the existing ../thumbnails/video-placeholder.svg with thumbnail_status explicitly marking the placeholder and report the reason. Do not use a related deck image as an actual video frame unless verified to match; label any related cover as such. Before delivery, verify each video thumbnail reference resolves to an existing file or a packaged new file, and review the preview visually. Do not publish restricted content without approval.
