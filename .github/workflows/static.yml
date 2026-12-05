@@ -36,13 +36,15 @@ jobs:
       - name: Check JavaScript syntax
         run: |
           for file in *.js; do node --check "$file"; done
+      - name: Render shared site components
+        run: python3 scripts/build_site.py "$RUNNER_TEMP/journal-site"
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           # Upload entire repository
-          path: '.'
+          path: ${{ runner.temp }}/journal-site
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5

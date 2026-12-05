@@ -48,3 +48,5 @@ Release gates: demonstrate capture of AI-assisted and manual activities; reviewe
 Demonstration: reconstruct a week of work, retrieve a prior presentation, explore a project, generate a quarterly report, generate a project report. Use a real approved example of AI-assisted synthesis and human review. Evaluate retrieval success, source fidelity, completeness, reporting usefulness and actual effort; do not claim time savings or impact without measurement.
 
 - 2026-12-05: Centralized project listing and report selectors; added local work-capture drafts with copy/export for private review; enabled deployment validation and JS syntax checks. Browser testing and publication workflow integration remain pending.
+
+- 2026-12-05: Shared navigation and footer now render into staged Pages output at build time. Navigation contains Journal, Projects and Artifacts only; Archive, Reports and management tools are in the footer. Existing source HTML remains intact; edit templates for global changes. Build validates shared link targets and component counts. Add artifact registration and project pin ordering remain pending.
