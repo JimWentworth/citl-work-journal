@@ -6,7 +6,7 @@ Before committing: inspect current main and central data; verify public-safe lin
 
 For project drafts, merge approved project fields rather than replace unrelated metadata. If associated_artifact_ids is supplied, reconcile the project's membership in each artifact.projects array; validate key_artifact_ids as a subset. Do not remove hidden or archived associations merely because a dashboard picker excluded them. Remove the temporary associated_artifact_ids field after normalization.
 
-For new artifacts, allocate a stable unique artifact ID, create the artifact-index anchor, preserve destination, type, optional date, tags, collection and project associations. Never invent dates or thumbnail links. Apply reviewed ordering/curation only to known IDs. Manual work drafts belong in the private weekly review until publication is explicitly approved.
+For new artifacts, allocate a stable unique artifact ID, create the artifact-index anchor, preserve destination, type, optional date, tags, collection and project associations. Never invent dates or thumbnail links. Record registered_at as the actual UTC registration timestamp for every new artifact; retain registered_date separately. Normalize Drive identifiers to the validator's hyphen-only punctuation convention, preserving the original destination and checking for ID collisions. Apply reviewed ordering/curation only to known IDs. Manual work drafts belong in the private weekly review until publication is explicitly approved.
 
 Commit the normalized central dataset, check GitHub Actions and verify the published interface. Keep local drafts until confirmation; clear them manually. Do not commit private review packages to the public repository.
 
