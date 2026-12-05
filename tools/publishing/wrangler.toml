@@ -1,0 +1,9 @@
+name = "citl-journal-publisher"
+main = "worker.mjs"
+compatibility_date = "2026-12-05"
+
+[vars]
+SITE_ORIGIN = "https://jimwentworth.github.io"
+TARGET_BRANCH = "authenticated-publishing-pilot"
+# Set GITHUB_CLIENT_ID and ALLOWED_USER_ID as Worker variables.
+# Set GITHUB_CLIENT_SECRET and SESSION_SECRET as encrypted Worker secrets.
