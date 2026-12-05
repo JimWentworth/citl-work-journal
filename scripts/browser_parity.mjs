@@ -20,6 +20,10 @@ try{
  await expectRecords(eligible,'initial registry parity and canonical data mode');
  assert.equal(await page.locator('article[id^="artifact-"]').count(),data.artifacts.length);
  assert.equal(await page.locator('#journal-default details[open]').count(),0,'initial groups collapsed');
+ const registrationKey=a=>a.registered_at||a.registered_date||a.discovered_date||'';
+ const recent=data.artifacts.map((a,i)=>({a,i})).filter(({a})=>a.display==='standard'&&registrationKey(a)).sort((x,y)=>registrationKey(y.a).localeCompare(registrationKey(x.a))||y.i-x.i).slice(0,3).map(({a})=>a.id);
+ assert.deepEqual(await page.locator('#recently-registered article[id^="artifact-"]').evaluateAll(els=>els.map(e=>e.id)),recent,'latest three registration tiles');
+ console.log('PASS recent tile ordering');
  assert.match(await page.locator('label').filter({has:page.locator('#global-collection')}).innerText(),/^Category\b/);
  assert.equal(await page.locator('#global-collection option[value=""]').textContent(),'All categories');
  for(const [selector,values,match] of [
