@@ -171,11 +171,11 @@
       "status": "ongoing",
       "display": "featured",
       "objective": "Develop practical, responsible generative AI fluency for campus audiences through modular learning and applied activities.",
-      "progress": "The certificate has a documented pilot and revision process; the registry includes course resources and presentations describing its design. November journal entries document module development and framework-alignment preparation.",
-      "next_steps": "Continue refining learning outcomes, assessments and module resources; document completion and application evidence.",
+      "progress": "The certificate has moved through pilot development and feedback review into continued module and badge development. Registered resources include Canvas learning materials, presentations, instructional documents and a participant-feedback analysis. November journal entries document framework-alignment preparation, assessment design and a coordinated module visual identity.",
+      "next_steps": "Continue refinement of the learning experience and establish an evidence base for participation, completion and application. Proposed actions are not assigned deadlines.",
       "workstreams": [
         {
-          "title": "Module development",
+          "title": "Module and badge development",
           "status": "Ongoing"
         },
         {
@@ -183,21 +183,49 @@
           "status": "Development"
         },
         {
-          "title": "Framework alignment",
+          "title": "Pilot feedback and course refinement",
+          "status": "Ongoing"
+        },
+        {
+          "title": "Framework alignment and library collaboration",
           "status": "Exploration"
         }
       ],
       "next_actions": [
-        "Refine learning outcomes and assessments",
-        "Review module resources",
-        "Document completion and application evidence"
+        "Review pilot feedback and prioritize navigation, media access and training-topic improvements",
+        "Refine learning outcomes, knowledge checks and applied activities",
+        "Continue module and badge resource development",
+        "Review alignment with AI literacy frameworks and library expertise",
+        "Establish a verified enrollment, completion and learning-application evidence baseline"
       ],
       "key_artifact_ids": [
         "artifact-44c4b568afdef90e",
         "artifact-9f81f6025e95134d",
-        "artifact-09ddc315e43245e8"
+        "artifact-09ddc315e43245e8",
+        "artifact-notebooklm-20688444-6bc8-49e0-8ee2-a4484f4d2509"
       ],
-      "milestones": [],
+      "milestones": [
+        {
+          "date": "",
+          "title": "Certificate pilot and participant feedback documented",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-11-13",
+          "title": "Learning and literacy module and badge materials developed",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-11-13",
+          "title": "Anthropic and UNESCO framework-alignment preparation",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "Coordinated visual identity for additional modules",
+          "status": "Documented"
+        }
+      ],
       "snapshot_updated": "2026-12-05"
     },
     {
@@ -13508,7 +13536,9 @@
       "thumbnail": "../thumbnails/generative-ai-fluency-feedback.jpg",
       "date": null,
       "year": null,
-      "projects": [],
+      "projects": [
+        "ai-fluency"
+      ],
       "discovered_date": "2026-12-05",
       "date_basis": "Original creation date unknown",
       "access_status": "Public companion slide deck verified per collection record; full notebook requires Google sign-in",
