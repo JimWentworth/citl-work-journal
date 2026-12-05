@@ -90,6 +90,7 @@ jobs:
           PY
       # Include Presentations project and cumulative project descriptions.
       # Journal presentation: thumbnails and expandable sections.
+      # Contextual reporting and related project resources.
       - name: Check artifact search index coverage
         working-directory: source
         run: |
