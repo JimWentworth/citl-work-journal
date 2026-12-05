@@ -23,7 +23,7 @@ def render(dest):
         return f'<article id="{esc(a["id"])}" data-display="{esc(a["display"])}" data-kind="{esc(a["type"])}" data-pin-order="{int(a.get("pin_order") or 0)}" class="item" data-category="{esc(a.get("collection"))}" data-search="{esc(text)}"><h2>{esc(a["title"])}</h2>{img}<p class="meta">{esc(a.get("collection"))} · {esc(a["type"])} · {esc(a.get("source_platform"))}</p>{desc}<a href="{esc(a["destination"])}">Open artifact</a><p class="meta">{esc(a.get("date"))}</p></article>'
     # One canonical card per record, with independent registration ordering.
     ranked=sorted(enumerate(d['artifacts']),key=lambda pair:(pair[1].get('registered_at') or pair[1].get('registered_date') or pair[1].get('discovered_date') or '',pair[0]),reverse=True)
-    recent=[a for _,a in ranked if (a.get('registered_at') or a.get('registered_date') or a.get('discovered_date')) and a['display']=='standard'][:3]
+    recent=[a for _,a in ranked if (a.get('registered_at') or a.get('registered_date') or a.get('discovered_date')) and a['display']=='standard'][:6]
     recent_ids={a['id'] for a in recent}
     remaining=sorted((a for a in d['artifacts'] if a['id'] not in recent_ids),key=lambda a:(a['title'].casefold(),a['id']))
     marker='<div id="journal-default">'
