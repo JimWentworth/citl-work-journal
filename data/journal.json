@@ -14786,7 +14786,9 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Google Drive file creation date; original authorship date not independently verified",
       "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged",
-      "attribution_status": "unverified"
+      "attribution_status": "unverified",
+      "registered_at": "2026-12-05T21:01:47Z",
+      "registration_time_basis": "Registry commit timestamp"
     },
     {
       "id": "artifact-drive-14jgE7uRwh11hP36WmPNfVWedTd9UuKvkotoK4FJVhUI",
@@ -14811,7 +14813,9 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Google Drive file creation date; original authorship date not independently verified",
       "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged",
-      "attribution_status": "unverified"
+      "attribution_status": "unverified",
+      "registered_at": "2026-12-05T21:01:47Z",
+      "registration_time_basis": "Registry commit timestamp"
     },
     {
       "id": "artifact-drive-1lNLZUiH0grRAqLef6SiiJJ-Y32eFsSXNN9vm-cCq9-Y",
@@ -14836,7 +14840,9 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Google Drive file creation date; original authorship date not independently verified",
       "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged",
-      "attribution_status": "unverified"
+      "attribution_status": "unverified",
+      "registered_at": "2026-12-05T21:01:47Z",
+      "registration_time_basis": "Registry commit timestamp"
     },
     {
       "id": "artifact-drive-1dNcOG9XkjevIU-nVNzgwQ6naceV-6vYCjLX-GpTsh1Q",
@@ -14861,7 +14867,9 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Google Drive file creation date; original authorship date not independently verified",
       "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged",
-      "attribution_status": "unverified"
+      "attribution_status": "unverified",
+      "registered_at": "2026-12-05T21:01:47Z",
+      "registration_time_basis": "Registry commit timestamp"
     },
     {
       "id": "artifact-drive-1tP9Husxta-ffGcj-OmO7v0m342C4GsPcWkkPb-3mQcc",
@@ -14886,7 +14894,9 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Google Drive file creation date; original authorship date not independently verified",
       "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged",
-      "attribution_status": "unverified"
+      "attribution_status": "unverified",
+      "registered_at": "2026-12-05T21:01:47Z",
+      "registration_time_basis": "Registry commit timestamp"
     },
     {
       "id": "artifact-drive-1-96whGlpQY1wVqb6c3RfONkQ0yMxrl3oWh-HZ6yaIds",
@@ -14911,7 +14921,9 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Google Drive file creation date; original authorship date not independently verified",
       "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged",
-      "attribution_status": "unverified"
+      "attribution_status": "unverified",
+      "registered_at": "2026-12-05T21:03:47Z",
+      "registration_time_basis": "Registry commit timestamp"
     }
   ],
   "metrics": [
