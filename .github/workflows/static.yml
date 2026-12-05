@@ -36,6 +36,7 @@ jobs:
           python3 scripts/validate_journal.py
           python3 scripts/check_registry.py
           python3 scripts/test_metadata_edits.py
+          python3 scripts/test_weekly_review.py
       - name: Check JavaScript syntax
         run: |
           for file in *.js; do node --check "$file"; done
