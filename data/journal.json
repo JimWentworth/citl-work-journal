@@ -824,7 +824,10 @@
       "project_id": "ai-fluency",
       "classification_status": "confirmed",
       "summary": "Refined student-facing instructional content on productive struggle and the distinction between AI fluency and accuracy. Developed and revised knowledge checks on AI fluency and academic integrity. Consolidated two instructional pages covering academic integrity, verification, attribution, transparency and accountability into one concise resource titled Academic Integrity, Verification, and Responsible AI Use.",
-      "outcome": "Prepared the consolidated page in Canvas-ready HTML without an embedded knowledge check. Canvas publication and student use have not been confirmed."
+      "outcome": "Prepared the consolidated page in Canvas-ready HTML without an embedded knowledge check. Canvas publication and student use have not been confirmed.",
+      "artifact_ids": [
+        "artifact-academic-integrity-verification-responsible-ai-20261205"
+      ]
     },
     {
       "id": "2026-12-11-ai-fluency-module-cards-backfill",
@@ -1051,6 +1054,40 @@
     }
   ],
   "artifacts": [
+    {
+      "id": "artifact-academic-integrity-verification-responsible-ai-20261205",
+      "title": "Academic Integrity, Verification, and Responsible AI Use",
+      "description": "Consolidated student-facing instructional page covering academic integrity as trust, alignment with learning goals and course policy, transparency, verification, accountability, and campus resources. Includes a copyable Canvas HTML version without an embedded knowledge check.",
+      "type": "HTML",
+      "date": "2026-12-05",
+      "year": "2026",
+      "projects": [
+        "ai-fluency"
+      ],
+      "collection": "AI Fluency Certificate",
+      "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/academic-integrity-verification-responsible-ai.html",
+      "url": "../artifacts/index.html#artifact-academic-integrity-verification-responsible-ai-20261205",
+      "search_text": "Academic Integrity, Verification, and Responsible AI Use · AI Fluency Certificate · Canvas student learning academic integrity attribution accountability transparency verification pause cognitive labor",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "thumbnail_status": "Preview pending",
+      "source_platform": "ChatGPT / GitHub Pages",
+      "date_basis": "December 5 conversation and content development",
+      "registered_date": "2026-12-05",
+      "attribution_status": "verified",
+      "attribution_evidence": "December 5, 2026 content development conversation and approved journal publication",
+      "contribution": "Iterative development and consolidation of student-facing instructional content",
+      "access_status": "Approved public portfolio copy; Canvas publication not confirmed",
+      "tags": [
+        "AI fluency",
+        "academic integrity",
+        "verification",
+        "attribution",
+        "responsible AI",
+        "Canvas"
+      ]
+    },
     {
       "id": "artifact-ai-fluency-module-card-gallery",
       "title": "Generative AI Fluency Certificate Module Cards",
