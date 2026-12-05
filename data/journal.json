@@ -770,6 +770,16 @@
   ],
   "activities": [
     {
+      "id": "2026-12-11-gemini-image-context-backfill",
+      "date": "2026-12-05",
+      "journal_date": "2026-12-11",
+      "section": "Generative AI Quick Tips — Image to JSON",
+      "project_id": "ai-fluency",
+      "classification_status": "confirmed",
+      "summary": "Cataloged an August 31, 2026 example of turning a poster image into structured JSON. The Gemini review-and-retention example uses a reusable image schema to capture layout, typography, visible text, alt text, and areas of uncertainty where the source is obscured.",
+      "outcome": "Created a JSON context file and checked it against the supplied schema. Added this historical example to the journal on December 5."
+    },
+    {
       "id": "2026-12-11-assessment-redesign-1",
       "date": "2026-12-05",
       "journal_date": "2026-12-11",
