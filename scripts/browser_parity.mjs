@@ -81,7 +81,7 @@ try{
   await page.goto(new URL('artifacts/quality.html',base).href);
   await page.waitForFunction(n=>document.getElementById('quality-status')?.textContent.includes(n+' artifacts'),data.artifacts.length);
   await page.locator('#quality-search').fill(reviewSample.id);
-  await page.getByRole('link',{name:'Edit metadata',exact:true}).click();
+  await page.locator('#quality-rows').getByRole('link',{name:'Edit metadata',exact:true}).click();
   await page.locator('#edit-form').waitFor({state:'visible'});
   await page.locator('#edit-form').getByLabel('description',{exact:true}).fill('Synthetic browser test only');
   await page.getByRole('button',{name:'Save metadata draft',exact:true}).click();
