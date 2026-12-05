@@ -473,7 +473,7 @@
       "year": null,
       "search_text": "Studio · Description pending",
       "display": "featured",
-      "pin_order": 3,
+      "pin_order": 1,
       "thumbnail": "../thumbnails/578ddf13ec78a3f1.jpg",
       "destination": "https://jimwentworth.github.io/CITL/Studio/ai-integration-activity.html"
     },
@@ -488,8 +488,8 @@
       "collection": "Tutorials",
       "year": null,
       "search_text": "Tutorials · Description pending",
-      "display": "featured",
-      "pin_order": 2,
+      "display": "standard",
+      "pin_order": 0,
       "thumbnail": "../thumbnails/d42e3b74618762b9.jpg",
       "destination": "https://jimwentworth.github.io/AI-Fluency/Tutorials/prompts-temperature-activity.html"
     },
@@ -507,7 +507,7 @@
       "year": null,
       "search_text": "Studio · An unofficial taxonomy of 31 AI course-integration designs from the University of Illinois Urbana-Champaign Summer AI Studio, sorted by the pedagogical role AI plays in each design.",
       "display": "featured",
-      "pin_order": 5,
+      "pin_order": 2,
       "thumbnail": "../thumbnails/4307abd79de9202d.jpg",
       "destination": "https://jimwentworth.github.io/CITL/Studio/Summer_AI_Studio_Outcomes_2026.html"
     },
@@ -522,8 +522,8 @@
       "collection": "Tools",
       "year": null,
       "search_text": "Tools · One-page comparison of ChatGPT Free/Plus, Teams/Enterprise, and Edu for higher-education stakeholders.",
-      "display": "featured",
-      "pin_order": 1,
+      "display": "standard",
+      "pin_order": 0,
       "thumbnail": "../thumbnails/e336e5014eee2c28.jpg",
       "destination": "https://jimwentworth.github.io/AI-Fluency/Tools/ChatGPT_Edu_Comparison_Sheet.html"
     },
@@ -538,8 +538,8 @@
       "collection": "Workshops",
       "year": null,
       "search_text": "Workshops · Description pending",
-      "display": "featured",
-      "pin_order": 4,
+      "display": "standard",
+      "pin_order": 0,
       "thumbnail": "../thumbnails/a2cb0c0f44511453.jpg",
       "destination": "https://jimwentworth.github.io/AI-Fluency/Workshops/feb16/prompting-basics.html"
     },
@@ -590,8 +590,8 @@
       "collection": "Learning Brain · Brain regions",
       "year": null,
       "search_text": "Learning Brain · Brain regions · Which parts of the brain handle which parts of learning, and how they work together. · Learning Brain · Brain regions · Video",
-      "display": "standard",
-      "pin_order": 0,
+      "display": "featured",
+      "pin_order": 3,
       "thumbnail": "../thumbnails/caeb1ac99b8810af.jpg",
       "destination": "https://jimwentworth.github.io/learning-brain/site/map/index.html"
     },
@@ -2040,8 +2040,8 @@
       "collection": "Quick Tips",
       "year": null,
       "search_text": "Quick Tips · Thirteen short visual guides for practical AI workflows and thoughtful use. · Quick Tips · faculty development · collection",
-      "display": "standard",
-      "pin_order": 0,
+      "display": "featured",
+      "pin_order": 4,
       "thumbnail": "../thumbnails/4799069f0bfe89df.jpg",
       "destination": "https://jimwentworth.github.io/CITL/Quick-Tips/index.html"
     },
