@@ -64,6 +64,18 @@ try{
    console.log('PASS complete AAC&U landing page '+route);
   }
  }
+
+ const journal=data.projects.find(p=>p.id==='professional-journal');
+ if(journal?.registry_monitor){
+  const response=await page.goto(new URL('projects/professional-journal.html',base).href);
+  assert.ok(response?.ok());
+  await page.getByRole('heading',{name:'Journal at a glance',exact:true}).waitFor();
+  for(const title of ['Weekly journal activity','Artifact registration over time','Inventory growth since initial baseline','Registry coverage and quality'])assert.ok(await page.getByRole('heading',{name:title,exact:true}).isVisible(),title);
+  const panel=page.locator('.project-visual-panel').filter({has:page.getByRole('heading',{name:'Journal at a glance',exact:true})});
+  assert.deepEqual(await panel.locator('.project-metric strong').allTextContents(),[String(data.artifacts.length),String(data.weeks.length),String(data.activities.length),String(data.projects.filter(p=>p.record_kind!=='collection'&&!['hidden','archived'].includes(p.display)).length)]);
+  assert.equal(await page.locator('.journal-quality-row').count(),5);
+  console.log('PASS Weekly Journal dynamic registry dashboard');
+ }
  assert.deepEqual(errors,[],'uncaught browser errors');
  console.log('Browser parity tests passed.');
 }finally{await browser.close();}
