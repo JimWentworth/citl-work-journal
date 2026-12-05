@@ -77,7 +77,7 @@ jobs:
           assert len(list(Path("v2-preview/thumbnails").glob("*.jpg")))==488
           assert "DEVELOPMENT PREVIEW" not in Path("v2-preview/index.html").read_text()
           assert "Explore my work" not in Path("v2-preview/index.html").read_text()
-          assert "Explore my work" in Path("v2-preview/artifacts/index.html").read_text()
+          assert "Find artifacts" in Path("v2-preview/artifacts/index.html").read_text()
           PY
       # Include Presentations project and cumulative project descriptions.
       # Journal presentation: thumbnails and expandable sections.
