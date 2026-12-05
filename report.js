@@ -9,7 +9,7 @@ const [start,end]=dates(),project=$("project").value,category=$("report-category
 const r=$("report-result");r.replaceChildren();
 if(start&&end&&start>end){r.append(el("p","The start date must precede the end date.","note"));return}
 const inPeriod=d=>(!start||d>=start)&&(!end||d<=end);
-const rows=data.activities.filter(a=>{const p=projects.get(a.project_id);return inPeriod(a.journal_date)&&(!project||(project==="unclassified"?!a.project_id:a.project_id===project))&&(!category||p?.category===category)&&words.every(w=>[a.section,p?.name,p?.category].join(" ").toLowerCase().includes(w))});
+const rows=data.activities.filter(a=>{const p=projects.get(a.project_id);return inPeriod(a.journal_date)&&(!project||(project==="unclassified"?!a.project_id:a.project_id===project))&&(!category||p?.category===category)&&words.every(w=>[a.section,a.summary,p?.name,p?.category].join(" ").toLowerCase().includes(w))});
 const restricted=!!(project||category||words.length);
 const matched=new Set(rows.map(a=>a.journal_date));
 const weeks=data.weeks.filter(w=>inPeriod(w.date)&&(!restricted||matched.has(w.date)));
@@ -19,9 +19,16 @@ const cards=el("div",undefined,"cards");for(const [label,n] of [["Documented wee
 r.append(el("h3","Executive overview"));
 r.append(el("p","This report documents professional work in responsible generative AI integration, faculty development, instructional innovation and institutional collaboration at the University of Illinois Urbana-Champaign. The selected reporting period is based on recorded journal activity; artifact creation dates are treated separately from reporting dates."));
 const selectedProjects=project&&project!=="unclassified"?[project]:[...distinct];
+const coverage=(data.artifacts||[]).filter(a=>selectedProjects.some(id=>a.projects.includes(id)));
+const dated=coverage.filter(a=>a.date&&inPeriod(a.date));
+const undated=coverage.filter(a=>!a.date);
+r.append(el("h3","Reporting coverage"),el("p",rows.length+" indexed activities match this selection, spanning "+weeks.length+" documented weeks. "+rows.filter(a=>!a.project_id).length+" matching activities have no project classification. The selected projects have "+dated.length+" associated resources with recorded dates in this period and "+undated.length+" undated associated resources. Undated resources provide context only and cannot establish completion within the selected period."));
+if(!rows.length)r.append(el("p","No indexed journal activity matches this selection. Any cumulative project context below should not be interpreted as work performed during the selected period.","note"));
+
 for(const id of selectedProjects){const p=projects.get(id);if(!p)continue;const items=rows.filter(a=>a.project_id===id);r.append(el("h3",p.name));if(p.objective)r.append(el("p",p.objective));if(items.length){for(const a of items){const para=el("p",a.summary||a.section);r.append(para)}}else r.append(el("p","No dated journal activity matches this selection."));if(p.progress)r.append(el("p","Cumulative context (not limited to the selected period): "+p.progress));if(p.next_steps)r.append(el("p","Next steps: "+p.next_steps));const evidence=(data.artifacts||[]).filter(a=>a.projects.includes(id)&&(!a.date||inPeriod(a.date)));if(evidence.length){r.append(el("h4","Selected supporting resources"));const preferred=evidence.filter(a=>a.type!=="HTML").concat(evidence.filter(a=>a.type==="HTML"));for(const a of preferred.slice(0,5)){const line=el("p"),link=el("a",a.title);link.href=a.url;line.append(link,document.createTextNode(a.description?" — "+a.description:""));r.append(line)}r.append(el("p",evidence.length+" linked resources in this selection, including undated resources for context; these are not counts of work completed during the period.","meta"))}}
 r.append(el("h3","Project breakdown"));const list=el("ul");for(const id of [...distinct].sort((a,b)=>projects.get(a).name.localeCompare(projects.get(b).name)))list.append(el("li",projects.get(id).name+": "+rows.filter(a=>a.project_id===id).length));const unc=rows.filter(a=>!a.project_id).length;if(unc)list.append(el("li","Unclassified: "+unc));r.append(list);
 r.append(el("h3","Reach and impact"),el("p","Documented activities and resources demonstrate scope, not measured impact. Verified outcome measures are reported only when available; missing evidence is not zero."));
+if(unc){r.append(el("h3","Activities awaiting project classification"));for(const a of rows.filter(a=>!a.project_id)){const line=el("p");const link=el("a",a.section);link.href="../journal/"+a.journal_date+".html";line.append(link,document.createTextNode(" — "+(a.summary||"No narrative recorded.")));r.append(line)}}
 if($("include-activities").checked){r.append(el("h3","Documented activities"));for(const a of rows){const p=el("p");const link=el("a",a.section);link.href="../journal/"+a.journal_date+".html";p.append(el("span",a.journal_date+" · ","meta"),link);r.append(p)}if(!rows.length)r.append(el("p","No matching activities."))}
 r.append(el("h3","Source journal entries"));for(const w of weeks){const p=el("p"),a=el("a",w.title);a.href="../journal/"+w.date+".html";p.append(a);r.append(p)}
 }
