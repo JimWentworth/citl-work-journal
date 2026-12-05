@@ -38,6 +38,7 @@ jobs:
             journal-thumbnails-production-
             journal-thumbnails-v2-
       - name: Capture approved public artifacts only
+        # Learning Brain Pages deploys repository root, including site/.
         working-directory: source
         run: |
           python - <<'PY'
@@ -77,6 +78,23 @@ jobs:
           assert "DEVELOPMENT PREVIEW" not in Path("v2-preview/index.html").read_text()
           assert "Explore my work" not in Path("v2-preview/index.html").read_text()
           assert "Explore my work" in Path("v2-preview/artifacts/index.html").read_text()
+          PY
+      - name: Check artifact search index coverage
+        working-directory: source
+        run: |
+          python - <<'PY'
+          import json,re
+          from pathlib import Path
+          page=Path("v2-preview/artifacts/index.html").read_text()
+          index=json.loads(re.search(r'<script type="application/json" id="global-data">(.*?)</script>',page,re.S).group(1))
+          artifacts=[r for r in index if r["type"]=="Artifact"]
+          expected=json.loads(Path("v2/data/artifacts.json").read_text())["artifacts"]
+          assert len(artifacts)==len(expected)
+          assert len([r for r in artifacts if r.get("collection")=="Quick Tips"])==15
+          assert len([r for r in artifacts if "learning-brain" in r["projects"]])==140
+          assert len({r["url"] for r in artifacts})==len(artifacts)
+          assert 'id="global-collection"' in page
+          print("PASS: search index includes every approved artifact, Quick Tips and Learning Brain")
           PY
       - name: Save validated release package
         uses: actions/upload-artifact@v4
