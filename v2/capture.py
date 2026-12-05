@@ -21,7 +21,7 @@ assert len({a["id"] for a in selected})==len(selected)
 output=ROOT/"v2-captures"; output.mkdir(exist_ok=True)
 def allowed(url):
     u=urlsplit(url)
-    return u.scheme=="https" and u.netloc=="jimwentworth.github.io" and any(u.path.startswith("/"+r+"/") for r in ("GenAI","AI-Fluency","CITL","learning-brain"))
+    return u.scheme=="https" and u.netloc=="jimwentworth.github.io" and any(u.path.startswith("/"+r+"/") for r in ("GenAI","AI-Fluency","CITL","learning-brain","demos","GenAI-Testing"))
 async def run():
     manifest=output/"results.json"
     results=json.loads(manifest.read_text()) if manifest.exists() else {}
