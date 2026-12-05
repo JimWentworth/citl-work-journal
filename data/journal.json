@@ -780,9 +780,39 @@
         "artifact-4799069f0bfe89df",
         "artifact-9494a5649b4ac786"
       ],
-      "milestones": [],
+      "milestones": [
+        {
+          "date": "2026-12-05",
+          "title": "Quick Tips established as an independent journal project",
+          "status": "Documented"
+        }
+      ],
       "snapshot_updated": "2026-12-05",
-      "thumbnail": "../thumbnails/4799069f0bfe89df.jpg"
+      "thumbnail": "../thumbnails/4799069f0bfe89df.jpg",
+      "dashboard_type": "visual",
+      "workstreams": [
+        {
+          "title": "Practical AI workflow guides",
+          "status": "Ongoing"
+        },
+        {
+          "title": "Visual examples and reusable resources",
+          "status": "Ongoing"
+        },
+        {
+          "title": "Collection maintenance",
+          "status": "Ongoing"
+        }
+      ],
+      "next_actions": [
+        "Develop additional Quick Tips as useful workflows emerge",
+        "Review existing guides for accuracy and changes to AI tools",
+        "Register new guides and link supporting journal entries"
+      ],
+      "metric_targets": [
+        "Guide usage",
+        "Faculty feedback"
+      ]
     }
   ],
   "activities": [
