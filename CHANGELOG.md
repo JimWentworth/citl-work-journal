@@ -1,0 +1,4 @@
+# Change log
+
+## 2026-12-05 — stabilization branch
+Baseline: 36cbed4cae610788cfa491ec4c3cc7c165f5dd04. Existing DEVELOPMENT.md retains earlier history. Registry observed: 723 artifacts, 8 project records (7 strategic, 1 collection), 23 activities, 5 weeks, 15 metrics. Added development handoff, schema and workflow documentation. No historical imports or changes to project evidence. The staged build, not legacy HTML, is the intended published view. Browser and deployment verification remain separate release gates.
