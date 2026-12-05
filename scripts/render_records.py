@@ -21,27 +21,17 @@ def render(dest):
         desc=f'<p>{esc(a["description"])}</p>' if a.get('description') else ''
         text=' '.join(str(x or '') for x in [a['title'],a.get('description'),a.get('collection'),a.get('source_platform'),a.get('search_text'),' '.join(a.get('tags',[]))])
         return f'<article id="{esc(a["id"])}" data-display="{esc(a["display"])}" data-kind="{esc(a["type"])}" data-pin-order="{int(a.get("pin_order") or 0)}" class="item" data-category="{esc(a.get("collection"))}" data-search="{esc(text)}"><h2>{esc(a["title"])}</h2>{img}<p class="meta">{esc(a.get("collection"))} · {esc(a["type"])} · {esc(a.get("source_platform"))}</p>{desc}<a href="{esc(a["destination"])}">Open artifact</a><p class="meta">{esc(a.get("date"))}</p></article>'
-    # Registration time is independent of original creation time. For legacy
-    # imports on the same date, preserve reverse registry insertion order.
+    # One canonical card per record, with independent registration ordering.
     ranked=sorted(enumerate(d['artifacts']),key=lambda pair:(pair[1].get('registered_at') or pair[1].get('registered_date') or pair[1].get('discovered_date') or '',pair[0]),reverse=True)
     recent=[a for _,a in ranked if (a.get('registered_at') or a.get('registered_date') or a.get('discovered_date')) and a['display']=='standard'][:24]
     recent_ids={a['id'] for a in recent}
-    seen=set()
-    def existing(m):
-        ident=m[1]
-        if ident not in records: return ''
-        seen.add(ident)
-        return '' if ident in recent_ids else card(records[ident])
-    s=re.sub(r'<article\b[^>]*\bid="(artifact-[^"]+)"[^>]*>[\s\S]*?</article>',existing,s)
-    extra=[a for a in d['artifacts'] if a['id'] not in seen and a['id'] not in recent_ids]
+    remaining=sorted((a for a in d['artifacts'] if a['id'] not in recent_ids),key=lambda a:(a['title'].casefold(),a['id']))
     marker='<div id="journal-default">'
-    if marker not in s: raise ValueError("Artifact root missing")
-    groups=''
-    if recent:
-        groups+='<details class="artifact-group" id="recently-registered" open><summary>Recently registered artifacts ('+str(len(recent))+')</summary><p class="meta">Newest registrations first; original creation dates may be earlier.</p><div class="cards">'+''.join(map(card,recent))+'</div></details>'
-    if extra:
-        groups+='<details class="artifact-group"><summary>Additional registered artifacts ('+str(len(extra))+')</summary><div class="cards">'+''.join(map(card,extra))+'</div></details>'
-    s=s.replace(marker,marker+groups,1)
+    begin=s.index(marker)
+    finish=s.index('<link rel="stylesheet" href="../curation.css',begin)
+    recent_group='<details class="artifact-group" id="recently-registered" open><summary>Recently Registered</summary><p class="meta">Latest 24 non-featured registrations, newest first.</p><div class="cards">'+''.join(map(card,recent))+'</div></details>'
+    all_group='<details class="artifact-group" id="all-artifacts"><summary>All Artifacts</summary><p class="meta">Browse the full inventory below, excluding cards already displayed above. Search and filters cover every artifact.</p><div class="cards">'+''.join(map(card,remaining))+'</div></details>'
+    s=s[:begin]+marker+recent_group+all_group+'</div>'+s[finish:]
     recs=[r for r in old if r.get('type')!='Artifact']+[dict(type='Artifact',title=a['title'],year=a.get('year'),projects=a['projects'],collection=a.get('collection'),source_platform=a.get('source_platform'),text=' '.join(str(x or '') for x in [a.get('description'),a.get('source_platform'),a.get('search_text'),' '.join(a.get('tags',[]))]),url='index.html#'+a['id']) for a in d['artifacts']]
     s=replace_json(s,'global-data',recs)
     for ident,values,default in [('global-project',[(p['id'],p['name']) for p in d['projects']],'All projects'),('global-platform',[(s,s) for s in sorted({a.get('source_platform','Other / unknown') for a in d['artifacts']})],'All platforms'),('global-year',[(y,y) for y in sorted({str(a['year']) for a in d['artifacts'] if a.get('year')},reverse=True)],'All years')]:
