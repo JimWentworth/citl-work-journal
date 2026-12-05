@@ -11,6 +11,8 @@ from render_records import render
 render(dest)
 from render_projects import render_projects
 render_projects(dest)
+from render_weeks import render_weeks
+render_weeks(dest)
 pages = [dest / "index.html"]
 for folder in ("archive", "artifacts", "capture", "journal", "projects", "reports"):
     pages.extend(sorted((dest / folder).glob("*.html")))
