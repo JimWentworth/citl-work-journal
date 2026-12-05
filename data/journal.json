@@ -13424,63 +13424,152 @@
       "access_status": "User-supplied shared link; access not independently verified"
     },
     {
-      "id": "artifact-notebooklm-20688444-6bc8-49e0-8ee2-a4484f4d2509",
-      "title": "Gemini Notebooks",
-      "description": "Five NotebookLM notebooks with public companion decks covering AI-era assessment, CITL workplace operations, AI Fluency pilot feedback, managed retreat in New Orleans, and enterprise AI tools and data protection at Illinois.",
-      "type": "NotebookLM collection",
+      "id": "artifact-notebooklm-48e6251b-8aec-4006-9a56-e275a408923b",
+      "title": "Assessing Student Learning in the Age of Artificial Intelligence",
+      "description": "Based on CITL’s Assessing What Students Know in the Age of AI workshop, this notebook explores how instructors can verify what students know independently while giving them practice using AI where it serves the learning goals. The public slide deck illustrates approaches from political science, speech and hearing science, and program-level AI fluency.",
+      "type": "NotebookLM notebook",
       "collection": "Gemini Notebooks",
-      "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/gemini-notebooks.html",
       "source_platform": "NotebookLM",
+      "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/gemini-notebooks.html#assessing-student-learning-ai",
+      "url": "../artifacts/index.html#artifact-notebooklm-48e6251b-8aec-4006-9a56-e275a408923b",
+      "search_text": "Assessing Student Learning in the Age of Artificial Intelligence Based on CITL’s Assessing What Students Know in the Age of AI workshop, this notebook explores how instructors can verify what students know independently while giving them practice using AI where it serves the learning goals. The public slide deck illustrates approaches from political science, speech and hearing science, and program-level AI fluency. View the public slide deck Google NotebookLM Gemini notebook public slide deck",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/assessing-student-learning-ai.jpg",
       "date": null,
       "year": null,
       "projects": [],
-      "url": "../artifacts/index.html#artifact-notebooklm-20688444-6bc8-49e0-8ee2-a4484f4d2509",
-      "search_text": "Gemini Notebooks Google NotebookLM notebook collection Assessing Student Learning in the Age of Artificial Intelligence Assessing What Students Know in the Age of AI assessment design independent learning AI fluency CITL slide deck CITL Operations and Workplace Policies Handbook CITL Employee Operating System staff handbook workplace operations Generative AI Fluency Training Feedback Analysis Report Architecting AI Fluency training pilot participant feedback course evaluation The Terminal Tide: New Orleans and the Managed Retreat New Orleans Point of No Return coastal adaptation sea-level rise wetland loss relocation Enterprise Generative AI Tools and Data Security Guide Enterprise AI Field Guide data classification campus accounts Copilot Gemini NotebookLM Illinois ChatGPT",
-      "display": "standard",
-      "pin_order": 0,
-      "thumbnail": "../thumbnails/gemini-notebooks.svg",
       "discovered_date": "2026-12-05",
-      "access_status": "Five public companion slide decks verified signed out; full notebooks require Google sign-in",
+      "date_basis": "Original creation date unknown",
+      "access_status": "Public companion slide deck verified per collection record; full notebook requires Google sign-in",
       "source_links": [
         {
-          "title": "Generative AI Fluency Training Feedback Analysis Report",
-          "url": "https://notebook.google.com/notebook/20688444-6bc8-49e0-8ee2-a4484f4d2509"
+          "url": "https://notebooklm.link.google/5QnMgsiCxDyP",
+          "title": "View the public slide deck"
         },
         {
-          "title": "Architecting AI Fluency — public slide deck",
-          "url": "https://notebooklm.link.google/lJuABkLlH8Zb"
+          "url": "https://notebook.google.com/notebook/48e6251b-8aec-4006-9a56-e275a408923b",
+          "title": "Open the full notebook (Google sign-in required)"
+        }
+      ]
+    },
+    {
+      "id": "artifact-notebooklm-20688444-6bc8-49e0-8ee2-a4484f4d2509",
+      "title": "Generative AI Fluency Training Feedback Analysis Report",
+      "description": "An analysis of participant feedback from the University of Illinois Generative AI Fluency training pilot. The companion slide deck, Architecting AI Fluency, summarizes what participants valued and identifies opportunities to improve course navigation, media access, and future training topics.",
+      "type": "NotebookLM notebook",
+      "collection": "Gemini Notebooks",
+      "source_platform": "NotebookLM",
+      "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/gemini-notebooks.html#generative-ai-fluency-feedback",
+      "url": "../artifacts/index.html#artifact-notebooklm-20688444-6bc8-49e0-8ee2-a4484f4d2509",
+      "search_text": "Generative AI Fluency Training Feedback Analysis Report An analysis of participant feedback from the University of Illinois Generative AI Fluency training pilot. The companion slide deck, Architecting AI Fluency, summarizes what participants valued and identifies opportunities to improve course navigation, media access, and future training topics. View Architecting AI Fluency (public slide deck) Google NotebookLM Gemini notebook public slide deck",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/generative-ai-fluency-feedback.jpg",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "discovered_date": "2026-12-05",
+      "date_basis": "Original creation date unknown",
+      "access_status": "Public companion slide deck verified per collection record; full notebook requires Google sign-in",
+      "source_links": [
+        {
+          "url": "https://notebooklm.link.google/lJuABkLlH8Zb",
+          "title": "View Architecting AI Fluency (public slide deck)"
         },
         {
-          "title": "CITL Operations and Workplace Policies Handbook",
-          "url": "https://notebook.google.com/notebook/844e36cd-780d-4ea5-8246-60c5b866f538"
+          "url": "https://notebook.google.com/notebook/20688444-6bc8-49e0-8ee2-a4484f4d2509",
+          "title": "Open the full notebook (Google sign-in required)"
+        }
+      ]
+    },
+    {
+      "id": "artifact-notebooklm-844e36cd-780d-4ea5-8246-60c5b866f538",
+      "title": "CITL Operations and Workplace Policies Handbook",
+      "description": "A NotebookLM handbook for CITL staff. Its public companion deck, CITL Employee Operating System, summarizes workplace procedures and operational workflows, including IT support, shared spaces, professional development, and workshop planning.",
+      "type": "NotebookLM notebook",
+      "collection": "Gemini Notebooks",
+      "source_platform": "NotebookLM",
+      "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/gemini-notebooks.html#citl-operations-workplace-policies",
+      "url": "../artifacts/index.html#artifact-notebooklm-844e36cd-780d-4ea5-8246-60c5b866f538",
+      "search_text": "CITL Operations and Workplace Policies Handbook A NotebookLM handbook for CITL staff. Its public companion deck, CITL Employee Operating System, summarizes workplace procedures and operational workflows, including IT support, shared spaces, professional development, and workshop planning. View CITL Employee Operating System (public slide deck) Google NotebookLM Gemini notebook public slide deck",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/citl-operations-workplace-policies.jpg",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "discovered_date": "2026-12-05",
+      "date_basis": "Original creation date unknown",
+      "access_status": "Public companion slide deck verified per collection record; full notebook requires Google sign-in",
+      "source_links": [
+        {
+          "url": "https://notebooklm.link.google/9fJngcaLZemK",
+          "title": "View CITL Employee Operating System (public slide deck)"
         },
         {
-          "title": "CITL Employee Operating System — public slide deck",
-          "url": "https://notebooklm.link.google/9fJngcaLZemK"
+          "url": "https://notebook.google.com/notebook/844e36cd-780d-4ea5-8246-60c5b866f538",
+          "title": "Open the full notebook (Google sign-in required)"
+        }
+      ]
+    },
+    {
+      "id": "artifact-notebooklm-a6e0ef4a-18d4-418a-9a98-c0b1a078c58b",
+      "title": "The Terminal Tide: New Orleans and the Managed Retreat",
+      "description": "This notebook explores managed retreat as a coastal adaptation strategy for New Orleans. Its 10-slide companion deck examines how sea-level rise, wetland loss, and infrastructure decisions shape relocation planning and raises questions about who bears the costs.",
+      "type": "NotebookLM notebook",
+      "collection": "Gemini Notebooks",
+      "source_platform": "NotebookLM",
+      "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/gemini-notebooks.html#the-terminal-tide",
+      "url": "../artifacts/index.html#artifact-notebooklm-a6e0ef4a-18d4-418a-9a98-c0b1a078c58b",
+      "search_text": "The Terminal Tide: New Orleans and the Managed Retreat This notebook explores managed retreat as a coastal adaptation strategy for New Orleans. Its 10-slide companion deck examines how sea-level rise, wetland loss, and infrastructure decisions shape relocation planning and raises questions about who bears the costs. View New Orleans Point of No Return (public slide deck) Google NotebookLM Gemini notebook public slide deck",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/the-terminal-tide.jpg",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "discovered_date": "2026-12-05",
+      "date_basis": "Original creation date unknown",
+      "access_status": "Public companion slide deck verified per collection record; full notebook requires Google sign-in",
+      "source_links": [
+        {
+          "url": "https://notebooklm.link.google/3iZZLQmDyZO8",
+          "title": "View New Orleans Point of No Return (public slide deck)"
         },
         {
-          "title": "Assessing Student Learning in the Age of Artificial Intelligence",
-          "url": "https://notebook.google.com/notebook/48e6251b-8aec-4006-9a56-e275a408923b"
+          "url": "https://notebook.google.com/notebook/a6e0ef4a-18d4-418a-9a98-c0b1a078c58b",
+          "title": "Open the full notebook (Google sign-in required)"
+        }
+      ]
+    },
+    {
+      "id": "artifact-notebooklm-32bd799e-ef6e-45c3-8980-3e4bf8cdb00a",
+      "title": "Enterprise Generative AI Tools and Data Security Guide",
+      "description": "This notebook brings together University of Illinois resources on enterprise AI tools and data protection. The 11-slide companion deck, Enterprise AI Field Guide, compares Copilot, Gemini, NotebookLM, and Illinois ChatGPT and introduces data classification, campus account considerations, and practical teaching and work examples.",
+      "type": "NotebookLM notebook",
+      "collection": "Gemini Notebooks",
+      "source_platform": "NotebookLM",
+      "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/gemini-notebooks.html#enterprise-generative-ai-tools",
+      "url": "../artifacts/index.html#artifact-notebooklm-32bd799e-ef6e-45c3-8980-3e4bf8cdb00a",
+      "search_text": "Enterprise Generative AI Tools and Data Security Guide This notebook brings together University of Illinois resources on enterprise AI tools and data protection. The 11-slide companion deck, Enterprise AI Field Guide, compares Copilot, Gemini, NotebookLM, and Illinois ChatGPT and introduces data classification, campus account considerations, and practical teaching and work examples. View Enterprise AI Field Guide (public slide deck) Google NotebookLM Gemini notebook public slide deck",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/enterprise-generative-ai-tools.jpg",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "discovered_date": "2026-12-05",
+      "date_basis": "Original creation date unknown",
+      "access_status": "Public companion slide deck verified per collection record; full notebook requires Google sign-in",
+      "source_links": [
+        {
+          "url": "https://notebooklm.link.google/OUZbf8OTsrOw",
+          "title": "View Enterprise AI Field Guide (public slide deck)"
         },
         {
-          "title": "Assessing Learning in the Age of AI — public slide deck",
-          "url": "https://notebooklm.link.google/5QnMgsiCxDyP"
-        },
-        {
-          "title": "The Terminal Tide: New Orleans and the Managed Retreat",
-          "url": "https://notebook.google.com/notebook/a6e0ef4a-18d4-418a-9a98-c0b1a078c58b"
-        },
-        {
-          "title": "New Orleans Point of No Return — public slide deck",
-          "url": "https://notebooklm.link.google/3iZZLQmDyZO8"
-        },
-        {
-          "title": "Enterprise Generative AI Tools and Data Security Guide",
-          "url": "https://notebook.google.com/notebook/32bd799e-ef6e-45c3-8980-3e4bf8cdb00a"
-        },
-        {
-          "title": "Enterprise AI Field Guide — public slide deck",
-          "url": "https://notebooklm.link.google/OUZbf8OTsrOw"
+          "url": "https://notebook.google.com/notebook/32bd799e-ef6e-45c3-8980-3e4bf8cdb00a",
+          "title": "Open the full notebook (Google sign-in required)"
         }
       ]
     }
