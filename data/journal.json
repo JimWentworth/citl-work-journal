@@ -89,8 +89,8 @@
       "category": "Professional dissemination",
       "status": "ongoing",
       "display": "standard",
-      "objective": "Document and organize conference presentations, invited talks, professional symposia and external speaking engagements, with associated slides, handouts and supporting resources.",
-      "progress": "A reviewed Lincoln Legacy Teaching & Learning Conference 2026 deck documents AI-assisted development of the AI Fluency Certificate. The UPCEA 2026 AI as Co-Designer deck is identified but withheld pending sharing review.",
+      "objective": "Document conference presentations, invited talks, departmental workshops, faculty development sessions and associated presentation materials. Distinguish preparation from confirmed delivery.",
+      "progress": "The artifact registry includes 13 presentation decks, including Lincoln Legacy Conference, departmental workshops, Graduate Academy, OLLI and other faculty development materials. Journal records document preparation and session activity; deck existence does not establish delivery. The UPCEA 2026 AI as Co-Designer deck remains withheld pending sharing review.",
       "next_steps": "Review historical conference materials, verify event details and sharing permissions, reconcile presentation versions, and associate approved artifacts with relevant projects."
     }
   ],
@@ -123,8 +123,8 @@
       "id": "2026-12-04-4",
       "journal_date": "2026-12-04",
       "section": "Speech and Hearing Science — Presentation prepared",
-      "project_id": null,
-      "classification_status": "unclassified",
+      "project_id": "presentations",
+      "classification_status": "provisional",
       "summary": "Prepared a December 4 departmental presentation in collaboration with Mary Flaherty, addressing generative AI, teaching, student learning and clinical preparation. Delivery and participant feedback remain to be documented. Presentation materials"
     },
     {
@@ -179,16 +179,16 @@
       "id": "2026-11-20-3",
       "journal_date": "2026-11-20",
       "section": "Asian American Studies workshop — November 16",
-      "project_id": null,
-      "classification_status": "unclassified",
+      "project_id": "presentations",
+      "classification_status": "provisional",
       "summary": "Faculty development and consultation Developed a 19-slide discipline-specific workshop for the Ethnic and Gender Studies cluster, emphasizing authorship, independent writing, critical evaluation of AI outputs and practical experimentation. Incorporated Gemini Deep Research and NotebookLM activities, faculty examples and a separate departmental policy discussion. Delivery is not established by the recovered records."
     },
     {
       "id": "2026-11-20-4",
       "journal_date": "2026-11-20",
       "section": "Speech and Hearing Science workshop — Initial planning",
-      "project_id": null,
-      "classification_status": "unclassified",
+      "project_id": "presentations",
+      "classification_status": "provisional",
       "summary": "Faculty development and consultation Began adapting faculty development materials for a departmental discussion of AI fundamentals, university-supported tools, assessment practices and clinical preparation."
     },
     {
@@ -259,8 +259,8 @@
       "id": "2026-11-06-3",
       "journal_date": "2026-11-06",
       "section": "AI Horizons — November 5",
-      "project_id": null,
-      "classification_status": "unclassified",
+      "project_id": "presentations",
+      "classification_status": "provisional",
       "summary": "Faculty development and consultation The November activity record documents the session Surveying Patterns in AI-Assisted Educational Media. AI Horizons calendar"
     },
     {
@@ -504,7 +504,9 @@
       "description": "Course design workflows using projects, grounded sources, Canvas and course cartridges.",
       "type": "PowerPoint",
       "date": "2026-06-11",
-      "projects": [],
+      "projects": [
+        "presentations"
+      ],
       "url": "../artifacts/index.html#artifact-8426914768a54626",
       "id": "artifact-8426914768a54626",
       "collection": "Instructional design",
@@ -513,7 +515,8 @@
       "display": "standard",
       "pin_order": 0,
       "thumbnail": null,
-      "destination": "https://docs.google.com/presentation/d/1WrLUtcvOB_5MAqTnjcLJhrrBDVN62AJn/edit"
+      "destination": "https://docs.google.com/presentation/d/1WrLUtcvOB_5MAqTnjcLJhrrBDVN62AJn/edit",
+      "presentation_status": "presentation material; delivery unverified"
     },
     {
       "title": "AI Courses at LinkedIn Learning | UIUC",
@@ -1306,7 +1309,9 @@
       "description": "Lifelong learning session on AI tutoring, summarizing, research, source evaluation and study guides.",
       "type": "Google Slides",
       "date": "2026-07-22",
-      "projects": [],
+      "projects": [
+        "presentations"
+      ],
       "url": "../artifacts/index.html#artifact-89bb30396122e69e",
       "id": "artifact-89bb30396122e69e",
       "collection": "AI literacy",
@@ -1315,7 +1320,8 @@
       "display": "standard",
       "pin_order": 0,
       "thumbnail": null,
-      "destination": "https://docs.google.com/presentation/d/1qApay19I7mTSZDGWIDCKzylvTXM8-zwrgVAZyVdOn3k/edit"
+      "destination": "https://docs.google.com/presentation/d/1qApay19I7mTSZDGWIDCKzylvTXM8-zwrgVAZyVdOn3k/edit",
+      "presentation_status": "presentation material; delivery unverified"
     },
     {
       "title": "AI in the Classroom — Summer AI Studio 2026 — Illinois",
@@ -1340,7 +1346,9 @@
       "description": "Workshop on generative AI, authorship, independent writing and assessment.",
       "type": "PowerPoint",
       "date": "2026-11-18",
-      "projects": [],
+      "projects": [
+        "presentations"
+      ],
       "url": "../artifacts/index.html#artifact-1cdba5fb4f3226f2",
       "id": "artifact-1cdba5fb4f3226f2",
       "collection": "Departmental workshops",
@@ -1349,7 +1357,8 @@
       "display": "standard",
       "pin_order": 0,
       "thumbnail": null,
-      "destination": "https://docs.google.com/presentation/d/11grs4tIaGBPYbhSlkEEuglrPmbwJ5kzq/edit"
+      "destination": "https://docs.google.com/presentation/d/11grs4tIaGBPYbhSlkEEuglrPmbwJ5kzq/edit",
+      "presentation_status": "presentation material; delivery unverified"
     },
     {
       "title": "AI-Fluency — Original AI Projects Gallery",
@@ -1504,7 +1513,9 @@
       "description": "Historical introductory AI presentation; tool descriptions reflect the period.",
       "type": "PowerPoint",
       "date": "2023-09-29",
-      "projects": [],
+      "projects": [
+        "presentations"
+      ],
       "url": "../artifacts/index.html#artifact-e3bb00fc82b20b8e",
       "id": "artifact-e3bb00fc82b20b8e",
       "collection": "Faculty development",
@@ -1513,7 +1524,8 @@
       "display": "standard",
       "pin_order": 0,
       "thumbnail": null,
-      "destination": "https://docs.google.com/presentation/d/1fOVo5j465pROS2mYUr1HNFuYst08HpMQ/edit"
+      "destination": "https://docs.google.com/presentation/d/1fOVo5j465pROS2mYUr1HNFuYst08HpMQ/edit",
+      "presentation_status": "presentation material; delivery unverified"
     },
     {
       "title": "Assignment Design Lab | UIUC AI Hub",
@@ -1675,7 +1687,8 @@
       "type": "PowerPoint",
       "date": "2026-06-04",
       "projects": [
-        "ai-fluency"
+        "ai-fluency",
+        "presentations"
       ],
       "url": "../artifacts/index.html#artifact-9f81f6025e95134d",
       "id": "artifact-9f81f6025e95134d",
@@ -1685,7 +1698,8 @@
       "display": "standard",
       "pin_order": 0,
       "thumbnail": null,
-      "destination": "https://docs.google.com/presentation/d/1pLJhLKtRowQ0Fwm_0_OevGMB0v-Bf0B5/edit"
+      "destination": "https://docs.google.com/presentation/d/1pLJhLKtRowQ0Fwm_0_OevGMB0v-Bf0B5/edit",
+      "presentation_status": "presentation material; delivery unverified"
     },
     {
       "title": "Bias Probe — Next-Word Demo (Simulated)",
@@ -2388,7 +2402,9 @@
       "description": "Later workshop version on custom AI agents and teaching applications.",
       "type": "PowerPoint",
       "date": "2025-07-28",
-      "projects": [],
+      "projects": [
+        "presentations"
+      ],
       "url": "../artifacts/index.html#artifact-dae3cd702503eee1",
       "id": "artifact-dae3cd702503eee1",
       "collection": "AI literacy",
@@ -2397,14 +2413,17 @@
       "display": "standard",
       "pin_order": 0,
       "thumbnail": null,
-      "destination": "https://docs.google.com/presentation/d/11L__qDd0rsONdXv3uV0odt6otiEq0cSh/edit"
+      "destination": "https://docs.google.com/presentation/d/11L__qDd0rsONdXv3uV0odt6otiEq0cSh/edit",
+      "presentation_status": "presentation material; delivery unverified"
     },
     {
       "title": "Creating and Using Custom AI Agents — June 2025",
       "description": "Workshop on locating, evaluating and creating custom AI agents.",
       "type": "PowerPoint",
       "date": "2025-06-05",
-      "projects": [],
+      "projects": [
+        "presentations"
+      ],
       "url": "../artifacts/index.html#artifact-762d7dee59c9e27c",
       "id": "artifact-762d7dee59c9e27c",
       "collection": "AI literacy",
@@ -2413,7 +2432,8 @@
       "display": "standard",
       "pin_order": 0,
       "thumbnail": null,
-      "destination": "https://docs.google.com/presentation/d/148aJfPXiqJCY2Dyre8zKgUedL4JkzURV/edit"
+      "destination": "https://docs.google.com/presentation/d/148aJfPXiqJCY2Dyre8zKgUedL4JkzURV/edit",
+      "presentation_status": "presentation material; delivery unverified"
     },
     {
       "title": "Creativity and sameness: keep ideas different",
@@ -3814,7 +3834,8 @@
       "display": "standard",
       "pin_order": 0,
       "thumbnail": null,
-      "destination": "https://docs.google.com/presentation/d/1sfuYVfDhsOGp2tF4T8QiW6Ub6MP_lNPb/edit"
+      "destination": "https://docs.google.com/presentation/d/1sfuYVfDhsOGp2tF4T8QiW6Ub6MP_lNPb/edit",
+      "presentation_status": "conference deck documented"
     },
     {
       "title": "GenAI on Campus – Interactive Workshop Portal",
@@ -4031,7 +4052,9 @@
       "description": "Campus AI tools, data guidelines, instructional innovation and evidence of learning.",
       "type": "PowerPoint",
       "date": "2026-08-16",
-      "projects": [],
+      "projects": [
+        "presentations"
+      ],
       "url": "../artifacts/index.html#artifact-47e394fb659ea9a4",
       "id": "artifact-47e394fb659ea9a4",
       "collection": "Departmental workshops",
@@ -4040,7 +4063,8 @@
       "display": "standard",
       "pin_order": 0,
       "thumbnail": null,
-      "destination": "https://docs.google.com/presentation/d/1Oi27Zmt9oyOw02vpIIUZp8tOa4vF9sAT/edit"
+      "destination": "https://docs.google.com/presentation/d/1Oi27Zmt9oyOw02vpIIUZp8tOa4vF9sAT/edit",
+      "presentation_status": "presentation material; delivery unverified"
     },
     {
       "title": "Gestalt: how the brain groups a page",
@@ -4083,7 +4107,9 @@
       "description": "Historical introductory workshop for graduate educators.",
       "type": "PowerPoint",
       "date": "2024-01-09",
-      "projects": [],
+      "projects": [
+        "presentations"
+      ],
       "url": "../artifacts/index.html#artifact-c47ef502d30f79c3",
       "id": "artifact-c47ef502d30f79c3",
       "collection": "Faculty development",
@@ -4092,14 +4118,17 @@
       "display": "standard",
       "pin_order": 0,
       "thumbnail": null,
-      "destination": "https://docs.google.com/presentation/d/1kDX6_LpjR6fNOpYQryme3pMHCTE9KPJ-/edit"
+      "destination": "https://docs.google.com/presentation/d/1kDX6_LpjR6fNOpYQryme3pMHCTE9KPJ-/edit",
+      "presentation_status": "presentation material; delivery unverified"
     },
     {
       "title": "Graduate Academy — Generative AI for Teaching & Learning (2025)",
       "description": "Introductory AI workshop for graduate educators; filename and title-slide dates differ.",
       "type": "PowerPoint",
       "date": "2025-08-19",
-      "projects": [],
+      "projects": [
+        "presentations"
+      ],
       "url": "../artifacts/index.html#artifact-e8c754b107391a16",
       "id": "artifact-e8c754b107391a16",
       "collection": "Faculty development",
@@ -4108,7 +4137,8 @@
       "display": "standard",
       "pin_order": 0,
       "thumbnail": null,
-      "destination": "https://docs.google.com/presentation/d/1ZAzQeDw6W_TGfLC52J3-h0XnkhMdrqO5/edit"
+      "destination": "https://docs.google.com/presentation/d/1ZAzQeDw6W_TGfLC52J3-h0XnkhMdrqO5/edit",
+      "presentation_status": "presentation material; delivery unverified"
     },
     {
       "title": "Graphs that fool the eye",
@@ -4215,7 +4245,9 @@
       "description": "Workshop covering AI fundamentals, prompting, NotebookLM, deep research, multimodal tools and vibe coding.",
       "type": "Google Slides",
       "date": "2026-06-07",
-      "projects": [],
+      "projects": [
+        "presentations"
+      ],
       "url": "../artifacts/index.html#artifact-99d0f4926e4878e4",
       "id": "artifact-99d0f4926e4878e4",
       "collection": "Faculty development",
@@ -4224,7 +4256,8 @@
       "display": "standard",
       "pin_order": 0,
       "thumbnail": null,
-      "destination": "https://docs.google.com/presentation/d/1uelUOYi-shga_X-El8iC3gbKJpp0Z0gPX8d4gVur40M/edit"
+      "destination": "https://docs.google.com/presentation/d/1uelUOYi-shga_X-El8iC3gbKJpp0Z0gPX8d4gVur40M/edit",
+      "presentation_status": "presentation material; delivery unverified"
     },
     {
       "title": "Hands-On Introduction to Generative AI – Academic Integrity Beyond Detection",
@@ -7151,7 +7184,9 @@
       "description": "Summer of AI presentation on student AI fluency, evaluation and learning activities.",
       "type": "Google Slides",
       "date": "2025-06-09",
-      "projects": [],
+      "projects": [
+        "presentations"
+      ],
       "url": "../artifacts/index.html#artifact-0c2077932fd06f84",
       "id": "artifact-0c2077932fd06f84",
       "collection": "Teaching and learning",
@@ -7160,7 +7195,8 @@
       "display": "standard",
       "pin_order": 0,
       "thumbnail": null,
-      "destination": "https://docs.google.com/presentation/d/1XDQ2GK3qxhYWdkqBc5FvOPrFMunIo9WFx96AidA13Jw/edit"
+      "destination": "https://docs.google.com/presentation/d/1XDQ2GK3qxhYWdkqBc5FvOPrFMunIo9WFx96AidA13Jw/edit",
+      "presentation_status": "presentation material; delivery unverified"
     },
     {
       "title": "Survey Dashboard",
