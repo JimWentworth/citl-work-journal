@@ -14290,6 +14290,24 @@
       "destination": "https://wentworth.web.illinois.edu/wentworth2023.html",
       "source_platform": "University of Illinois",
       "registered_at": "2026-12-05T18:10:59.813Z"
+    },
+    {
+      "id": "artifact-prezi-tricks-of-the-mind",
+      "title": "Tricks of the Mind",
+      "description": "A Prezi presentation on how the brain interprets sensory information. It explores visual attention and Gestalt principles through optical and auditory illusions, including the checker-shadow illusion, Troxler’s fading, and the McGurk effect.",
+      "type": "Prezi",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "Learning science and cognition",
+      "url": "../artifacts/index.html#artifact-prezi-tricks-of-the-mind",
+      "search_text": "Tricks of the Mind Prezi sensory perception visual attention Gestalt optical illusions auditory illusions checker shadow Troxler fading McGurk effect",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/brain-tricks.png",
+      "destination": "https://prezi.com/page/dXtSzwsm2b8f8W43AoNpZd/tricks-of-the-mind?referral_token=ldeUGzlnB3FN",
+      "source_platform": "Prezi",
+      "registered_at": "2026-12-05T18:23:20.905Z"
     }
   ],
   "metrics": [
