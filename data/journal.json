@@ -302,7 +302,8 @@
         "Approved infrastructure services",
         "Supported instructional pilots",
         "Verified governance and access decisions"
-      ]
+      ],
+      "thumbnail": "../thumbnails/campus-ai-infrastructure-project.jpg"
     },
     {
       "id": "summer-ai-studio",
