@@ -23,13 +23,13 @@ def render(dest):
         return f'<article id="{esc(a["id"])}" data-display="{esc(a["display"])}" data-kind="{esc(a["type"])}" data-pin-order="{int(a.get("pin_order") or 0)}" class="item" data-category="{esc(a.get("collection"))}" data-search="{esc(text)}"><h2>{esc(a["title"])}</h2>{img}<p class="meta">{esc(a.get("collection"))} · {esc(a["type"])} · {esc(a.get("source_platform"))}</p>{desc}<a href="{esc(a["destination"])}">Open artifact</a><p class="meta">{esc(a.get("date"))}</p></article>'
     # One canonical card per record, with independent registration ordering.
     ranked=sorted(enumerate(d['artifacts']),key=lambda pair:(pair[1].get('registered_at') or pair[1].get('registered_date') or pair[1].get('discovered_date') or '',pair[0]),reverse=True)
-    recent=[a for _,a in ranked if (a.get('registered_at') or a.get('registered_date') or a.get('discovered_date')) and a['display']=='standard'][:24]
+    recent=[a for _,a in ranked if (a.get('registered_at') or a.get('registered_date') or a.get('discovered_date')) and a['display']=='standard'][:3]
     recent_ids={a['id'] for a in recent}
     remaining=sorted((a for a in d['artifacts'] if a['id'] not in recent_ids),key=lambda a:(a['title'].casefold(),a['id']))
     marker='<div id="journal-default">'
     begin=s.index(marker)
     finish=s.index('<link rel="stylesheet" href="../curation.css',begin)
-    recent_group='<details class="artifact-group" id="recently-registered" data-group-label="Recently Registered"><summary>Recently Registered</summary><p class="meta">Latest 24 non-featured registrations, newest first.</p><div class="cards">'+''.join(map(card,recent))+'</div></details>'
+    recent_group='<section class="recent-artifacts" id="recently-registered" aria-label="Recently Registered"><h2>Recently Registered</h2><div class="cards">'+''.join(map(card,recent))+'</div></section>'
     # Group by canonical collection rather than one large inventory.
     # Retain source distinctions for generic repository folder names.
     groups={}
