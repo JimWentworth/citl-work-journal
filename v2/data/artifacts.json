@@ -11913,6 +11913,331 @@
       "visibility": "public",
       "group_id": "purpose:faculty-development",
       "display": "standard"
+    },
+    {
+      "id": "demos:visual_literacy/viscom_game.html",
+      "title": "Visual Communication Learning Game",
+      "type": "HTML",
+      "collection": "Visual literacy",
+      "description": "Adaptive retrieval practice for visual communication vocabulary.",
+      "tags": [
+        "Visual literacy",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "visual_literacy/viscom_game.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/visual_literacy/viscom_game.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository source inspected; previously identified distinct hash candidate; live capture required",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:visual-literacy",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:visual_literacy/viscom_vocab.html",
+      "title": "Visual Communication Concepts",
+      "type": "HTML",
+      "collection": "Visual literacy",
+      "description": "Categorization activity covering semiotics, perception, media analysis and design.",
+      "tags": [
+        "Visual literacy",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "visual_literacy/viscom_vocab.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/visual_literacy/viscom_vocab.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository source inspected; previously identified distinct hash candidate; live capture required",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:visual-literacy",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:visual_literacy/visual_jeopardy.html",
+      "title": "Visual Communications Jeopardy",
+      "type": "HTML",
+      "collection": "Visual literacy",
+      "description": "Quiz game on color, typography, design principles, branding and design history.",
+      "tags": [
+        "Visual literacy",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "visual_literacy/visual_jeopardy.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/visual_literacy/visual_jeopardy.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository source inspected; previously identified distinct hash candidate; live capture required",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:visual-literacy",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:interactions/flashcard_generator.html",
+      "title": "Flash Card Generator",
+      "type": "HTML",
+      "collection": "Learning tools",
+      "description": "Create and practice flash cards using retrieval practice.",
+      "tags": [
+        "Learning tools",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "interactions/flashcard_generator.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/interactions/flashcard_generator.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository source inspected; previously identified distinct hash candidate; live capture required",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:learning-tools",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:interactions/simple_flashcards.html",
+      "title": "Learning and Teaching Concepts True/False Quiz",
+      "type": "HTML",
+      "collection": "Learning tools",
+      "description": "Interactive concept quiz with review feedback.",
+      "tags": [
+        "Learning tools",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "interactions/simple_flashcards.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/interactions/simple_flashcards.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository source inspected; previously identified distinct hash candidate; live capture required",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:learning-tools",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:interactions/text_reader.html",
+      "title": "Text Reader — Tabs and Word Highlight",
+      "type": "HTML",
+      "collection": "Learning tools",
+      "description": "Editable passage reader with speech controls and word highlighting.",
+      "tags": [
+        "Learning tools",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "interactions/text_reader.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/interactions/text_reader.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository source inspected; previously identified distinct hash candidate; live capture required",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:learning-tools",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:interactions/ai_everyday_uses_awareness_split_v2.html",
+      "title": "Everyday AI Awareness",
+      "type": "HTML",
+      "collection": "AI literacy",
+      "description": "Activity comparing learners' examples of AI with a broader list of everyday uses.",
+      "tags": [
+        "AI literacy",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "interactions/ai_everyday_uses_awareness_split_v2.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/interactions/ai_everyday_uses_awareness_split_v2.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository source inspected; previously identified distinct hash candidate; live capture required",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:ai-literacy",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:study_master/study_sprint.html",
+      "title": "StudySprint",
+      "type": "HTML",
+      "collection": "Learning tools",
+      "description": "Timed quiz sessions using configurable question sets.",
+      "tags": [
+        "Learning tools",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "study_master/study_sprint.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/study_master/study_sprint.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository source inspected; previously identified distinct hash candidate; live capture required",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:learning-tools",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:study_master/studysprint_formatter.html",
+      "title": "StudySprint Question Formatter",
+      "type": "HTML",
+      "collection": "Learning tools",
+      "description": "Build and format multiple-choice question sets for StudySprint.",
+      "tags": [
+        "Learning tools",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "study_master/studysprint_formatter.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/study_master/studysprint_formatter.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository source inspected; previously identified distinct hash candidate; live capture required",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:learning-tools",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:prompt_patterns_flip_cards.html",
+      "title": "Prompt Pattern Flip Cards",
+      "type": "HTML",
+      "collection": "Prompt engineering",
+      "description": "Interactive reference covering persona, feedback, structure and reasoning prompt patterns.",
+      "tags": [
+        "Prompt engineering",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "prompt_patterns_flip_cards.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/prompt_patterns_flip_cards.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository source inspected; previously identified distinct hash candidate; live capture required",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:prompt-engineering",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:concept_map.html",
+      "title": "Conceptual Atlas — 60 Concepts",
+      "type": "HTML",
+      "collection": "Learning tools",
+      "description": "Zoomable conceptual map spanning learning, identity, communication and systems.",
+      "tags": [
+        "Learning tools",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "concept_map.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/concept_map.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository source inspected; previously identified distinct hash candidate; live capture required",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:learning-tools",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:ai_synthesis.html",
+      "title": "AI Resource Synthesis",
+      "type": "HTML",
+      "collection": "AI literacy",
+      "description": "Interactive thematic overview of a 34-resource AI collection.",
+      "tags": [
+        "AI literacy",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "ai_synthesis.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/ai_synthesis.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository source inspected; previously identified distinct hash candidate; live capture required",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:ai-literacy",
+      "project_id": null,
+      "display": "standard"
+    },
+    {
+      "id": "demos:verb_sorter/verb_sorter.html",
+      "title": "Bloom's Taxonomy Verb Selector",
+      "type": "HTML",
+      "collection": "Instructional design",
+      "description": "Interactive verb selection resource for learning objectives. Alternate page to previously withheld index.",
+      "tags": [
+        "Instructional design",
+        "interactive resource"
+      ],
+      "source": {
+        "repository": "JimWentworth/demos",
+        "path": "verb_sorter/verb_sorter.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/demos/verb_sorter/verb_sorter.html",
+      "live_url": null,
+      "url_status": "pending",
+      "verification_basis": "Repository source inspected; previously identified distinct hash candidate; live capture required",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:instructional-design",
+      "project_id": null,
+      "display": "standard"
     }
   ],
   "sources": [
