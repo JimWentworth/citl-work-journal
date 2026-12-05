@@ -989,7 +989,8 @@
       "destination": "https://docs.google.com/videos/d/1krzgT6u2kovuIdVvBnaJjYOC2RQmzaKcLjB1AJzLZuI/play",
       "source_platform": "Google Drive",
       "discovered_date": "2026-12-05",
-      "thumbnail_status": "placeholder — actual video preview pending"
+      "thumbnail_status": "placeholder — actual video preview pending",
+      "attribution_status": "unverified"
     },
     {
       "title": "8 Lenses for AI Integration — Summer AI Studio",
@@ -1240,7 +1241,8 @@
       "thumbnail": null,
       "destination": "https://docs.google.com/presentation/d/1WrLUtcvOB_5MAqTnjcLJhrrBDVN62AJn/edit",
       "presentation_status": "presentation material; delivery unverified",
-      "source_platform": "Google Drive"
+      "source_platform": "Google Drive",
+      "attribution_status": "unverified"
     },
     {
       "title": "AI Courses at LinkedIn Learning | UIUC",
@@ -2095,7 +2097,8 @@
       "thumbnail": null,
       "destination": "https://docs.google.com/presentation/d/1qApay19I7mTSZDGWIDCKzylvTXM8-zwrgVAZyVdOn3k/edit",
       "presentation_status": "presentation material; delivery unverified",
-      "source_platform": "Google Drive"
+      "source_platform": "Google Drive",
+      "attribution_status": "unverified"
     },
     {
       "title": "AI in the Classroom — Summer AI Studio 2026 — Illinois",
@@ -2134,7 +2137,8 @@
       "thumbnail": null,
       "destination": "https://docs.google.com/presentation/d/11grs4tIaGBPYbhSlkEEuglrPmbwJ5kzq/edit",
       "presentation_status": "presentation material; delivery unverified",
-      "source_platform": "Google Drive"
+      "source_platform": "Google Drive",
+      "attribution_status": "unverified"
     },
     {
       "title": "AI-Fluency — Original AI Projects Gallery",
@@ -2311,7 +2315,8 @@
       "thumbnail": null,
       "destination": "https://docs.google.com/presentation/d/1fOVo5j465pROS2mYUr1HNFuYst08HpMQ/edit",
       "presentation_status": "presentation material; delivery unverified",
-      "source_platform": "Google Drive"
+      "source_platform": "Google Drive",
+      "attribution_status": "unverified"
     },
     {
       "title": "Assignment Design Lab | UIUC AI Hub",
@@ -2495,7 +2500,8 @@
       "thumbnail": null,
       "destination": "https://docs.google.com/presentation/d/1pLJhLKtRowQ0Fwm_0_OevGMB0v-Bf0B5/edit",
       "presentation_status": "presentation material; delivery unverified",
-      "source_platform": "Google Drive"
+      "source_platform": "Google Drive",
+      "attribution_status": "unverified"
     },
     {
       "title": "Bias Probe — Next-Word Demo (Simulated)",
@@ -2705,7 +2711,8 @@
       "pin_order": 0,
       "thumbnail": null,
       "destination": "https://docs.google.com/document/d/1xuTYwJ6oEjuocUBs1rKsh5kg-JgHrBMh0BlEfDBjbhI/edit",
-      "source_platform": "Google Drive"
+      "source_platform": "Google Drive",
+      "attribution_status": "unverified"
     },
     {
       "title": "CITL Student Workload Calculator",
@@ -3254,7 +3261,8 @@
       "thumbnail": null,
       "destination": "https://docs.google.com/presentation/d/11L__qDd0rsONdXv3uV0odt6otiEq0cSh/edit",
       "presentation_status": "presentation material; delivery unverified",
-      "source_platform": "Google Drive"
+      "source_platform": "Google Drive",
+      "attribution_status": "unverified"
     },
     {
       "title": "Creating and Using Custom AI Agents — June 2025",
@@ -3274,7 +3282,8 @@
       "thumbnail": null,
       "destination": "https://docs.google.com/presentation/d/148aJfPXiqJCY2Dyre8zKgUedL4JkzURV/edit",
       "presentation_status": "presentation material; delivery unverified",
-      "source_platform": "Google Drive"
+      "source_platform": "Google Drive",
+      "attribution_status": "unverified"
     },
     {
       "title": "Creativity and sameness: keep ideas different",
@@ -4387,7 +4396,8 @@
       "pin_order": 0,
       "thumbnail": null,
       "destination": "https://docs.google.com/document/d/1CMw7TLlG3QNUXa1vMNWMEeTKXa2S4ZJFCibJy6D7uLc/edit",
-      "source_platform": "Google Drive"
+      "source_platform": "Google Drive",
+      "attribution_status": "unverified"
     },
     {
       "title": "Facilitator guide",
@@ -4705,7 +4715,8 @@
       "pin_order": 0,
       "thumbnail": null,
       "destination": "https://docs.google.com/document/d/13QSor9Mpe-q_505uGFoHbeVJDLjd2o8GZe4_dY4Cy8Y/edit",
-      "source_platform": "Google Drive"
+      "source_platform": "Google Drive",
+      "attribution_status": "unverified"
     },
     {
       "title": "GenAI Model Taxonomy Playground",
@@ -4760,7 +4771,8 @@
       "thumbnail": null,
       "destination": "https://docs.google.com/presentation/d/1sfuYVfDhsOGp2tF4T8QiW6Ub6MP_lNPb/edit",
       "presentation_status": "conference deck documented",
-      "source_platform": "Google Drive"
+      "source_platform": "Google Drive",
+      "attribution_status": "unverified"
     },
     {
       "title": "GenAI on Campus – Interactive Workshop Portal",
@@ -5003,7 +5015,8 @@
       "thumbnail": null,
       "destination": "https://docs.google.com/presentation/d/1Oi27Zmt9oyOw02vpIIUZp8tOa4vF9sAT/edit",
       "presentation_status": "presentation material; delivery unverified",
-      "source_platform": "Google Drive"
+      "source_platform": "Google Drive",
+      "attribution_status": "unverified"
     },
     {
       "title": "Gestalt: how the brain groups a page",
@@ -5061,7 +5074,8 @@
       "thumbnail": null,
       "destination": "https://docs.google.com/presentation/d/1kDX6_LpjR6fNOpYQryme3pMHCTE9KPJ-/edit",
       "presentation_status": "presentation material; delivery unverified",
-      "source_platform": "Google Drive"
+      "source_platform": "Google Drive",
+      "attribution_status": "unverified"
     },
     {
       "title": "Graduate Academy — Generative AI for Teaching & Learning (2025)",
@@ -5081,7 +5095,8 @@
       "thumbnail": null,
       "destination": "https://docs.google.com/presentation/d/1ZAzQeDw6W_TGfLC52J3-h0XnkhMdrqO5/edit",
       "presentation_status": "presentation material; delivery unverified",
-      "source_platform": "Google Drive"
+      "source_platform": "Google Drive",
+      "attribution_status": "unverified"
     },
     {
       "title": "Graphs that fool the eye",
@@ -5207,7 +5222,8 @@
       "thumbnail": null,
       "destination": "https://docs.google.com/presentation/d/1uelUOYi-shga_X-El8iC3gbKJpp0Z0gPX8d4gVur40M/edit",
       "presentation_status": "presentation material; delivery unverified",
-      "source_platform": "Google Drive"
+      "source_platform": "Google Drive",
+      "attribution_status": "unverified"
     },
     {
       "title": "Hands-On Introduction to Generative AI – Academic Integrity Beyond Detection",
@@ -8323,7 +8339,10 @@
       "thumbnail": null,
       "destination": "https://docs.google.com/presentation/d/1XDQ2GK3qxhYWdkqBc5FvOPrFMunIo9WFx96AidA13Jw/edit",
       "presentation_status": "presentation material; delivery unverified",
-      "source_platform": "Google Drive"
+      "source_platform": "Google Drive",
+      "attribution_status": "verified",
+      "attribution_evidence": "Portfolio owner explicitly credited on presentation title slide",
+      "contribution": "Presenter; sole authorship not inferred"
     },
     {
       "title": "Survey Dashboard",
@@ -10141,7 +10160,8 @@
       "presentation_status": "File discovered; delivery not inferred",
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
-      "access_status": "Source permissions unchanged; access may require sign-in"
+      "access_status": "Source permissions unchanged; access may require sign-in",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-10u80ykK1ixRjSCfE5-TkPb0iVclR8m9r",
@@ -10164,7 +10184,8 @@
       "presentation_status": "File discovered; delivery not inferred",
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
-      "access_status": "Source permissions unchanged; access may require sign-in"
+      "access_status": "Source permissions unchanged; access may require sign-in",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1W6hlLJ5JENvk-K80g-BxW8Rt1zZWh7bf",
@@ -10187,7 +10208,8 @@
       "presentation_status": "File discovered; delivery not inferred",
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
-      "access_status": "Source permissions unchanged; access may require sign-in"
+      "access_status": "Source permissions unchanged; access may require sign-in",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1N2TU4wKj6SHBNyrvIxu9aPLUfbUj1fEq",
@@ -10210,7 +10232,8 @@
       "presentation_status": "File discovered; delivery not inferred",
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
-      "access_status": "Source permissions unchanged; access may require sign-in"
+      "access_status": "Source permissions unchanged; access may require sign-in",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1vzDxk8w4Uk5jsS9HpbH-JB1LwHyql7-V",
@@ -10233,7 +10256,8 @@
       "presentation_status": "File discovered; delivery not inferred",
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
-      "access_status": "Source permissions unchanged; access may require sign-in"
+      "access_status": "Source permissions unchanged; access may require sign-in",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-10B25Rg2Jy9ej-0mYO-D1fQoBpgVZb8o1",
@@ -10256,7 +10280,8 @@
       "presentation_status": "File discovered; delivery not inferred",
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
-      "access_status": "Source permissions unchanged; access may require sign-in"
+      "access_status": "Source permissions unchanged; access may require sign-in",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1S8puGDqxscBEeeRjTyYCECqCS--YuMgv",
@@ -10279,7 +10304,8 @@
       "presentation_status": "File discovered; delivery not inferred",
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
-      "access_status": "Source permissions unchanged; access may require sign-in"
+      "access_status": "Source permissions unchanged; access may require sign-in",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1wYlH2PuteVL026AdLIhoH5rza-ItqWvL",
@@ -10302,7 +10328,8 @@
       "presentation_status": "File discovered; delivery not inferred",
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
-      "access_status": "Source permissions unchanged; access may require sign-in"
+      "access_status": "Source permissions unchanged; access may require sign-in",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1IBy9lU7Q1BxrLF8D-mTlKYQgFDY1D1EF",
@@ -10325,7 +10352,8 @@
       "presentation_status": "File discovered; delivery not inferred",
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
-      "access_status": "Source permissions unchanged; access may require sign-in"
+      "access_status": "Source permissions unchanged; access may require sign-in",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1SuZ4z0fCwUROJupASURKnbp7L0WQaNIc",
@@ -10348,7 +10376,8 @@
       "presentation_status": "File discovered; delivery not inferred",
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
-      "access_status": "Source permissions unchanged; access may require sign-in"
+      "access_status": "Source permissions unchanged; access may require sign-in",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1pLTjodDc76yK9iDiXo8fJiV9sy0-eB82",
@@ -10369,7 +10398,8 @@
       "presentation_status": "File discovered; delivery not inferred",
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
-      "access_status": "Source permissions unchanged; access may require sign-in"
+      "access_status": "Source permissions unchanged; access may require sign-in",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1nH-HLCj38RpfZnYWbKJ8LA7OebWUzIQ5",
@@ -10395,7 +10425,8 @@
       "access_status": "Source permissions unchanged; access may require sign-in",
       "version_family": "november-assessment-workshop",
       "version_family_label": "Assessing What Students Know in the Age of AI",
-      "version_relationship_status": "Candidate grouping by title; content comparison pending"
+      "version_relationship_status": "Candidate grouping by title; content comparison pending",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1v3blu-EyW82FZVYdFVYT7l0THBGluXv8",
@@ -10421,7 +10452,8 @@
       "access_status": "Source permissions unchanged; access may require sign-in",
       "version_family": "november-assessment-workshop",
       "version_family_label": "Assessing What Students Know in the Age of AI",
-      "version_relationship_status": "Candidate grouping by title; content comparison pending"
+      "version_relationship_status": "Candidate grouping by title; content comparison pending",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-12IfWFRIdw3b34hsnXn2BDi06RnBwAxJU",
@@ -10444,7 +10476,8 @@
       "presentation_status": "File discovered; delivery not inferred",
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
-      "access_status": "Source permissions unchanged; access may require sign-in"
+      "access_status": "Source permissions unchanged; access may require sign-in",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1f1zPChAMAhbuXP9brJCGfQMrZfvSmxJN",
@@ -10467,7 +10500,8 @@
       "presentation_status": "File discovered; delivery not inferred",
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
-      "access_status": "Source permissions unchanged; access may require sign-in"
+      "access_status": "Source permissions unchanged; access may require sign-in",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1qywD1CD3ZmWe-dt2c1T2HvZ-Ona8L1tPYLjAqigxLIY",
@@ -10491,7 +10525,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "CITL Professional Development & Training"
+      "source_filename": "CITL Professional Development & Training",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1--5OCpPrntd0-DgAq7HKzzEgvRmBDuwO",
@@ -10513,7 +10548,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Architecting_Visibility.pptx"
+      "source_filename": "Architecting_Visibility.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1N0ymOuqlUedZ-D0ucww6f6MVhK8Y0MGH",
@@ -10535,7 +10571,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "The_Architecture_of_Praxis.pptx"
+      "source_filename": "The_Architecture_of_Praxis.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1XpkeSfagAfMdJxwZHpBc3hM2lGizzeyI",
@@ -10557,7 +10594,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Mechanisms_of_Visual_Attention.pptx"
+      "source_filename": "Mechanisms_of_Visual_Attention.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-16VMpq4uHncgMEpM7DgKk9t79L80HILK7",
@@ -10579,7 +10617,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Cognitive_Prompt_Engineering_(4).pptx"
+      "source_filename": "Cognitive_Prompt_Engineering_(4).pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1L-1voQ04M5k8hwhErIInhWnp2NG-Sz0B",
@@ -10601,7 +10640,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "All_CITL_Meeting_Fall_2026_AI_Initiatives_Completed.pptx"
+      "source_filename": "All_CITL_Meeting_Fall_2026_AI_Initiatives_Completed.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1IzQEPkdChGUbbG2okr7zDO8eQAGGsm1L",
@@ -10623,7 +10663,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Canvas_Course_PDF_Workflow.pptx"
+      "source_filename": "Canvas_Course_PDF_Workflow.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1DM-3rIkeMSDbwvP33BNoAvc1Xonp74dI",
@@ -10645,7 +10686,10 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "AI_for_Graduate_Students_Illinois_2026.pptx"
+      "source_filename": "AI_for_Graduate_Students_Illinois_2026.pptx",
+      "attribution_status": "verified",
+      "attribution_evidence": "Portfolio owner explicitly credited on presentation title slide",
+      "contribution": "Presenter; sole authorship not inferred"
     },
     {
       "id": "artifact-drive-1FOnrPrwA8AWBe70lkfL5c-GwbQX7QyQv",
@@ -10667,7 +10711,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Grad Academy AI Presentation 8-17-26.pptx"
+      "source_filename": "Grad Academy AI Presentation 8-17-26.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1OVhpXdxR8YxOzUIPFMDdpHYSBB9A4iQc",
@@ -10689,7 +10734,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "PowerPoint_to_Video_with_Google_Vids.pptx"
+      "source_filename": "PowerPoint_to_Video_with_Google_Vids.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1wMAoE21CjwutkZPeNfUCyHHMrXIu0jGl",
@@ -10711,7 +10757,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Academic_AI_Video_Transformation_(5).pptx"
+      "source_filename": "Academic_AI_Video_Transformation_(5).pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1aug9kcc7F4467eOihfJUy135uvQFykwe",
@@ -10733,7 +10780,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "PowerPoint_to_Video_AI_Blueprint.pptx"
+      "source_filename": "PowerPoint_to_Video_AI_Blueprint.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-11jOaYre49RAsGigAx5uOfvKo9DEpSCvB",
@@ -10755,7 +10803,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "AI_Website_to_Code.pptx"
+      "source_filename": "AI_Website_to_Code.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1JCXuudiveQswPxWGA2gxM26WSFZZgAX3",
@@ -10777,7 +10826,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Instant Academic Video Transformation.pptx"
+      "source_filename": "Instant Academic Video Transformation.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1YXjtbYPoC5CpgsOWASYDz1oT9yOxzW2e",
@@ -10799,7 +10849,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "NotebookLM_Presentation_Guide.pptx"
+      "source_filename": "NotebookLM_Presentation_Guide.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1-4UUbh-1EWMgLd8HUtiF7eupEiSRHGrD",
@@ -10821,7 +10872,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "teaching and learning with AI.pptx"
+      "source_filename": "teaching and learning with AI.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1JNgCPqlfAodkk5oPk2jByh4CiVCjmAOJtM01kjzY-4k",
@@ -10843,7 +10895,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "CITL_ResponsibleUse"
+      "source_filename": "CITL_ResponsibleUse",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1J6xX5Kc-4-qRqENowYxPH-I-kAFrTC4H",
@@ -10865,7 +10918,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "The_AI_Energy_Nexus.pptx"
+      "source_filename": "The_AI_Energy_Nexus.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1I8N81KqFwUfNrjqjFDRfNPTRkHRR1aEF",
@@ -10887,7 +10941,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "CITL_Field_Guide.pptx"
+      "source_filename": "CITL_Field_Guide.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1tjaO1K70S30lkdYCJB6W8EwWNqv6i5wmBMrOkJ67WkM",
@@ -10909,7 +10964,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "GenAI_Workshop_LLM_Next_Word_Slide"
+      "source_filename": "GenAI_Workshop_LLM_Next_Word_Slide",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1oKKfqfDE2dlrXvZIxbcKLrRiq7GqI8tP8ISDhhOVonw",
@@ -10931,7 +10987,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "GenAI_Workshop_Diffusion_Simple_v2_Slide"
+      "source_filename": "GenAI_Workshop_Diffusion_Simple_v2_Slide",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1Z1DUaFgiJbxIXdPs2ZRmC-ZNwEU-mKT8Egi3gUUjdJY",
@@ -10953,7 +11010,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "GenAI_Workshop_LLM_vs_Diffusion_Slide"
+      "source_filename": "GenAI_Workshop_LLM_vs_Diffusion_Slide",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1KOSXujp-x-YxUD7neFKh8znJsrJtFwUIH-9sZbTLYi8",
@@ -10975,7 +11033,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "GenAI_Workshop_IllinoisChat_Firefly_Slides"
+      "source_filename": "GenAI_Workshop_IllinoisChat_Firefly_Slides",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1cyK09nUuLn8SOIUx0-uZ1FTarNxgbHntn2XFeHd1OSY",
@@ -10997,7 +11056,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "GenAI_Workshop_PPTX_to_Vids_Slide"
+      "source_filename": "GenAI_Workshop_PPTX_to_Vids_Slide",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-13ppjA6BBR3nbO7HgEfBO1Z6saiz6TmlXvB1hzvtRRhc",
@@ -11019,7 +11079,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "GenAI_Workshop_Diffusion_Slide (1)"
+      "source_filename": "GenAI_Workshop_Diffusion_Slide (1)",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1XlRuGoTITZCXz8bwlYxJh9et4I-3fgL3TT0UxjETzCs",
@@ -11041,7 +11102,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "GenAI_Workshop_DeepResearch_Outputs_Slide"
+      "source_filename": "GenAI_Workshop_DeepResearch_Outputs_Slide",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1SAtt5mm90uXdZzs5DMCZYWGIKEckGjaNSjieAuZEqTs",
@@ -11063,7 +11125,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "GenAI_Workshop_NotebookLM_Studio_Slide"
+      "source_filename": "GenAI_Workshop_NotebookLM_Studio_Slide",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1HQbR6LPL01WRM66cbmEMJNyuawmfTDbCE8ceHRTk--Q",
@@ -11085,7 +11148,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "GenAI_Workshop_UIUC_Ecosystem_Slide"
+      "source_filename": "GenAI_Workshop_UIUC_Ecosystem_Slide",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1K0qIKRKgN113uJtdtKOA5lA6NHDYPvyQ4Ffa-yjbawc",
@@ -11107,7 +11171,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "GenAI_Workshop_Craft_Slide"
+      "source_filename": "GenAI_Workshop_Craft_Slide",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1SMsZt6iuf3svDVJg8-MLbWVDEFJs-fOoOV1Cs8L4Wc8",
@@ -11129,7 +11194,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "GenAI_Workshop_LLM_Space_Slide"
+      "source_filename": "GenAI_Workshop_LLM_Space_Slide",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1YHZMe1s8YXqXYPi8NPfmERtEJ1mOWB6340-gHAr6FoU",
@@ -11151,7 +11217,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "GenAI_Workshop_Supplement_Slides"
+      "source_filename": "GenAI_Workshop_Supplement_Slides",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1P-K3y2ydWvE6tCt59Ve8eaDscJyJQcrzxDvdSjeFd-o",
@@ -11176,7 +11243,8 @@
       "source_filename": "GenAI_Workshop_UIUC_v2",
       "version_family": "genai-workshop-uiuc",
       "version_family_label": "GenAI Workshop UIUC",
-      "version_relationship_status": "Candidate grouping by title; content comparison pending"
+      "version_relationship_status": "Candidate grouping by title; content comparison pending",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1HQsMU1u764kn5dC7VeublVNChMU31FtgHfmPGxS3xJI",
@@ -11201,7 +11269,8 @@
       "source_filename": "GenAI_Workshop_UIUC",
       "version_family": "genai-workshop-uiuc",
       "version_family_label": "GenAI Workshop UIUC",
-      "version_relationship_status": "Candidate grouping by title; content comparison pending"
+      "version_relationship_status": "Candidate grouping by title; content comparison pending",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-13j-wbEAh6w-VIyJK9lsu3aUM9bPa-G3M",
@@ -11225,7 +11294,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Illinois_AI_Fluency_Certificate_Development_Fixed.pptx"
+      "source_filename": "Illinois_AI_Fluency_Certificate_Development_Fixed.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1XBXjnlGKAF6Ww5JO1rk0xbCjrv4XxrKX",
@@ -11247,7 +11317,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Command_Line_to_Canvas.pptx"
+      "source_filename": "Command_Line_to_Canvas.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1d3Ago-DAP1OZg1dDJ2TrkAagUAzSf50Z",
@@ -11269,7 +11340,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Engineering_ISE_AI_Workflows.pptx"
+      "source_filename": "Engineering_ISE_AI_Workflows.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1AleUx-F4VGprL7lwfXwv0Qo1nvLbbU-r",
@@ -11291,29 +11363,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "gemini_tools_update_final_v2 (2).pptx"
-    },
-    {
-      "id": "artifact-drive-170ysCof2irjrfBDhlMxWyEgyd6tk8JMoxfHqiuYZ4t0",
-      "title": "From Apprehension to Advancement: A Strategic Framework for Future-Ready AI Pedagogy",
-      "description": "Recovered presentation file; content and delivery status not independently verified.",
-      "type": "Google Slides",
-      "date": "2026-02-01",
-      "year": "2026",
-      "projects": [],
-      "collection": "Conference materials",
-      "url": "../artifacts/index.html#artifact-drive-170ysCof2irjrfBDhlMxWyEgyd6tk8JMoxfHqiuYZ4t0",
-      "search_text": "From Apprehension to Advancement: A Strategic Framework for Future-Ready AI Pedagogy Conference materials",
-      "display": "standard",
-      "pin_order": 0,
-      "thumbnail": null,
-      "destination": "https://docs.google.com/presentation/d/170ysCof2irjrfBDhlMxWyEgyd6tk8JMoxfHqiuYZ4t0/edit",
-      "source_platform": "Google Drive",
-      "presentation_status": "File registered; delivery not inferred",
-      "discovered_date": "2026-12-05",
-      "date_basis": "Drive file creation date",
-      "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "From Apprehension to Advancement: A Strategic Framework for Future-Ready AI Pedagogy"
+      "source_filename": "gemini_tools_update_final_v2 (2).pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1sLXpyfeCYISgVaeXAZeJtdheKavL0Jwr0f4RakiS6eA",
@@ -11335,7 +11386,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "UPCEA TALK: AI and Course Design "
+      "source_filename": "UPCEA TALK: AI and Course Design ",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1KImlePnt5qOpj6qzzQMLb3ZrQE7gXhbM",
@@ -11360,7 +11412,8 @@
       "source_filename": "2026 UPCEA Talks_ AI as Co-Designer - Wentworth.pptx",
       "version_family": "upcea-ai-co-designer",
       "version_family_label": "UPCEA 2026 — AI as Co-Designer",
-      "version_relationship_status": "Candidate grouping by title; content comparison pending"
+      "version_relationship_status": "Candidate grouping by title; content comparison pending",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1MG-Zm-85gRPo4t4HbpmxCN5XK-Z04uHd",
@@ -11382,7 +11435,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "The_Trust_Architecture.pptx"
+      "source_filename": "The_Trust_Architecture.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1RM00eU-nOa8Uj8hMa-t491QMT67CyqZh",
@@ -11404,7 +11458,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "NotebookLM_The_AI_Research_and_Thinking_Partner.pptx"
+      "source_filename": "NotebookLM_The_AI_Research_and_Thinking_Partner.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-12q93r3NDrxt9yqP9ozhUapmovdjlqbUS",
@@ -11426,7 +11481,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Cognitive Offloading Brain Based Learning.pptx"
+      "source_filename": "Cognitive Offloading Brain Based Learning.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-116PcCwNMddP5nCZRDKuUPRkbY0ELpcH0",
@@ -11448,7 +11504,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "The_Cognitive_Blueprint.pptx"
+      "source_filename": "The_Cognitive_Blueprint.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1I23tRksos49-Tr5cgFBsaZOkSa6S3LIU",
@@ -11470,7 +11527,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "AI Enabled Course Studio Recap.pptx"
+      "source_filename": "AI Enabled Course Studio Recap.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1JH9DWRuF-ycL96Nxron09ytxpNPSapF7",
@@ -11492,7 +11550,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Leveraging Generative AI Productivity (1).pptx"
+      "source_filename": "Leveraging Generative AI Productivity (1).pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-15NadNYvBeMbOlLt7-kOGHvBwVcRLmAb5",
@@ -11514,7 +11573,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "AI Co Designer Building Better Courses.pptx"
+      "source_filename": "AI Co Designer Building Better Courses.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1aIMiDUhOEezvY3tVaopW5RMRrin6B-t6xvxfvCHRhVA",
@@ -11539,7 +11599,8 @@
       "source_filename": "2026 UPCEA Talks: AI as Co-Designer - Wentworth",
       "version_family": "upcea-ai-co-designer",
       "version_family_label": "UPCEA 2026 — AI as Co-Designer",
-      "version_relationship_status": "Candidate grouping by title; content comparison pending"
+      "version_relationship_status": "Candidate grouping by title; content comparison pending",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1YQs2B5PpcYiqHGnI4lQUEJgF0kbo7-qQ",
@@ -11561,7 +11622,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "The_AI_Course_Engine.pptx"
+      "source_filename": "The_AI_Course_Engine.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1cQmSEu0wg7ZVi3hmJLrKx0m7dS3x3gOE",
@@ -11583,7 +11645,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "The_AI_Course_Design_Blueprint.pptx"
+      "source_filename": "The_AI_Course_Design_Blueprint.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1d-Au5cLyKC-i66GfrRaWG0E-V89aC4Xb",
@@ -11605,7 +11668,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "The_AI_Illusion.pptx"
+      "source_filename": "The_AI_Illusion.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1LwZDzuDQ8cdr2SEJes8IgRYXUrYO-yCb",
@@ -11627,7 +11691,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "The_AI_Schematic.pptx"
+      "source_filename": "The_AI_Schematic.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-11F3HHmTu3J96Ft5nzkt3GOXo6cMSBqCo",
@@ -11649,7 +11714,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "The_AI_Blueprint.pptx"
+      "source_filename": "The_AI_Blueprint.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1Y2TRhU4VqOIgXWnfDs2N5r8Jf2WEBkht",
@@ -11671,7 +11737,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "AI_Hallucination_Diagnostic.pptx"
+      "source_filename": "AI_Hallucination_Diagnostic.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1dV30wXTA770Ad15mugLOUo3Sn6ibU-k8",
@@ -11693,7 +11760,10 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "College of Education.pptx"
+      "source_filename": "College of Education.pptx",
+      "attribution_status": "verified",
+      "attribution_evidence": "Portfolio owner explicitly credited on presentation title slide",
+      "contribution": "Presenter; sole authorship not inferred"
     },
     {
       "id": "artifact-drive-1aye43-ild57tQc4aZoB53g8hWMDhl7Ki",
@@ -11715,7 +11785,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Educational_Intelligence_Blueprint.pptx"
+      "source_filename": "Educational_Intelligence_Blueprint.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1ZGH4skKaBvieSutN4-qxRNNdqeN0sIqU",
@@ -11737,7 +11808,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "AI_Superposition_Geometry.pptx"
+      "source_filename": "AI_Superposition_Geometry.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1aoLartmvfaD58nTVnmJvuj74bkj1T9uU",
@@ -11759,7 +11831,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "The_Thousand_Brains_Blueprint.pptx"
+      "source_filename": "The_Thousand_Brains_Blueprint.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1VRzsopWW1ZFDvUk3FpXSKFhB7QmoOSth",
@@ -11781,7 +11854,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Neural_Network_Mechanics.pptx"
+      "source_filename": "Neural_Network_Mechanics.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1jmJdu0bvujW6WZhj1kmrd04EBWpVmz8Q",
@@ -11803,7 +11877,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Mapping_Intuition.pptx"
+      "source_filename": "Mapping_Intuition.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1rz8t63BxL95aPP-qLxijXT49T9mCRsgs",
@@ -11825,7 +11900,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "GenAI_Document_Mastery.pptx"
+      "source_filename": "GenAI_Document_Mastery.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1luIa7a6txRxu3K5C8PF-Nw5nPx66fkc0",
@@ -11847,29 +11923,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Mastering_Strategic_Prompting.pptx"
-    },
-    {
-      "id": "artifact-drive-1xVQo89Ll-Y0pWSnlVE-hC1C9g4dr2HKWuLrwVcU27PQ",
-      "title": "Agentic AI: Introductory Considerations for Educators",
-      "description": "Recovered presentation file; content and delivery status not independently verified.",
-      "type": "Google Slides",
-      "date": "2026-02-26",
-      "year": "2026",
-      "projects": [],
-      "collection": "Conference materials",
-      "url": "../artifacts/index.html#artifact-drive-1xVQo89Ll-Y0pWSnlVE-hC1C9g4dr2HKWuLrwVcU27PQ",
-      "search_text": "Agentic AI: Introductory Considerations for Educators Conference materials",
-      "display": "standard",
-      "pin_order": 0,
-      "thumbnail": null,
-      "destination": "https://docs.google.com/presentation/d/1xVQo89Ll_Y0pWSnlVE_hC1C9g4dr2HKWuLrwVcU27PQ/edit",
-      "source_platform": "Google Drive",
-      "presentation_status": "File registered; delivery not inferred",
-      "discovered_date": "2026-12-05",
-      "date_basis": "Drive file creation date",
-      "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Agentic AI: Introductory Considerations for Educators"
+      "source_filename": "Mastering_Strategic_Prompting.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1qj5RfHe4vrX4ltW0yVPNWm8B9ZvoBjN1",
@@ -11891,7 +11946,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Synthetic_Imagination.pptx"
+      "source_filename": "Synthetic_Imagination.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1qWxmicKL5FSqdmDd1jyxhlit-EsNJY2E",
@@ -11913,7 +11969,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "The_Cognitive_Cost_of_AI.pptx"
+      "source_filename": "The_Cognitive_Cost_of_AI.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1esgyW-R1cn7RCJdblsQXR1I77JHH-wGN",
@@ -11937,7 +11994,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Generative_AI_Fluency_Certificate.pptx"
+      "source_filename": "Generative_AI_Fluency_Certificate.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1zejEaKt5Bp1kirXraLG6resYW487fmX1NvTvoBEDy4Y",
@@ -11962,7 +12020,8 @@
       "source_filename": "Generative AI and Hyperreality Course Walkthrough",
       "version_family": "hyperreality-course-walkthrough",
       "version_family_label": "Generative AI and Hyperreality Course Walkthrough",
-      "version_relationship_status": "Candidate grouping by title; content comparison pending"
+      "version_relationship_status": "Candidate grouping by title; content comparison pending",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1WxNdJOu2Bkk9plvHr2oIy1Kg-2F9D-U9tHts5MCqayY",
@@ -11987,7 +12046,8 @@
       "source_filename": "Generative AI and Hyperreality Course Walkthrough",
       "version_family": "hyperreality-course-walkthrough",
       "version_family_label": "Generative AI and Hyperreality Course Walkthrough",
-      "version_relationship_status": "Candidate grouping by title; content comparison pending"
+      "version_relationship_status": "Candidate grouping by title; content comparison pending",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1Hf2tJ4wvwV8WBs2x49ABlHC2mERkC6yM",
@@ -12009,7 +12069,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Grad Academy AI Presentation fall 2025.pptx"
+      "source_filename": "Grad Academy AI Presentation fall 2025.pptx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1hpAM7DN6b8mxwr4r7TqV7f1vOaoL6qPdoSPR0tZ69Ss",
@@ -12031,7 +12092,10 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Creating and Using Custom GPTs"
+      "source_filename": "Creating and Using Custom GPTs",
+      "attribution_status": "verified",
+      "attribution_evidence": "Portfolio owner explicitly credited on presentation title slide",
+      "contribution": "Presenter; sole authorship not inferred"
     },
     {
       "id": "artifact-drive-1trpHvpjkBlUYeuzio7CE78wRXO2UpgHQ",
@@ -12060,7 +12124,8 @@
           "title": "Graduate Academy AI Presentation 1-11-24 (matching extracted text)",
           "url": "https://docs.google.com/presentation/d/1kDX6_LpjR6fNOpYQryme3pMHCTE9KPJ-/edit"
         }
-      ]
+      ],
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1jyZzTGElJBjN4893XdQiF98yo3R8tD5drQqNIA6F8gY",
@@ -12082,7 +12147,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "What's in a prompt"
+      "source_filename": "What's in a prompt",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1RB602fN4c233sZRZRHfhKM6Hr3atMnTq1fdjLQbYyK0",
@@ -12105,7 +12171,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "A Map of the Learning Brain — Article Text"
+      "source_filename": "A Map of the Learning Brain — Article Text",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1U3rbq23ijeAszipnRxlDn--OH0RzayO7dm7lFTuLn2A",
@@ -12128,7 +12195,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "The Learning Brain — Episode Catalog"
+      "source_filename": "The Learning Brain — Episode Catalog",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-19SQ0gBqNychTkYR0kNwY9s-XhTEI9U1drpcHU1GwYgE",
@@ -12151,7 +12219,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "The Learning Brain — Episode Catalog old"
+      "source_filename": "The Learning Brain — Episode Catalog old",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1steYwRfuot1d4PdE9p64rIRaR1uGWnrZRgvi0RYKiNE",
@@ -12172,7 +12241,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "🎙️ Host Cheat Sheet — GenAI Jeopardy"
+      "source_filename": "🎙️ Host Cheat Sheet — GenAI Jeopardy",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1cxmbdqFUbaXnBhIBauGVe4wsTBW48c4lWAWOrIzfdnY",
@@ -12195,7 +12265,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "CITL AI Fluency Certificate Overview"
+      "source_filename": "CITL AI Fluency Certificate Overview",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1mcrNs1xartdXk3hZeBZ1eNzVFaLNsp1RZ4gSOh-npNc",
@@ -12218,7 +12289,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "UnderstandingGenerativeAI_CourseContent"
+      "source_filename": "UnderstandingGenerativeAI_CourseContent",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1wDI2acD9BhWXFjAc7vQ0fm-zrx2kdG-gZDmXOZ9HmiA",
@@ -12239,7 +12311,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "AI Research Patterns in Education"
+      "source_filename": "AI Research Patterns in Education",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-195OwGqdx4cSZ28ncDHB2Vs3ucK-cCH1xsTXOX0NPjrs",
@@ -12262,7 +12335,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Module Four: Engaging with Multimodal AI CITL GenAI Fluency Training March 2026"
+      "source_filename": "Module Four: Engaging with Multimodal AI CITL GenAI Fluency Training March 2026",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1Oi28Jdm8iXAGYK7xM2VM2de4DZv1AH1AFlc0s0WErkI",
@@ -12285,28 +12359,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "AI Module Learning Objectives"
-    },
-    {
-      "id": "artifact-drive-1wSfvKfKcG0qto0UJVsVfzLYFCaEc0M5NszzIWO5j-ug",
-      "title": "AI Prompt Cookbook",
-      "description": "Recovered instructional or professional resource; indexed from source metadata, content review pending.",
-      "type": "Google Docs",
-      "date": "2023-06-15",
-      "year": "2023",
-      "projects": [],
-      "collection": "AI instructional resources",
-      "url": "../artifacts/index.html#artifact-drive-1wSfvKfKcG0qto0UJVsVfzLYFCaEc0M5NszzIWO5j-ug",
-      "search_text": "AI Prompt Cookbook AI instructional resources",
-      "display": "standard",
-      "pin_order": 0,
-      "thumbnail": null,
-      "destination": "https://docs.google.com/document/d/1wSfvKfKcG0qto0UJVsVfzLYFCaEc0M5NszzIWO5j-ug/edit",
-      "source_platform": "Google Drive",
-      "discovered_date": "2026-12-05",
-      "date_basis": "Drive file creation date",
-      "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "AI Prompt Cookbook"
+      "source_filename": "AI Module Learning Objectives",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1d8oWwb--iZXbdqNJzySQDx3Xm4UqwQUovC3S1k99xKs",
@@ -12327,7 +12381,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Rethinking Bloom's Taxonomy with AI"
+      "source_filename": "Rethinking Bloom's Taxonomy with AI",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-189OSQLs6amLsGkrSuUOr0wxT48Po9vc8lYTAZRbOAgM",
@@ -12348,7 +12403,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Future Literacies in AI Education"
+      "source_filename": "Future Literacies in AI Education",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1O6mZML9-HnmnJnQ5CjL87Tn2mVNzQOoAMwx4zlVDboI",
@@ -12369,7 +12425,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Future Literacies in AI Education"
+      "source_filename": "Future Literacies in AI Education",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1dotKdbhmiYvuAIsrw-L0pIlZ4L4U1NraeSqSUGExKw0",
@@ -12392,7 +12449,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Generative AI Fluency"
+      "source_filename": "Generative AI Fluency",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1KOH8pd4D6utjRBgiFXrC9xP7FA7XdUY-LAQrtgWciXM",
@@ -12413,7 +12471,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Hands-On Introduction to Gen AI"
+      "source_filename": "Hands-On Introduction to Gen AI",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1bNWGjHhLKdIJqdBe3T3-i9j91gOG1TjEKf6ZAMFfcuo",
@@ -12434,7 +12493,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Commingled Bits: From Negroponte to AI"
+      "source_filename": "Commingled Bits: From Negroponte to AI",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1IqJADXTqpYtrIy8TcMjS1FA7AA3zZU8NAJMov0HVWdQ",
@@ -12457,7 +12517,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "AI Fluency Behind The Scenes"
+      "source_filename": "AI Fluency Behind The Scenes",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-13jn1boi7tFUyS6nUw8XeHe6Se1BFKfH1PxszFvcj83M",
@@ -12478,7 +12539,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "The Cognitive Trade-Off: Why AI Needs a Nutrition Label"
+      "source_filename": "The Cognitive Trade-Off: Why AI Needs a Nutrition Label",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-16q9ZYqGORDG7OG-kLE8lkLy4wewwLs6HMn0lh7tgqtU",
@@ -12499,7 +12561,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Generative AI: The Future Computing Interface"
+      "source_filename": "Generative AI: The Future Computing Interface",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1-x8etsFgiWZPy-rvdipM3uBMF--6nK4lQtg1UWUY4Mg",
@@ -12522,7 +12585,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "GenAI Fluency"
+      "source_filename": "GenAI Fluency",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-154-I1CqsbVhfbH0Fp2LEWPUPoafhsavE7-04V5csvjI",
@@ -12545,7 +12609,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Who Owns AI-Generated Work?"
+      "source_filename": "Who Owns AI-Generated Work?",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-19i3FKGuvgFP6FSQlBuhhBYw7VeYJgXabvh1ieLw2S2s",
@@ -12568,7 +12633,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "What’s the Cost Behind AI?"
+      "source_filename": "What’s the Cost Behind AI?",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1gpmZiXM7Mqj5VnaKaWjHLkurENkjgNGwn-o5pqOzy-g",
@@ -12591,7 +12657,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "How Do I Talk About AI With Students and Colleagues?"
+      "source_filename": "How Do I Talk About AI With Students and Colleagues?",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-18i7nqb69Rick83IoIZsdIF3s5IDwoncrXZN5S63PdRQ",
@@ -12614,7 +12681,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Being Transparent About AI Use"
+      "source_filename": "Being Transparent About AI Use",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1O1TvEcsgJbouLx1-V2kNeherp5QjIv-VjX0ERifHiAU",
@@ -12637,7 +12705,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Verifying AI-Generated Citations"
+      "source_filename": "Verifying AI-Generated Citations",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1lQsu3L2aHSexoghbO1Y5mm4I-E36mP6k6QRWcZDcnJc",
@@ -12660,7 +12729,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Modeling Critical AI Literacy"
+      "source_filename": "Modeling Critical AI Literacy",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1dROrS-OPIaOvxGWm96VC-0ph8extChXLn2g55Ic-M0c",
@@ -12683,7 +12753,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Avoiding Over-Reliance on AI"
+      "source_filename": "Avoiding Over-Reliance on AI",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1eiCO-GfJG0FqJ2QreJbkDqIS0qFMeGxvmENuL3j99hY",
@@ -12706,7 +12777,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Giving Feedback on AI Use"
+      "source_filename": "Giving Feedback on AI Use",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1YzCrNqJ6FWkBqnZyr-m2B0zOeOnQR6PQIQghK8vrnvw",
@@ -12729,7 +12801,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Setting Boundaries for AI Use"
+      "source_filename": "Setting Boundaries for AI Use",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1IKRuuG9M9tPyTygfdREY-62KJoOH-dRhwJHgEFFJzd8",
@@ -12752,7 +12825,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Spotting Bias in AI Outputs"
+      "source_filename": "Spotting Bias in AI Outputs",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1r4cDNPLRlhGMPRDk3rPlD4Z-MuBPLNiYEUs3t9JL6us",
@@ -12775,7 +12849,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Building Your AI Literacy Toolkit"
+      "source_filename": "Building Your AI Literacy Toolkit",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1q2OSy-b4u8m-fJ7oejAvmOD1gC-MMp72UI2RQfSuQAU",
@@ -12798,7 +12873,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Designing AI-Resistant vs. AI-Enhanced Assignments"
+      "source_filename": "Designing AI-Resistant vs. AI-Enhanced Assignments",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1lqYrXiXzJcw9ArNsKFFytmie79t3wQkAgYgOlhCFXxI",
@@ -12821,7 +12897,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Supporting Student Success with AI"
+      "source_filename": "Supporting Student Success with AI",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1sZAMHmhNZdbisEt7vYVXYmT-sc1iay1cMCNvygZTNPs",
@@ -12844,7 +12921,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "What is GenAI?"
+      "source_filename": "What is GenAI?",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1r74HuIRaPW2Di8D9EbFY-u6d2w3hrraiegqk30iXT2E",
@@ -12867,7 +12945,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "What Makes GenAI Different?"
+      "source_filename": "What Makes GenAI Different?",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1PCA9sy-KeddvTUmSZRGtmIOu0Vi72tVEgVwkR3bbnzA",
@@ -12890,7 +12969,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "GenAI in Practice"
+      "source_filename": "GenAI in Practice",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1iWbAeWCdoXEKzhPdNMJ56Kq1KUr9Dk-HRHtW4NJ8N8E",
@@ -12913,7 +12993,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Exploring Multimodal AI"
+      "source_filename": "Exploring Multimodal AI",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1d5oqIYxg5LnjSgEWY8T2DLS-4PoWMd9jXdYFDGCvpUk",
@@ -12934,7 +13015,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Leveraging AI in Online Course Design"
+      "source_filename": "Leveraging AI in Online Course Design",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1W10CjfsPlvEoLA-m81VMweDkTMuTpe6n",
@@ -12957,7 +13039,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "The AI Fluency Handbook: Mastering Human-AI Collaboration for the Future of Work.docx"
+      "source_filename": "The AI Fluency Handbook: Mastering Human-AI Collaboration for the Future of Work.docx",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1qqGv5GEN1aVg-w10MDtq-ZASWaf6hYHAe0X3tDa6uyE",
@@ -12978,7 +13061,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Generative AI: Cognitive Load Amplifier\n"
+      "source_filename": "Generative AI: Cognitive Load Amplifier\n",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-13MpZ4HwnTC9Xs-3V2Ykn-k7s47zNcmVUe-V1xWeyAGo",
@@ -12999,7 +13083,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Technological History: Fire to AI\n"
+      "source_filename": "Technological History: Fire to AI\n",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1g2kwM9pGkmNdC9cMu-cIBpQv1j5FSUaV2WSonbU5Qdc",
@@ -13020,7 +13105,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "From Policing to Pedagogy: Navigating AI's Transformative Power"
+      "source_filename": "From Policing to Pedagogy: Navigating AI's Transformative Power",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1NtmZLazBcI0UtEuULZsLZQxDTWF7SiLl496C0mLM4qw",
@@ -13041,7 +13127,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "Rethinking Cheating, Learning, and Assessment in the Age of AI"
+      "source_filename": "Rethinking Cheating, Learning, and Assessment in the Age of AI",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1p92VKO010OV0ezUllwAn-QkN6AHPyhSF967Pww30XqY",
@@ -13064,7 +13151,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "The AI Fluency Handbook: Mastering Human-AI Collaboration for the Future of Work"
+      "source_filename": "The AI Fluency Handbook: Mastering Human-AI Collaboration for the Future of Work",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1vGmEf8j3UDMok9vxoqu-gc2aBeLW8sbpxgVUcRfg924",
@@ -13087,7 +13175,8 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Drive file creation date",
       "access_status": "Source permissions unchanged; may require sign-in",
-      "source_filename": "AI Glossary"
+      "source_filename": "AI Glossary",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-git-genai-testing-ai-model-explorer-html",
@@ -14131,7 +14220,8 @@
       "source_platform": "Google Drive",
       "discovered_date": "2026-12-05",
       "registered_date": "2026-12-05",
-      "thumbnail_status": "placeholder — actual video preview pending"
+      "thumbnail_status": "placeholder — actual video preview pending",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-video-learning-brain-metacognition",
@@ -14153,7 +14243,8 @@
       "source_platform": "Google Drive",
       "discovered_date": "2026-12-05",
       "registered_date": "2026-12-05",
-      "thumbnail_status": "placeholder — actual video preview pending"
+      "thumbnail_status": "placeholder — actual video preview pending",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-citl-summer-ai-studio-website",
@@ -14199,7 +14290,8 @@
       "discovered_date": "2026-12-05",
       "registered_at": "2026-12-05T17:13:49.406Z",
       "search_text": "AAC&U faculty engagement seminar proposal AI Lenses Activity Course Design Sprint facilitator workshop kit curricular change assessment Summer AI Studio",
-      "access_status": "Private Google Drive file; owner access only as verified at registration"
+      "access_status": "Private Google Drive file; owner access only as verified at registration",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-faculty-focus-policing-to-pedagogy",
@@ -14239,7 +14331,8 @@
       "thumbnail": null,
       "discovered_date": "2026-12-05",
       "search_text": "campus AI infrastructure executive overview AI gateway MCP governance CITL faculty experimentation",
-      "access_status": "Google Drive access may be restricted; reconstructed draft"
+      "access_status": "Google Drive access may be restricted; reconstructed draft",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-faculty-focus-cognitive-concern",
@@ -14625,7 +14718,7 @@
     {
       "id": "artifact-drive-1VmHIIVcREjGp86U-Vdzf0QkOpyzo2ynXLJU9P7TiqfE",
       "title": "GenAI — Facilitating Learning Together: Hands-On Activity",
-      "description": "A 20-minute faculty development activity using ChatGPT or Gemini to develop an AI-assisted learning activity and rubric aligned with one course learning objective, drawing on Ethan Mollick’s seven approaches to assigning AI. Authorship not verified.",
+      "description": "A 20-minute faculty development activity using ChatGPT or Gemini to develop an AI-assisted learning activity and rubric aligned with one course learning objective, drawing on Ethan Mollick’s seven approaches to assigning AI.",
       "type": "Google Docs",
       "date": "2024-02-02",
       "year": "2024",
@@ -14641,7 +14734,9 @@
       "source_platform": "Google Drive",
       "discovered_date": "2026-12-05",
       "access_status": "Drive anyone-with-link reader permission confirmed",
-      "source_filename": "GenAI-Facilitating Learning Together"
+      "source_filename": "GenAI-Facilitating Learning Together",
+      "attribution_status": "verified",
+      "attribution_evidence": "Confirmed by portfolio owner, December 5, 2026"
     },
     {
       "id": "artifact-drive-1IrPO-66xHWVrVw37KH9lon9xDwVobXVP",
@@ -14666,7 +14761,9 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Original creation date unknown; Drive upload date 2026-12-05",
       "access_status": "Drive anyone-with-link reader permission confirmed; source permissions unchanged",
-      "presentation_status": "Draft presentation material; delivery unverified"
+      "presentation_status": "Draft presentation material; delivery unverified",
+      "attribution_status": "verified",
+      "attribution_evidence": "Confirmed by portfolio owner, December 5, 2026"
     },
     {
       "id": "artifact-drive-11S7iD_9L49Y1nGYWQ1ktS_cqOT8KiLki_8u-fp75-pE",
@@ -14688,7 +14785,8 @@
       "registered_date": "2026-12-05",
       "discovered_date": "2026-12-05",
       "date_basis": "Google Drive file creation date; original authorship date not independently verified",
-      "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged"
+      "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-14jgE7uRwh11hP36WmPNfVWedTd9UuKvkotoK4FJVhUI",
@@ -14712,7 +14810,8 @@
       "registered_date": "2026-12-05",
       "discovered_date": "2026-12-05",
       "date_basis": "Google Drive file creation date; original authorship date not independently verified",
-      "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged"
+      "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1lNLZUiH0grRAqLef6SiiJJ_Y32eFsSXNN9vm_cCq9_Y",
@@ -14736,7 +14835,8 @@
       "registered_date": "2026-12-05",
       "discovered_date": "2026-12-05",
       "date_basis": "Google Drive file creation date; original authorship date not independently verified",
-      "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged"
+      "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1dNcOG9XkjevIU_nVNzgwQ6naceV-6vYCjLX_GpTsh1Q",
@@ -14760,7 +14860,8 @@
       "registered_date": "2026-12-05",
       "discovered_date": "2026-12-05",
       "date_basis": "Google Drive file creation date; original authorship date not independently verified",
-      "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged"
+      "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1tP9Husxta-ffGcj-OmO7v0m342C4GsPcWkkPb-3mQcc",
@@ -14784,7 +14885,8 @@
       "registered_date": "2026-12-05",
       "discovered_date": "2026-12-05",
       "date_basis": "Google Drive file creation date; original authorship date not independently verified",
-      "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged"
+      "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged",
+      "attribution_status": "unverified"
     },
     {
       "id": "artifact-drive-1_96whGlpQY1wVqb6c3RfONkQ0yMxrl3oWh-HZ6yaIds",
@@ -14808,7 +14910,8 @@
       "registered_date": "2026-12-05",
       "discovered_date": "2026-12-05",
       "date_basis": "Google Drive file creation date; original authorship date not independently verified",
-      "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged"
+      "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged",
+      "attribution_status": "unverified"
     }
   ],
   "metrics": [
