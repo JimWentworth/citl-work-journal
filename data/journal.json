@@ -212,35 +212,83 @@
       "category": "Institutional initiatives",
       "status": "planning",
       "display": "featured",
-      "objective": "Improve discovery, coordination and evaluation of CITL professional development offerings.",
-      "progress": "Initial discovery identified fragmented workshop listings and opportunities to coordinate professional development offerings. Curriculum Committee planning has addressed a unified catalog, reusable asynchronous resources and follow-up evaluation. The project remains in exploration and planning; implementation has not yet been established.",
-      "next_steps": "Develop shared workflow, catalog and evaluation approach with colleagues; distinguish proposed changes from implementation.",
+      "objective": "Create a coordinated, discoverable and sustainable professional development ecosystem for CITL, connecting workshop planning, publication, reusable learning resources and evidence of impact.",
+      "progress": "The December 2 Curriculum Committee discussion established areas for collaborative planning, including an integrated professional development catalog, evaluation, reusable Canvas resources and knowledge management. The December 3 web inventory documented fragmented discovery pathways, and leadership artboards illustrate a proposed shared front door and underlying workshop infrastructure. These are design and discovery outputs; implementation is not yet established.",
+      "next_steps": "Review proposed operating model with the Curriculum Committee and identify a feasible pilot. Spring 2027 implementation is an aspiration, not an approved deadline.",
       "workstreams": [
         {
-          "title": "Unified professional development catalog",
-          "status": "Exploration"
+          "title": "Unified catalog and public discovery",
+          "status": "Development"
         },
         {
-          "title": "Workshop development and publication workflow",
+          "title": "Workshop intake, coordination and publication",
           "status": "Planning"
         },
         {
-          "title": "Reusable asynchronous learning materials",
+          "title": "Reusable asynchronous materials and Canvas template",
           "status": "Planning"
         },
         {
           "title": "Evaluation and longitudinal follow-up",
           "status": "Planning"
+        },
+        {
+          "title": "Internal resource repository and continuity",
+          "status": "Planning"
+        },
+        {
+          "title": "Responsible AI integration across offerings",
+          "status": "Exploration"
         }
       ],
-      "snapshot_updated": "2026-12-04",
-      "key_artifact_ids": [],
-      "milestones": [],
+      "snapshot_updated": "2026-12-05",
+      "key_artifact_ids": [
+        "artifact-claude-Y3zdTPbeuXcAjLjj5LFsLS",
+        "artifact-claude-C3P8iecy8bW6JfSq267LZp",
+        "artifact-drive-1qywD1CD3ZmWe-dt2c1T2HvZ-Ona8L1tPYLjAqigxLIY"
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-02",
+          "title": "Curriculum Committee coordination discussion",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "Website and linked-calendar discovery inventory",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-12-05",
+          "title": "Leadership visual catalog concept registered",
+          "status": "Documented"
+        }
+      ],
       "next_actions": [
-        "Develop a shared workshop workflow",
-        "Map existing professional development offerings",
-        "Establish a common evaluation approach",
-        "Develop a reusable Canvas template"
+        "Review discovery inventory and proposed shared catalog with colleagues",
+        "Agree on workshop intake, ownership, scheduling and publication responsibilities",
+        "Design the common catalog metadata and cross-linking approach",
+        "Prototype a reusable Canvas resource template and facilitator repository",
+        "Define post-event evaluation and follow-up measures",
+        "Identify a spring 2027 pilot and review its implementation dependencies"
+      ],
+      "thumbnail": "../thumbnails/artifact-claude-Y3zdTPbeuXcAjLjj5LFsLS.jpg",
+      "dashboard_type": "visual",
+      "program_phases": [
+        "Propose",
+        "Coordinate",
+        "Publish",
+        "Deliver",
+        "Evaluate",
+        "Reuse"
+      ],
+      "program_phases_title": "Proposed workshop lifecycle",
+      "program_phases_note": "Conceptual workflow for committee review, not an approved process. Reuse and evaluation inform future proposals.",
+      "metric_targets": [
+        "Offerings inventoried and reconciled",
+        "Catalog coverage and discovery",
+        "Workshop participation",
+        "Application and follow-up evidence"
       ]
     },
     {
@@ -10368,7 +10416,9 @@
       "type": "Google Slides",
       "date": "2026-12-04",
       "year": "2026",
-      "projects": [],
+      "projects": [
+        "curriculum-coordination"
+      ],
       "collection": "Internal CITL materials",
       "url": "../artifacts/index.html#artifact-drive-1qywD1CD3ZmWe-dt2c1T2HvZ-Ona8L1tPYLjAqigxLIY",
       "search_text": "CITL Professional Development & Training Internal CITL materials",
@@ -13798,7 +13848,9 @@
       "thumbnail": "../thumbnails/artifact-claude-C3P8iecy8bW6JfSq267LZp.jpg",
       "date": null,
       "year": null,
-      "projects": [],
+      "projects": [
+        "curriculum-coordination"
+      ],
       "discovered_date": "2026-12-05",
       "date_basis": "Original creation date unknown",
       "access_status": "Rendered in a signed-out browser on 2026-12-05"
@@ -14266,6 +14318,15 @@
       "unit": "components",
       "basis": "Proposal design specification, not a completed deliverable or outcome.",
       "source_artifact_id": "artifact-drive-1J5n-h29vnilt2uf180NlNM3nh6b11cUD"
+    },
+    {
+      "id": "curriculum-leadership-artboards",
+      "project_id": "curriculum-coordination",
+      "label": "Leadership concept artboards",
+      "value": 5,
+      "unit": "artboards",
+      "basis": "Registered leadership visuals description reports five artboards; these are proposal materials.",
+      "source_artifact_id": "artifact-claude-Y3zdTPbeuXcAjLjj5LFsLS"
     }
   ]
 }
