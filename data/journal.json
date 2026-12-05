@@ -2,6 +2,13 @@
   "schema_version": 1,
   "weeks": [
     {
+      "date": "2026-12-11",
+      "title": "December 5 – December 11, 2026 (in progress)",
+      "overview": "Work recorded so far this week focuses on an evidence-informed redesign approach for undergraduate assessment: motivating purposeful intellectual effort while giving students deliberate agency over AI use.",
+      "next_steps": "Review boundary conditions in the learning-science evidence; develop discipline-specific assignment examples and a hands-on faculty workshop; design separate measures of motivation, learning and self-regulation. Continue adding verified work during the reporting week.",
+      "render_mode": "canonical"
+    },
+    {
       "date": "2026-12-04",
       "title": "November 27 – December 4, 2026"
     },
@@ -763,6 +770,19 @@
   ],
   "activities": [
     {
+      "id": "2026-12-11-assessment-redesign-1",
+      "date": "2026-12-05",
+      "journal_date": "2026-12-11",
+      "section": "Assessment redesign — Purposeful effort, learning science, and AI agency",
+      "project_id": "summer-ai-studio",
+      "classification_status": "confirmed",
+      "summary": "Developed an initial framework for redesigning undergraduate assignments so that the intellectual work required to meet learning goals is also meaningfully motivating, rather than merely easy or efficient. Explored prediction and curiosity, retrieval, metacognitive pauses, incubation, feedback after errors, spacing, self-explanation, interleaving, autonomy and competence. Added student choice about whether and what to offload to generative AI, distinguishing useful support from delegation that displaces essential learning. Proposed a faculty workshop built around diagnosing assignment incentives, identifying indispensable thinking, selecting mechanisms, and aligning evidence and rubrics. The framework is exploratory; it is not a completed literature review, delivered workshop or measured outcome.",
+      "outcome": "Produced a shareable working-framework page with provisional design moves, research starting points and a proposed workshop sequence.",
+      "artifact_ids": [
+        "artifact-assessment-redesign-learning-mechanisms-20261205"
+      ]
+    },
+    {
       "id": "2026-12-04-1",
       "journal_date": "2026-12-04",
       "section": "The Learning Brain — Development",
@@ -951,6 +971,43 @@
     }
   ],
   "artifacts": [
+    {
+      "id": "artifact-assessment-redesign-learning-mechanisms-20261205",
+      "title": "Assessment Redesign — Purposeful Effort, Learning Mechanisms, and AI Agency",
+      "description": "Public working framework for undergraduate assessment redesign: motivation aligned with learning goals, ten learning and self-regulation mechanisms, AI cognitive-offloading decisions and a draft faculty workshop sequence. Exploratory; not yet evaluated.",
+      "type": "HTML",
+      "date": "2026-12-05",
+      "year": "2026",
+      "projects": [
+        "summer-ai-studio"
+      ],
+      "collection": "Assessment redesign",
+      "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/assessment-redesign-learning-mechanisms.html",
+      "url": "../artifacts/index.html#artifact-assessment-redesign-learning-mechanisms-20261205",
+      "search_text": "Assessment Redesign — Purposeful Effort, Learning Mechanisms, and AI Agency · Public working framework for undergraduate assessment redesign · curiosity prediction retrieval practice metacognition reflection incubation feedback spacing consolidation self-explanation interleaving autonomy motivation AI agency cognitive offloading faculty workshop",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "thumbnail_status": "Preview pending",
+      "source_platform": "GitHub Pages",
+      "date_basis": "Document creation date",
+      "registered_at": "2026-12-05T22:41:14.240Z",
+      "registered_date": "2026-12-05",
+      "attribution_status": "verified",
+      "attribution_evidence": "December 5, 2026 discussion and approved journal publication",
+      "contribution": "Concept formulation, iterative discussion and co-developed working framework",
+      "access_status": "Approved public-safe link",
+      "tags": [
+        "assessment design",
+        "faculty development",
+        "learning science",
+        "motivation",
+        "metacognition",
+        "retrieval practice",
+        "generative AI",
+        "cognitive offloading"
+      ]
+    },
     {
       "id": "artifact-video-ai-fluency-certificate-introduction",
       "title": "A Quick Introduction to CITL’s Generative AI Fluency Certificate",
