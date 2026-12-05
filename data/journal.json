@@ -471,6 +471,24 @@
   ],
   "artifacts": [
     {
+      "id": "artifact-video-hands-on-introduction-to-generative-ai",
+      "title": "Hands-On Introduction to Generative AI (Video)",
+      "description": "A 2-minute, 54-second video introducing a hands-on generative AI workshop for new users.",
+      "type": "Video",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "Faculty development",
+      "url": "../artifacts/index.html#artifact-video-hands-on-introduction-to-generative-ai",
+      "search_text": "hands-on introduction to generative ai genai workshop uiuc faculty development google vids video",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "destination": "https://docs.google.com/videos/d/1krzgT6u2kovuIdVvBnaJjYOC2RQmzaKcLjB1AJzLZuI/play",
+      "source_platform": "Google Drive",
+      "discovered_date": "2026-12-05"
+    },
+    {
       "title": "8 Lenses for AI Integration — Summer AI Studio",
       "description": null,
       "type": "HTML",
