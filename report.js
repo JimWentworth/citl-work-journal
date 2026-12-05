@@ -12,6 +12,7 @@ try {
 const $=id=>document.getElementById(id);
 const projects=new Map(data.projects.map(p=>[p.id,p]));
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
+const projectSelect=$("project"),categorySelect=$("report-category");projectSelect.replaceChildren(new Option("All projects",""));for(const p of data.projects.filter(p=>p.display!=="hidden"))projectSelect.add(new Option(p.name,p.id));projectSelect.add(new Option("Unclassified activities","unclassified"));categorySelect.replaceChildren(new Option("All categories",""));for(const c of [...new Set(data.projects.map(p=>p.category))].sort())categorySelect.add(new Option(c,c));
 function dates(){const mode=$("period").value,y=$("year").value,q=Number($("quarter").value);if(mode==="all")return ["",""];if(mode==="custom")return [$("from").value,$("through").value];if(mode==="year")return [y+"-01-01",y+"-12-31"];const m=(q-1)*3+1;return [y+"-"+String(m).padStart(2,"0")+"-01",y+"-"+String(m+2).padStart(2,"0")+"-"+String(new Date(Date.UTC(Number(y),m+2,0)).getUTCDate()).padStart(2,"0")]}
 function generate(){
 const [start,end]=dates(),project=$("project").value,category=$("report-category").value,words=$("report-keyword").value.toLowerCase().trim().split(/\s+/).filter(Boolean);
