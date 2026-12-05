@@ -50,3 +50,5 @@ Demonstration: reconstruct a week of work, retrieve a prior presentation, explor
 - 2026-12-05: Centralized project listing and report selectors; added local work-capture drafts with copy/export for private review; enabled deployment validation and JS syntax checks. Browser testing and publication workflow integration remain pending.
 
 - 2026-12-05: Shared navigation and footer now render into staged Pages output at build time. Navigation contains Journal, Projects and Artifacts only; Archive, Reports and management tools are in the footer. Existing source HTML remains intact; edit templates for global changes. Build validates shared link targets and component counts. Add artifact registration and project pin ordering remain pending.
+
+- 2026-12-05: Removed project search/category controls; added local project pinning and ordering with reviewed publication export. Added artifact registration drafts (multiple project associations, metadata, duplicate URL check) and shared footer link. No direct public writes from browser; publication integration and browser tests remain pending.
