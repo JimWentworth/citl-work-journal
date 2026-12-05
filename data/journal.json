@@ -13403,6 +13403,25 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Original creation date unknown",
       "access_status": "Source link supplied by user; public access and content not verified"
+    },
+    {
+      "id": "artifact-google-photos-ZjAMg2eCC8GNgZGk7",
+      "title": "Google Photos Album",
+      "description": "Shared Google Photos album; title and contents pending verification.",
+      "type": "Photo album",
+      "collection": "Photo Albums",
+      "destination": "https://photos.app.goo.gl/ZjAMg2eCC8GNgZGk7",
+      "source_platform": "Google Photos",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "url": "../artifacts/index.html#artifact-google-photos-ZjAMg2eCC8GNgZGk7",
+      "search_text": "Google Photos Photo Albums shared image collection",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/photo-albums.svg",
+      "discovered_date": "2026-12-05",
+      "access_status": "User-supplied shared link; access not independently verified"
     }
   ],
   "metrics": []
