@@ -29,7 +29,7 @@ def render(dest):
     marker='<div id="journal-default">'
     begin=s.index(marker)
     finish=s.index('<link rel="stylesheet" href="../curation.css',begin)
-    recent_group='<section class="recent-artifacts" id="recently-registered" aria-label="Recently Registered"><h2>Recently Registered</h2><div class="cards">'+''.join(map(card,recent))+'</div></section>'
+    recent_group='<section class="recent-artifacts" id="recently-registered" aria-label="Recently Added"><h2>Recently Added</h2><div class="cards">'+''.join(map(card,recent))+'</div></section>'
     # Group by canonical collection rather than one large inventory.
     # Retain source distinctions for generic repository folder names.
     groups={}
