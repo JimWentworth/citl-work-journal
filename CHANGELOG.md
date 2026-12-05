@@ -6,3 +6,5 @@ Baseline: 36cbed4cae610788cfa491ec4c3cc7c165f5dd04. Existing DEVELOPMENT.md reta
 Added a read-only registry validator, common monthly activity/registration history for visual project dashboards, and removed duplicate album/notebook injection (both records confirmed in canonical data). Independent connector-side structural checks found no duplicate IDs, invalid display states or broken registry references. The Python validator and staged build still require execution; browser behavior has not been verified.
 
 Added read-only Data quality review page linked from shared footer, with overlapping metadata queues, platform/display/search filters, pagination and JSON export. No registry edits, external link verification or automatic deduplication performed. Browser testing remains pending.
+
+2026-12-05: Added individual artifact metadata drafts, multi-record bulk classification previews, before/after inspection, and publication-review integration. Data Quality now links directly to the editor. No existing records changed. Prior release passed staged build/browser checks but final GitHub Pages deploy failed; retry requested. New editor still requires browser testing.
