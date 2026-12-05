@@ -12035,25 +12035,32 @@
     },
     {
       "id": "artifact-drive-1trpHvpjkBlUYeuzio7CE78wRXO2UpgHQ",
-      "title": "Creating and Using Custom AI Agents",
-      "description": "Historical presentation recovered from Google Drive; content and delivery status not independently verified.",
+      "title": "An Interactive Introduction to Generative AI for Teaching & Learning",
+      "description": "Beginner-level Graduate Academy presentation dated January 11, 2024. Introduces generative AI, common text and image tools, instructional applications, prompt design, limitations and hands-on exploration. Retrieved slide text matches the separately named Graduate Academy deck.",
       "type": "PowerPoint",
-      "date": "2025-05-07",
-      "year": "2025",
+      "date": "2024-01-11",
+      "year": "2024",
       "projects": [],
       "collection": "AI instructional resources",
       "url": "../artifacts/index.html#artifact-drive-1trpHvpjkBlUYeuzio7CE78wRXO2UpgHQ",
-      "search_text": "Creating and Using Custom AI Agents AI instructional resources",
+      "search_text": "An Interactive Introduction to Generative AI for Teaching & Learning Graduate Academy AI literacy prompting 2024 Creating and Using Custom AI Agents",
       "display": "standard",
       "pin_order": 0,
       "thumbnail": null,
       "destination": "https://docs.google.com/presentation/d/1trpHvpjkBlUYeuzio7CE78wRXO2UpgHQ/edit",
       "source_platform": "Google Drive",
-      "presentation_status": "File registered; delivery not inferred",
+      "presentation_status": "Opening slide date verified; delivery not independently verified",
       "discovered_date": "2026-12-05",
-      "date_basis": "Drive file creation date",
-      "access_status": "Original source permissions unchanged; may require sign-in",
-      "source_filename": "Creating and Using Custom AI Agents.pptx"
+      "date_basis": "Date on opening slide; Drive file created 2025-05-07",
+      "access_status": "Drive anyone-with-link reader permission confirmed",
+      "source_filename": "Creating and Using Custom AI Agents.pptx",
+      "source_created_date": "2025-05-07",
+      "source_links": [
+        {
+          "title": "Graduate Academy AI Presentation 1-11-24 (matching extracted text)",
+          "url": "https://docs.google.com/presentation/d/1kDX6_LpjR6fNOpYQryme3pMHCTE9KPJ-/edit"
+        }
+      ]
     },
     {
       "id": "artifact-drive-1jyZzTGElJBjN4893XdQiF98yo3R8tD5drQqNIA6F8gY",
@@ -14614,6 +14621,27 @@
       "destination": "https://vr.illinois.edu/",
       "source_platform": "University of Illinois",
       "registered_at": "2026-12-05T19:18:11.806Z"
+    },
+    {
+      "id": "artifact-drive-1VmHIIVcREjGp86U-Vdzf0QkOpyzo2ynXLJU9P7TiqfE",
+      "title": "GenAI — Facilitating Learning Together: Hands-On Activity",
+      "description": "A 20-minute faculty development activity using ChatGPT or Gemini to develop an AI-assisted learning activity and rubric aligned with one course learning objective, drawing on Ethan Mollick’s seven approaches to assigning AI. Authorship not verified.",
+      "type": "Google Docs",
+      "date": "2024-02-02",
+      "year": "2024",
+      "date_basis": "Drive creation date; activity date not independently verified",
+      "projects": [],
+      "collection": "AI instructional resources",
+      "url": "../artifacts/index.html#artifact-drive-1VmHIIVcREjGp86U-Vdzf0QkOpyzo2ynXLJU9P7TiqfE",
+      "search_text": "GenAI facilitating learning together hands-on faculty course design learning objectives rubric 2024",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "destination": "https://docs.google.com/document/d/1VmHIIVcREjGp86U-Vdzf0QkOpyzo2ynXLJU9P7TiqfE/edit",
+      "source_platform": "Google Drive",
+      "discovered_date": "2026-12-05",
+      "access_status": "Drive anyone-with-link reader permission confirmed",
+      "source_filename": "GenAI-Facilitating Learning Together"
     }
   ],
   "metrics": [
