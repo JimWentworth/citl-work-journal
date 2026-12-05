@@ -21,6 +21,41 @@ function move(c,delta){const list=sorted().map(x=>x.id),i=list.indexOf(c.id),j=i
 function sorted(){return cards.filter(c=>current(c)==="featured").sort((a,b)=>{const rank=c=>order.includes(c.id)?order.indexOf(c.id):order.length+originals.get(c.id).order;return rank(a)-rank(b)})}
 function patch(){return JSON.stringify({schema:"citl-artifact-curation-v1",changes:Object.entries(changes).map(([anchor,display])=>({anchor,display,title:document.getElementById(anchor)?.querySelector("h2")?.textContent||""})),featured_order:sorted().map(c=>c.id)},null,2)}
 tools.append(button("Copy changes for publication",async()=>{try{await navigator.clipboard.writeText(patch());status.textContent="Copied. Paste the changes into your journal chat to publish."}catch{const t=el("textarea");t.value=patch();tools.append(t);t.select();status.textContent="Select and copy the change record."}}),button("Export changes",()=>{const u=URL.createObjectURL(new Blob([patch()],{type:"application/json"}));const a=el("a");a.href=u;a.download="artifact-curation.json";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}),button("Reset local changes",()=>{if(confirm("Discard all unpublished curation changes on this browser?")){changes={};order=[];render()}}));
+
+// Pilot configuration: set only the HTTPS Worker URL after deployment. No secrets here.
+const publisherEndpoint="";
+let publisherSession=null,publisherBusy=false;
+async function publishChanges(){
+ if(publisherBusy)return;
+ if(!central){status.textContent="Reload the canonical site before publishing.";return;}
+ if(!publisherEndpoint){status.textContent="Publishing service not configured; export remains available.";return;}
+ const endpoint=new URL(publisherEndpoint);if(endpoint.protocol!=="https:"){status.textContent="Publisher requires HTTPS.";return;}
+ const body=JSON.parse(patch());
+ body.schema="citl-artifact-publish-v1";
+ body.changes=body.changes.map(c=>({...c,base_display:originals.get(c.anchor).display}));
+ body.base_featured_order=central.artifacts.filter(a=>a.display==="featured").sort((a,b)=>(a.pin_order||0)-(b.pin_order||0)).map(a=>a.id);
+ if(!body.changes.length&&JSON.stringify(body.featured_order)===JSON.stringify(body.base_featured_order)){status.textContent="No unpublished curation changes.";return;}
+ if(!confirm("Publish these reviewed display and featured-order changes?"))return;
+ publisherBusy=true;
+ try{
+  if(!publisherSession){
+   const popup=window.open(endpoint.origin+"/login","citl-publisher","popup,width=620,height=740");
+   if(!popup)throw Error("Allow the GitHub sign-in popup and try again.");
+   publisherSession=await new Promise((resolve,reject)=>{
+    let timer;const cleanup=()=>{window.removeEventListener("message",receive);clearTimeout(timer);};
+    const receive=e=>{if(e.origin!==endpoint.origin||e.source!==popup||e.data?.type!=="citl-publisher")return;cleanup();if(e.data.session)resolve(e.data.session);else reject(Error(e.data.error||"Sign-in failed"));};
+    window.addEventListener("message",receive);timer=setTimeout(()=>{cleanup();reject(Error("Sign-in timed out; try again."));},600000);
+   });
+  }
+  status.textContent="Submitting reviewed changes…";
+  const res=await fetch(endpoint.origin+"/publish",{method:"POST",headers:{Authorization:"Bearer "+publisherSession,"Content-Type":"application/json"},body:JSON.stringify(body)});
+  const result=await res.json();if(!res.ok){if(res.status===401)publisherSession=null;throw Error(result.error||"Publication failed");}
+  // Do not clear local drafts until the published data has been verified on reload.
+  status.textContent=result.status==="unchanged"?"No changes needed in GitHub.":"Committed to "+result.branch+" ("+result.commit.slice(0,8)+"). Deployment and validation are separate. Local draft retained until verification.";
+ }catch(e){status.textContent=e.message;}finally{publisherBusy=false;}
+}
+tools.append(button("Publish changes",publishChanges));
+
 function render(){for(const c of cards){const o=originals.get(c.id);o.parent.append(c);c.querySelector(".curation-card-actions")?.remove();c.hidden=!managing&&["archived","hidden"].includes(current(c));if(managing){const actions=el("div",null,"curation-card-actions");const pin=button(current(c)==="featured"?"Unpin":"Pin",()=>set(c,current(c)==="featured"?"standard":"featured"));pin.setAttribute("aria-pressed",String(current(c)==="featured"));actions.append(pin);const select=el("select");select.setAttribute("aria-label","Display status for "+c.querySelector("h2").textContent);for(const s of ["standard","featured","archived","hidden"]){const opt=el("option",s[0].toUpperCase()+s.slice(1));opt.value=s;select.append(opt)}select.value=current(c);select.addEventListener("change",()=>set(c,select.value));actions.append(select);if(current(c)==="featured"){actions.append(button("↑",()=>move(c,-1)),button("↓",()=>move(c,1)))}c.prepend(actions)}}for(const c of sorted()){grid.append(c);c.hidden=false}for(const g of root.querySelectorAll(".artifact-group"))g.hidden=!g.querySelector("article:not([hidden])");featured.hidden=!grid.children.length;tools.hidden=!managing;toolbar.hidden=!managing&&!!footerLink;toggle.hidden=!managing&&!!footerLink;toggle.textContent=managing?"Done managing":"Manage artifacts";toggle.setAttribute("aria-expanded",String(managing));const persisted=save();status.textContent=managing?(persisted?"Changes are saved in this browser only. Copy or export them to publish.":"Browser storage unavailable; export changes before leaving."):"";status.hidden=!managing;applySearch()}
 const filterIds=["global-query","global-year","global-project","global-collection","global-type","global-platform"];const incompleteLabel=el("label",null,"metadata-filter");const incomplete=el("input");incomplete.type="checkbox";incompleteLabel.append(incomplete,document.createTextNode(" Needs metadata review"));tools.append(incompleteLabel);incomplete.addEventListener("change",applySearch);const needsReview=r=>!r.collection||/^(unclassified|unknown|other(?: \/ unknown)?)$/i.test(r.collection)||!r.projects?.length||!r.year||/^Claude artifact \d+/.test(r.title||"");
 function applySearch(){
