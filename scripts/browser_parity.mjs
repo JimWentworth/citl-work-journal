@@ -76,6 +76,38 @@ try{
   assert.equal(await page.locator('.journal-quality-row').count(),5);
   console.log('PASS Weekly Journal dynamic registry dashboard');
  }
+ const reviewSample=data.artifacts.find(a=>a.title&&a.display==='standard'&&(!a.projects||!a.projects.length));
+ if(reviewSample){
+  await page.goto(new URL('artifacts/quality.html',base).href);
+  await page.waitForFunction(n=>document.getElementById('quality-status')?.textContent.includes(n+' artifacts'),data.artifacts.length);
+  await page.locator('#quality-search').fill(reviewSample.id);
+  await page.getByRole('link',{name:'Edit metadata',exact:true}).click();
+  await page.locator('#edit-form').waitFor({state:'visible'});
+  await page.locator('#edit-form').getByLabel('description',{exact:true}).fill('Synthetic browser test only');
+  await page.getByRole('button',{name:'Save metadata draft',exact:true}).click();
+  await page.waitForFunction(()=>document.getElementById('edit-status').textContent.includes('saved locally'));
+  const patch=await page.evaluate(id=>JSON.parse(localStorage.getItem('citl-artifact-edits-v1'))[id],reviewSample.id);
+  assert.equal(patch.changes.description,'Synthetic browser test only');
+  assert.equal(patch.base.description,reviewSample.description??null);
+  await page.locator('#edit-search').fill(reviewSample.id);
+  await page.locator('#edit-select-page').click();
+  const project=data.projects.find(p=>p.record_kind!=='collection');
+  await page.locator('#edit-bulk select[name="project"]').selectOption(project.id);
+  await page.getByRole('button',{name:'Preview bulk changes',exact:true}).click();
+  await page.getByRole('button',{name:'Save bulk drafts',exact:true}).click();
+  const bulk=await page.evaluate(id=>JSON.parse(localStorage.getItem('citl-artifact-edits-v1'))[id],reviewSample.id);
+  assert.ok(bulk.changes.projects.includes(project.id));
+  await page.goto(new URL('capture/review.html',base).href);
+  await page.getByRole('heading',{name:'Artifact metadata edits (1)',exact:true}).waitFor();
+  await page.getByRole('checkbox',{name:reviewSample.title,exact:true}).check();
+  const download=page.waitForEvent('download');
+  await page.getByRole('button',{name:'Export selected changes',exact:true}).click();
+  const exported=await download;const payload=JSON.parse(await fs.readFile(await exported.path(),'utf8'));
+  assert.equal(payload.batches[0].schema,'citl-artifact-edits-v1');
+  assert.equal(payload.batches[0].edits[0].id,reviewSample.id);
+  await page.evaluate(()=>localStorage.removeItem('citl-artifact-edits-v1'));
+  console.log('PASS data quality, individual edit, bulk classification and review export');
+ }
  assert.deepEqual(errors,[],'uncaught browser errors');
  console.log('Browser parity tests passed.');
 }finally{await browser.close();}
