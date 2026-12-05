@@ -1,0 +1,13 @@
+{
+  "name": "citl-artifact-capture",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pilot": "node capture.mjs claude-seed.json --limit=2",
+    "capture": "node capture.mjs claude-seed.json"
+  },
+  "dependencies": {
+    "playwright": "^1.51.1"
+  }
+}
