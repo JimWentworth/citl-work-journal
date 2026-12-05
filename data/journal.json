@@ -784,8 +784,8 @@
       "date": "2026-12-05",
       "journal_date": "2026-12-11",
       "section": "Assessment redesign — Purposeful effort, learning science, and AI agency",
-      "project_id": "summer-ai-studio",
-      "classification_status": "confirmed",
+      "project_id": null,
+      "classification_status": "unclassified",
       "summary": "Developed an initial framework for redesigning undergraduate assignments so that the intellectual work required to meet learning goals is also meaningfully motivating, rather than merely easy or efficient. Explored prediction and curiosity, retrieval, metacognitive pauses, incubation, feedback after errors, spacing, self-explanation, interleaving, autonomy and competence. Added student choice about whether and what to offload to generative AI, distinguishing useful support from delegation that displaces essential learning. Proposed a faculty workshop built around diagnosing assignment incentives, identifying indispensable thinking, selecting mechanisms, and aligning evidence and rubrics. The framework is exploratory; it is not a completed literature review, delivered workshop or measured outcome.",
       "outcome": "Produced a shareable working-framework page with provisional design moves, research starting points and a proposed workshop sequence.",
       "artifact_ids": [
@@ -988,9 +988,7 @@
       "type": "HTML",
       "date": "2026-12-05",
       "year": "2026",
-      "projects": [
-        "summer-ai-studio"
-      ],
+      "projects": [],
       "collection": "Assessment redesign",
       "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/assessment-redesign-learning-mechanisms.html",
       "url": "../artifacts/index.html#artifact-assessment-redesign-learning-mechanisms-20261205",
@@ -2664,7 +2662,9 @@
       "description": "Use custom instructions and selected sources to shape the presentation.",
       "type": "HTML",
       "date": null,
-      "projects": [],
+      "projects": [
+        "ai-fluency"
+      ],
       "url": "../artifacts/index.html#artifact-96cecad440b6f4e7",
       "id": "artifact-96cecad440b6f4e7",
       "collection": "Quick Tips",
@@ -2734,7 +2734,9 @@
       "description": "Thirteen short visual guides for practical AI workflows and thoughtful use.",
       "type": "HTML",
       "date": null,
-      "projects": [],
+      "projects": [
+        "ai-fluency"
+      ],
       "url": "../artifacts/index.html#artifact-4799069f0bfe89df",
       "id": "artifact-4799069f0bfe89df",
       "collection": "Quick Tips",
@@ -3247,7 +3249,9 @@
       "description": null,
       "type": "HTML",
       "date": null,
-      "projects": [],
+      "projects": [
+        "ai-fluency"
+      ],
       "url": "../artifacts/index.html#artifact-f3a6496968852f0f",
       "id": "artifact-f3a6496968852f0f",
       "collection": "Quick Tips",
@@ -3264,7 +3268,9 @@
       "description": "Transform course sources into multiple pathways for learning.",
       "type": "HTML",
       "date": null,
-      "projects": [],
+      "projects": [
+        "ai-fluency"
+      ],
       "url": "../artifacts/index.html#artifact-0a34370234b6fe5e",
       "id": "artifact-0a34370234b6fe5e",
       "collection": "Quick Tips",
@@ -3281,7 +3287,9 @@
       "description": "Build a deck, then review its structure and accessibility.",
       "type": "HTML",
       "date": null,
-      "projects": [],
+      "projects": [
+        "ai-fluency"
+      ],
       "url": "../artifacts/index.html#artifact-748230963fa33bcc",
       "id": "artifact-748230963fa33bcc",
       "collection": "Quick Tips",
@@ -3298,7 +3306,9 @@
       "description": "Design and modify visuals without leaving Docs or Slides.",
       "type": "HTML",
       "date": null,
-      "projects": [],
+      "projects": [
+        "ai-fluency"
+      ],
       "url": "../artifacts/index.html#artifact-ec16df63c9b00ff6",
       "id": "artifact-ec16df63c9b00ff6",
       "collection": "Quick Tips",
@@ -4436,7 +4446,9 @@
       "description": "Create additional image area while preserving the original composition.",
       "type": "HTML",
       "date": null,
-      "projects": [],
+      "projects": [
+        "ai-fluency"
+      ],
       "url": "../artifacts/index.html#artifact-8639effa71dcb61c",
       "id": "artifact-8639effa71dcb61c",
       "collection": "Quick Tips",
@@ -4897,7 +4909,9 @@
       "description": "Translate a visual reference into editable webpage code.",
       "type": "HTML",
       "date": null,
-      "projects": [],
+      "projects": [
+        "ai-fluency"
+      ],
       "url": "../artifacts/index.html#artifact-a9edb07318c487a7",
       "id": "artifact-a9edb07318c487a7",
       "collection": "Quick Tips",
@@ -4914,7 +4928,9 @@
       "description": "Turn a clear specification into an editable slide deck.",
       "type": "HTML",
       "date": null,
-      "projects": [],
+      "projects": [
+        "ai-fluency"
+      ],
       "url": "../artifacts/index.html#artifact-44d04fe694949209",
       "id": "artifact-44d04fe694949209",
       "collection": "Quick Tips",
@@ -4931,7 +4947,9 @@
       "description": "Create a source-grounded conversation, then verify its framing.",
       "type": "HTML",
       "date": null,
-      "projects": [],
+      "projects": [
+        "ai-fluency"
+      ],
       "url": "../artifacts/index.html#artifact-4c405c012c7943af",
       "id": "artifact-4c405c012c7943af",
       "collection": "Quick Tips",
@@ -9305,7 +9323,9 @@
       "description": "Move from a sourced report to a visual, shareable format.",
       "type": "HTML",
       "date": null,
-      "projects": [],
+      "projects": [
+        "ai-fluency"
+      ],
       "url": "../artifacts/index.html#artifact-ad7158505a39e73a",
       "id": "artifact-ad7158505a39e73a",
       "collection": "Quick Tips",
@@ -9322,7 +9342,9 @@
       "description": "Convert slides into an editable, narrated video draft.",
       "type": "HTML",
       "date": null,
-      "projects": [],
+      "projects": [
+        "ai-fluency"
+      ],
       "url": "../artifacts/index.html#artifact-c87ef8115ceb5269",
       "id": "artifact-c87ef8115ceb5269",
       "collection": "Quick Tips",
@@ -9339,7 +9361,9 @@
       "description": "Animate a still image with Photo to Video and Remix tools.",
       "type": "HTML",
       "date": null,
-      "projects": [],
+      "projects": [
+        "ai-fluency"
+      ],
       "url": "../artifacts/index.html#artifact-b0a588de469d85f8",
       "id": "artifact-b0a588de469d85f8",
       "collection": "Quick Tips",
@@ -9356,7 +9380,9 @@
       "description": "Describe visual structure in a portable, editable format.",
       "type": "HTML",
       "date": null,
-      "projects": [],
+      "projects": [
+        "ai-fluency"
+      ],
       "url": "../artifacts/index.html#artifact-9494a5649b4ac786",
       "id": "artifact-9494a5649b4ac786",
       "collection": "Quick Tips",
@@ -9441,7 +9467,9 @@
       "description": "Generate meeting support while managing privacy and review.",
       "type": "HTML",
       "date": null,
-      "projects": [],
+      "projects": [
+        "ai-fluency"
+      ],
       "url": "../artifacts/index.html#artifact-4c789c78ea004b29",
       "id": "artifact-4c789c78ea004b29",
       "collection": "Quick Tips",
