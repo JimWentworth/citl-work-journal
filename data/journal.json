@@ -40,8 +40,35 @@
       "status": "planning",
       "display": "featured",
       "objective": "Improve discovery, coordination and evaluation of CITL professional development offerings.",
-      "progress": "December 4 journal records a workshop discovery audit and December 2 curriculum planning discussion, including a unified catalog, asynchronous materials and follow-up evaluation.",
-      "next_steps": "Develop shared workflow, catalog and evaluation approach with colleagues; distinguish proposed changes from implementation."
+      "progress": "Initial discovery identified fragmented workshop listings and opportunities to coordinate professional development offerings. Curriculum Committee planning has addressed a unified catalog, reusable asynchronous resources and follow-up evaluation. The project remains in exploration and planning; implementation has not yet been established.",
+      "next_steps": "Develop shared workflow, catalog and evaluation approach with colleagues; distinguish proposed changes from implementation.",
+      "workstreams": [
+        {
+          "title": "Unified professional development catalog",
+          "status": "Exploration"
+        },
+        {
+          "title": "Workshop development and publication workflow",
+          "status": "Planning"
+        },
+        {
+          "title": "Reusable asynchronous learning materials",
+          "status": "Planning"
+        },
+        {
+          "title": "Evaluation and longitudinal follow-up",
+          "status": "Planning"
+        }
+      ],
+      "snapshot_updated": "2026-12-04",
+      "key_artifact_ids": [],
+      "milestones": [],
+      "next_actions": [
+        "Develop a shared workshop workflow",
+        "Map existing professional development offerings",
+        "Establish a common evaluation approach",
+        "Develop a reusable Canvas template"
+      ]
     },
     {
       "id": "campus-ai-infrastructure",

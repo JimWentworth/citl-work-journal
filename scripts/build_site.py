@@ -9,6 +9,8 @@ footer = (root / "templates/footer.html").read_text().strip()
 shutil.copytree(root, dest, dirs_exist_ok=True, ignore=shutil.ignore_patterns(".git", ".github", "__pycache__"))
 from render_records import render
 render(dest)
+from render_projects import render_projects
+render_projects(dest)
 pages = [dest / "index.html"]
 for folder in ("archive", "artifacts", "capture", "journal", "projects", "reports"):
     pages.extend(sorted((dest / folder).glob("*.html")))
