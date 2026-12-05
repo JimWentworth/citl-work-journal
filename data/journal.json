@@ -29,31 +29,182 @@
       "category": "Research and experimentation",
       "status": "development",
       "display": "featured",
-      "objective": "Develop learning-science resources that explain cognitive mechanisms and connect them to instructional decisions.",
-      "progress": "139 illustrated topic pages across 11 thematic series and 116 accompanying videos are documented in the source repository. Recent journal entries record presentation development and exploration of narrated media.",
+      "objective": "Develop a visually coherent, evidence-informed library of learning-science resources that explains cognitive mechanisms and connects them to teaching and learning decisions.",
+      "progress": "The source repository documents 139 illustrated topic pages in 11 groups and 115 topics with short videos. The November 15 episode catalog separately documents 102 episodes across eight series, with captions reported for every episode. December work adds a companion presentation and narrated-media production stream; individual slide/video matches still require reconciliation.",
       "next_steps": "Reconcile companion slide decks and videos, review scientific claims and accessibility, and document use and feedback.",
       "workstreams": [
         {
-          "title": "Learning science topic development",
-          "status": "Development"
+          "title": "Illustrated web topic library",
+          "status": "Ongoing"
         },
         {
-          "title": "Illustrations and media",
+          "title": "Narrated multimedia and slides",
           "status": "Development"
         },
         {
           "title": "Scientific accuracy and accessibility",
           "status": "Review"
+        },
+        {
+          "title": "Episode-level asset reconciliation",
+          "status": "Development"
         }
       ],
       "next_actions": [
-        "Reconcile companion slide decks and videos",
-        "Review scientific claims and accessibility",
-        "Document use and feedback"
+        "Reconcile Google Vids, slide decks and topic pages using stable episode links",
+        "Capture verified video thumbnails and confirm media access",
+        "Review scientific claims, source citations, captions and accessibility",
+        "Decide which companion multimedia assets should be shared publicly",
+        "Document resource use and collect teaching and learning feedback"
       ],
-      "key_artifact_ids": [],
-      "milestones": [],
-      "snapshot_updated": "2026-12-05"
+      "key_artifact_ids": [
+        "artifact-f9557f21f13b69a5",
+        "artifact-caeb1ac99b8810af",
+        "artifact-drive-1U3rbq23ijeAszipnRxlDn--OH0RzayO7dm7lFTuLn2A",
+        "artifact-video-learning-brain-metacognition"
+      ],
+      "milestones": [
+        {
+          "date": "2026-11-15",
+          "title": "Episode catalog documents 102 episodes across eight series",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "Expanded illustrated website and accessibility-checking tools documented",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Companion slide series and narrated media development documented",
+          "status": "Documented"
+        }
+      ],
+      "snapshot_updated": "2026-12-05",
+      "episode_tracker": [
+        {
+          "title": "Neuroplasticity",
+          "slide_id": "artifact-drive-10B25Rg2Jy9ej-0mYO-D1fQoBpgVZb8o1",
+          "video_id": null,
+          "topic_id": "artifact-d363fdae04710262",
+          "note": "Topic-level association; not confirmation of matching script or version."
+        },
+        {
+          "title": "Attention",
+          "slide_id": "artifact-drive-1vzDxk8w4Uk5jsS9HpbH-JB1LwHyql7-V",
+          "video_id": null,
+          "topic_id": "artifact-20992121cc2d8482",
+          "note": "Topic-level association; not confirmation of matching script or version."
+        },
+        {
+          "title": "Working memory limits",
+          "slide_id": null,
+          "video_id": null,
+          "topic_id": "artifact-3a991ea34dde3db5",
+          "note": "Topic-level association; not confirmation of matching script or version."
+        },
+        {
+          "title": "Memory formation",
+          "slide_id": "artifact-drive-1IBy9lU7Q1BxrLF8D-mTlKYQgFDY1D1EF",
+          "video_id": null,
+          "topic_id": "artifact-62d1aa11f6f898b5",
+          "note": "Topic-level association; not confirmation of matching script or version."
+        },
+        {
+          "title": "Task switching",
+          "slide_id": "artifact-drive-1wYlH2PuteVL026AdLIhoH5rza-ItqWvL",
+          "video_id": null,
+          "topic_id": null,
+          "note": "Topic-level association; not confirmation of matching script or version."
+        },
+        {
+          "title": "Consolidation",
+          "slide_id": "artifact-drive-1S8puGDqxscBEeeRjTyYCECqCS--YuMgv",
+          "video_id": null,
+          "topic_id": "artifact-440b81c16b2adab6",
+          "note": "Topic-level association; not confirmation of matching script or version."
+        },
+        {
+          "title": "Motivation",
+          "slide_id": "artifact-drive-1N2TU4wKj6SHBNyrvIxu9aPLUfbUj1fEq",
+          "video_id": null,
+          "topic_id": "artifact-b839372e81c83b2c",
+          "note": "Topic-level association; not confirmation of matching script or version."
+        },
+        {
+          "title": "Extended mind",
+          "slide_id": "artifact-drive-1W6hlLJ5JENvk-K80g-BxW8Rt1zZWh7bf",
+          "video_id": null,
+          "topic_id": null,
+          "note": "Topic-level association; not confirmation of matching script or version."
+        },
+        {
+          "title": "Metacognition",
+          "slide_id": "artifact-drive-10u80ykK1ixRjSCfE5-TkPb0iVclR8m9r",
+          "video_id": "artifact-video-learning-brain-metacognition",
+          "topic_id": "artifact-9dcc6855d7b35967",
+          "note": "Topic-level association; not confirmation of matching script or version."
+        },
+        {
+          "title": "Memory systems and automaticity",
+          "slide_id": null,
+          "video_id": null,
+          "topic_id": "artifact-0207a3cfdd8ddb1c",
+          "note": "Topic-level association; not confirmation of matching script or version."
+        }
+      ],
+      "topic_groups": [
+        {
+          "title": "Brain regions",
+          "count": 12
+        },
+        {
+          "title": "The Learning Brain",
+          "count": 18
+        },
+        {
+          "title": "Memory",
+          "count": 12
+        },
+        {
+          "title": "Generative AI",
+          "count": 12
+        },
+        {
+          "title": "Habits of the Learner",
+          "count": 12
+        },
+        {
+          "title": "Belonging",
+          "count": 12
+        },
+        {
+          "title": "Neuromyths",
+          "count": 12
+        },
+        {
+          "title": "Digital Learning",
+          "count": 12
+        },
+        {
+          "title": "Assessment That Teaches",
+          "count": 13
+        },
+        {
+          "title": "Perception",
+          "count": 12
+        },
+        {
+          "title": "Language and Learning",
+          "count": 12
+        }
+      ],
+      "dashboard_type": "visual",
+      "metric_targets": [
+        "Verified accessibility review",
+        "Faculty and student use",
+        "Learning application evidence"
+      ]
     },
     {
       "id": "curriculum-coordination",
@@ -13780,6 +13931,54 @@
       "denominator": 34,
       "source_artifact_id": "artifact-7b5a622ada5ca534",
       "basis": "Calculated as 33 ÷ 34 × 100; rounded to one decimal. Not a learning-outcome measure."
+    },
+    {
+      "id": "lb-topic-pages",
+      "project_id": "learning-brain",
+      "label": "Illustrated topic pages",
+      "value": 139,
+      "basis": "Source repository README and navigation inventory.",
+      "source_artifact_id": "artifact-f9557f21f13b69a5"
+    },
+    {
+      "id": "lb-topic-groups",
+      "project_id": "learning-brain",
+      "label": "Thematic groups",
+      "value": 11,
+      "basis": "Source repository README.",
+      "source_artifact_id": "artifact-f9557f21f13b69a5"
+    },
+    {
+      "id": "lb-repo-videos",
+      "project_id": "learning-brain",
+      "label": "Topics with short videos",
+      "value": 115,
+      "basis": "Source README reports first 115 topics; earlier project snapshot said 116. Individual video files not audited.",
+      "source_artifact_id": "artifact-f9557f21f13b69a5"
+    },
+    {
+      "id": "lb-catalog-episodes",
+      "project_id": "learning-brain",
+      "label": "Cataloged episodes",
+      "value": 102,
+      "basis": "November 15 episode catalog, eight series; distinct snapshot, not additive to website counts.",
+      "source_artifact_id": "artifact-drive-1U3rbq23ijeAszipnRxlDn--OH0RzayO7dm7lFTuLn2A"
+    },
+    {
+      "id": "lb-catalog-runtime",
+      "project_id": "learning-brain",
+      "label": "Cataloged runtime",
+      "value": "3:41:04",
+      "basis": "November 15 episode catalog reports total runtime.",
+      "source_artifact_id": "artifact-drive-1U3rbq23ijeAszipnRxlDn--OH0RzayO7dm7lFTuLn2A"
+    },
+    {
+      "id": "lb-catalog-captions",
+      "project_id": "learning-brain",
+      "label": "Cataloged episodes with SRT files",
+      "value": 102,
+      "basis": "Catalog reports separate SRT for every episode; caption accuracy not independently audited.",
+      "source_artifact_id": "artifact-drive-1U3rbq23ijeAszipnRxlDn--OH0RzayO7dm7lFTuLn2A"
     }
   ]
 }
