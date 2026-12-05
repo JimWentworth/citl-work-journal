@@ -14308,6 +14308,24 @@
       "destination": "https://prezi.com/page/dXtSzwsm2b8f8W43AoNpZd/tricks-of-the-mind?referral_token=ldeUGzlnB3FN",
       "source_platform": "Prezi",
       "registered_at": "2026-12-05T18:23:20.905Z"
+    },
+    {
+      "id": "artifact-jim-wentworth-portfolio-timeline",
+      "title": "Jim Wentworth — Portfolio Timeline",
+      "description": "An interactive timeline of Jim Wentworth’s projects, courses, programs, and prototypes through 2023, including work in online learning, educational technology, and faculty development.",
+      "type": "Interactive timeline",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "Professional portfolio",
+      "url": "../artifacts/index.html#artifact-jim-wentworth-portfolio-timeline",
+      "search_text": "Jim Wentworth portfolio timeline TimelineJS Knight Lab professional history courses projects faculty development",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "destination": "https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=16rB7rJBeBtDaShb19UpajBj1OnbO1qwA&font=Default&lang=en&start_at_end=true&hash_bookmark=true&initial_zoom=2&height=650",
+      "source_platform": "TimelineJS",
+      "registered_at": "2026-12-05T18:33:11.626Z"
     }
   ],
   "metrics": [
