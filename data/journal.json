@@ -14048,6 +14048,25 @@
       "registered_at": "2026-12-05T17:13:49.406Z",
       "search_text": "AAC&U faculty engagement seminar proposal AI Lenses Activity Course Design Sprint facilitator workshop kit curricular change assessment Summer AI Studio",
       "access_status": "Private Google Drive file; owner access only as verified at registration"
+    },
+    {
+      "id": "artifact-faculty-focus-policing-to-pedagogy",
+      "title": "From Policing to Pedagogy: Navigating AI’s Transformative Power",
+      "description": "In this Faculty Focus article, Jim Wentworth examines how workload, grading incentives, and assignment design shape students’ use of generative AI. He calls for assessments that make students’ reasoning, revisions, and decisions visible, with examples of how faculty can build AI critique and reflection into disciplinary practice.",
+      "type": "Article",
+      "date": "2025-09-05",
+      "year": "2025",
+      "projects": [],
+      "collection": "Faculty development",
+      "url": "../artifacts/index.html#artifact-faculty-focus-policing-to-pedagogy",
+      "search_text": "Jim Wentworth Faculty Focus generative AI academic integrity assessment design assignment design student motivation disciplinary practice metacognition",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "destination": "https://www.facultyfocus.com/articles/teaching-with-technology-articles/from-policing-to-pedagogy-navigating-ais-transformative-power/",
+      "source_platform": "Faculty Focus",
+      "date_basis": "Publisher publication date",
+      "registered_at": "2026-12-05T17:20:44.146Z"
     }
   ],
   "metrics": [
