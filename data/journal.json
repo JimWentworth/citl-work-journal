@@ -999,6 +999,33 @@
   ],
   "artifacts": [
     {
+      "id": "artifact-summer-ai-studio-assessment-redesign-review-20260826",
+      "title": "Projects Responding to the Assessment Challenge of Generative AI",
+      "description": "Two-page review of 34 Summer AI Studio submissions. It highlights 14 projects with clear assessment redesign and seven additional examples, illustrating how staged work, source verification, and live explanation can make student reasoning visible.",
+      "type": "PDF",
+      "date": "2026-08-26",
+      "year": "2026",
+      "projects": [
+        "summer-ai-studio"
+      ],
+      "collection": "Assessment redesign",
+      "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/Assessment_Redesign_Projects_GenAI_No_CITL_Implications.pdf",
+      "url": "../artifacts/index.html#artifact-summer-ai-studio-assessment-redesign-review-20260826",
+      "search_text": "Summer AI Studio generative AI assessment redesign faculty projects report staged work audit trails source verification authentic decisions oral defense",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "source_platform": "GitHub Pages",
+      "date_basis": "Date printed on report",
+      "registered_date": "2026-12-05",
+      "registered_at": "2026-12-05T22:59:50.832Z",
+      "tags": [
+        "assessment design",
+        "generative AI",
+        "Summer AI Studio"
+      ]
+    },
+    {
       "id": "artifact-assessment-redesign-learning-mechanisms-20261205",
       "title": "Assessment Redesign — Purposeful Effort, Learning Mechanisms, and AI Agency",
       "description": "Public working framework for undergraduate assessment redesign: motivation aligned with learning goals, ten learning and self-regulation mechanisms, AI cognitive-offloading decisions and a draft faculty workshop sequence. Exploratory; not yet evaluated.",

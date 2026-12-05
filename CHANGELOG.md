@@ -16,3 +16,5 @@ Added read-only Data quality review page linked from shared footer, with overlap
 2026-12-05: Published an explicitly requested, public-safe in-progress December 5–11 entry on undergraduate assessment redesign, associated with Summer AI Studio, and registered a companion HTML working framework. Checked unique activity/artifact/week IDs and registry references before commit. The framework distinguishes established cognitive-learning research from proposed motivational and AI-offloading design ideas; no workshop delivery or student outcomes are claimed. GitHub Pages deployment and browser verification remain pending at record time.
 
 2026-12-05: Recorded the August Gemini image-to-JSON example as a historical addition under AI Fluency. Registry validation and the staged build passed. Public deployment verification remains pending.
+
+2026-12-05: Registered the August 26 assessment redesign review under Summer AI Studio. Registry validation and the staged build passed, and the staged artifact card links to a byte-identical copy of the revised PDF. The deployment workflow runs browser parity checks.
