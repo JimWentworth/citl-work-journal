@@ -14121,6 +14121,25 @@
       "discovered_date": "2026-12-05",
       "search_text": "campus AI infrastructure executive overview AI gateway MCP governance CITL faculty experimentation",
       "access_status": "Google Drive access may be restricted; reconstructed draft"
+    },
+    {
+      "id": "artifact-faculty-focus-cognitive-concern",
+      "title": "The Cognitive Concern: Why AI Needs a Nutrition Label",
+      "description": "Writing for Faculty Focus, Jim Wentworth uses nutrition labels to illustrate what educators need to know about the cognitive trade-offs of generative AI. He calls for AI literacy that helps students evaluate outputs and preserve opportunities to practice critical thinking, alongside clearer disclosure from vendors about training data and known failure modes.",
+      "type": "Article",
+      "date": "2026-07-22",
+      "year": "2026",
+      "projects": [],
+      "collection": "Faculty development",
+      "url": "../artifacts/index.html#artifact-faculty-focus-cognitive-concern",
+      "search_text": "Jim Wentworth Faculty Focus cognitive concern AI nutrition label AI literacy critical thinking cognitive friction vendor transparency",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/Cognitive facts takeaway carton.png",
+      "destination": "https://www.facultyfocus.com/articles/teaching-with-technology-articles/the-cognitive-concern-why-ai-needs-a-nutrition-label/",
+      "source_platform": "Faculty Focus",
+      "date_basis": "Publisher publication date",
+      "registered_at": "2026-12-05T17:51:39.253Z"
     }
   ],
   "metrics": [
