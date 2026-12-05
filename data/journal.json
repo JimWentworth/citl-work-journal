@@ -14785,6 +14785,30 @@
       "discovered_date": "2026-12-05",
       "date_basis": "Google Drive file creation date; original authorship date not independently verified",
       "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged"
+    },
+    {
+      "id": "artifact-drive-1_96whGlpQY1wVqb6c3RfONkQ0yMxrl3oWh-HZ6yaIds",
+      "title": "Summer AI Studio Graduate Affiliate Roles",
+      "description": "Role framework for graduate affiliates supporting faculty AI-enabled course prototypes: project partner, prototype tester, documentation partner, teaching resource curator, graduate student panel participant and hybrid participation liaison. Defines responsibilities, availability and boundaries for support, feedback and instructional decision-making.",
+      "type": "Google Docs",
+      "date": "2026-06-01",
+      "year": "2026",
+      "projects": [
+        "summer-ai-studio"
+      ],
+      "collection": "Project documentation",
+      "url": "../artifacts/index.html#artifact-drive-1_96whGlpQY1wVqb6c3RfONkQ0yMxrl3oWh-HZ6yaIds",
+      "search_text": "Summer AI Studio Graduate Affiliate Roles · Role framework for graduate affiliates supporting faculty AI-enabled course prototypes: project partner, prototype tester, documentation partner, teaching resource curator, graduate student panel participant and hybrid participation liaison. Defines responsibilities, availability and boundaries for support, feedback and instructional decision-making. · Graduate affiliates Summer AI Studio faculty development program design",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "thumbnail_status": "Preview pending",
+      "destination": "https://docs.google.com/document/d/1_96whGlpQY1wVqb6c3RfONkQ0yMxrl3oWh-HZ6yaIds/edit",
+      "source_platform": "Google Drive",
+      "registered_date": "2026-12-05",
+      "discovered_date": "2026-12-05",
+      "date_basis": "Google Drive file creation date; original authorship date not independently verified",
+      "access_status": "Drive anyone-with-link permission confirmed; source permissions unchanged"
     }
   ],
   "metrics": [
