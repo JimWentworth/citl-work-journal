@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {applyCuration} from './apply-curation.mjs';
+const data={schema_version:1,artifacts:[{id:'a',display:'featured',pin_order:1,title:'Keep'},{id:'b',display:'standard',pin_order:0,title:'Preserve'}],activities:[{id:'x'}]};
+const request={schema:'citl-artifact-publish-v1',changes:[{anchor:'a',base_display:'featured',display:'standard'},{anchor:'b',base_display:'standard',display:'featured'}],base_featured_order:['a'],featured_order:['b']};
+test('changes only permitted fields',()=>{const n=applyCuration(data,request);assert.equal(n.artifacts[0].display,'standard');assert.equal(n.artifacts[1].pin_order,1);assert.equal(n.artifacts[1].title,'Preserve');assert.deepEqual(n.activities,data.activities);assert.equal(data.artifacts[0].display,'featured');});
+test('reject stale baseline',()=>assert.throws(()=>applyCuration(data,{...request,base_featured_order:[]}),/Conflict/));
+test('reject stale status',()=>assert.throws(()=>applyCuration(data,{...request,changes:[{...request.changes[0],base_display:'hidden'}]}),/Conflict/));
+test('reject unknown ID',()=>assert.throws(()=>applyCuration(data,{...request,changes:[{anchor:'z',base_display:'standard',display:'featured'}]}),/Invalid/));
+test('reject inconsistent pin order',()=>assert.throws(()=>applyCuration(data,{...request,featured_order:['a']}),/Featured order/));
+test('reject duplicate edits',()=>assert.throws(()=>applyCuration(data,{...request,changes:[request.changes[0],request.changes[0]]}),/duplicate/));
