@@ -14322,7 +14322,7 @@
       "search_text": "Jim Wentworth portfolio timeline TimelineJS Knight Lab professional history courses projects faculty development",
       "display": "standard",
       "pin_order": 0,
-      "thumbnail": null,
+      "thumbnail": "../thumbnails/timeline.png",
       "destination": "https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=16rB7rJBeBtDaShb19UpajBj1OnbO1qwA&font=Default&lang=en&start_at_end=true&hash_bookmark=true&initial_zoom=2&height=650",
       "source_platform": "TimelineJS",
       "registered_at": "2026-12-05T18:33:11.626Z"
