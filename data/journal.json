@@ -129,16 +129,20 @@
       "category": "Faculty development",
       "status": "ongoing",
       "display": "featured",
-      "objective": "Support faculty experimentation with AI integration in courses and assessment through shared examples and consultation.",
-      "progress": "The journal documents preparation and delivery of the November 9 assessment workshop and a project library of 34 faculty-developed examples. Follow-up communications were prepared for review.",
-      "next_steps": "Connect faculty-developed examples to workshop resources and document implementation and evaluation evidence.",
+      "objective": "Support faculty in designing, developing and implementing purposeful AI integration in courses and assessment, and translate their experience into reusable campus resources.",
+      "progress": "The 2026 cohort produced a documented collection of 34 faculty-developed projects. The baseline survey dashboard reports 34 faculty responses, and the end-of-Studio survey reports 33 of 34 participants responded. The November 9 assessment workshop connected the project library to practical faculty development; implementation and learning-outcome evidence remain to be consolidated.",
+      "next_steps": "Prioritize evaluation, dissemination and reuse of documented cohort work. Proposed actions require review; no new deadlines or implementation commitments are implied.",
       "workstreams": [
         {
-          "title": "Faculty project collection",
+          "title": "Cohort design and project development",
+          "status": "Completed"
+        },
+        {
+          "title": "Faculty project library and reusable examples",
           "status": "Ongoing"
         },
         {
-          "title": "Assessment workshops and resources",
+          "title": "Assessment workshops and dissemination",
           "status": "Ongoing"
         },
         {
@@ -147,22 +151,61 @@
         }
       ],
       "next_actions": [
-        "Connect faculty examples to workshop resources",
-        "Document implementation and evaluation evidence"
+        "Consolidate faculty implementation and student evaluation evidence",
+        "Review baseline and end-of-Studio survey findings together without inferring causal effects",
+        "Connect project examples to a reusable faculty toolkit",
+        "Adapt assessment workshop materials for January 2027 AAC&U dissemination",
+        "Plan follow-up applied workshops using faculty-developed examples"
       ],
       "key_artifact_ids": [
+        "artifact-2b4ee28f9c1c83df",
+        "artifact-claude-3812de01-4d1a-4f85-98cf-4171cc240aac",
+        "artifact-7b5a622ada5ca534",
         "artifact-578ddf13ec78a3f1",
-        "artifact-4307abd79de9202d",
-        "artifact-7b5a622ada5ca534"
+        "artifact-4307abd79de9202d"
       ],
       "milestones": [
         {
+          "date": "",
+          "title": "Baseline faculty survey — 34 responses documented",
+          "status": "Documented"
+        },
+        {
+          "date": "",
+          "title": "Faculty cohort project collection — 34 examples documented",
+          "status": "Documented"
+        },
+        {
+          "date": "",
+          "title": "End-of-Studio survey — 33 of 34 responses",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-11-06",
+          "title": "Canvas project library and assessment workshop preparation documented",
+          "status": "Documented"
+        },
+        {
           "date": "2026-11-09",
-          "title": "Assessment workshop delivered",
+          "title": "Assessing What Students Know in the Age of AI workshop delivered",
           "status": "Completed"
         }
       ],
-      "snapshot_updated": "2026-12-05"
+      "snapshot_updated": "2026-12-05",
+      "dashboard_type": "visual",
+      "metric_targets": [
+        "Course implementations",
+        "Student evaluation coverage",
+        "Evidence of learning outcomes"
+      ],
+      "program_phases": [
+        "Explore",
+        "Prototype",
+        "Design",
+        "Develop",
+        "Implement"
+      ],
+      "program_phases_note": "Studio design sequence; not a measured completion rate for individual faculty projects."
     },
     {
       "id": "ai-fluency",
@@ -226,7 +269,14 @@
           "status": "Documented"
         }
       ],
-      "snapshot_updated": "2026-12-05"
+      "snapshot_updated": "2026-12-05",
+      "dashboard_type": "visual",
+      "metric_targets": [
+        "Enrollment",
+        "Certificate completions",
+        "Completion rate",
+        "Learning application"
+      ]
     },
     {
       "id": "professional-journal",
@@ -7781,7 +7831,9 @@
       "description": null,
       "type": "HTML",
       "date": null,
-      "projects": [],
+      "projects": [
+        "summer-ai-studio"
+      ],
       "url": "../artifacts/index.html#artifact-2b4ee28f9c1c83df",
       "id": "artifact-2b4ee28f9c1c83df",
       "collection": "Main",
@@ -13327,7 +13379,9 @@
       "thumbnail": "../thumbnails/artifact-claude-3812de01-4d1a-4f85-98cf-4171cc240aac.jpg",
       "date": null,
       "year": null,
-      "projects": [],
+      "projects": [
+        "summer-ai-studio"
+      ],
       "discovered_date": "2026-12-05",
       "date_basis": "Original creation date unknown",
       "access_status": "Rendered in a signed-out browser on 2026-12-05"
@@ -13686,5 +13740,46 @@
       "thumbnail_status": "placeholder — actual video preview pending"
     }
   ],
-  "metrics": []
+  "metrics": [
+    {
+      "id": "summer-studio-projects",
+      "project_id": "summer-ai-studio",
+      "label": "Faculty-developed projects",
+      "value": 34,
+      "unit": "projects",
+      "source_artifact_id": null,
+      "source_activity_id": "2026-11-13-1",
+      "basis": "November journal documents a collection of 34 faculty-developed examples."
+    },
+    {
+      "id": "summer-studio-baseline",
+      "project_id": "summer-ai-studio",
+      "label": "Baseline survey responses",
+      "value": 34,
+      "unit": "responses",
+      "source_artifact_id": "artifact-claude-3812de01-4d1a-4f85-98cf-4171cc240aac",
+      "basis": "Registered baseline survey dashboard description."
+    },
+    {
+      "id": "summer-studio-end-survey",
+      "project_id": "summer-ai-studio",
+      "label": "End-of-Studio survey responses",
+      "value": 33,
+      "unit": "responses",
+      "denominator": 34,
+      "source_artifact_id": "artifact-7b5a622ada5ca534",
+      "basis": "Registered end-of-Studio survey description: 33 of 34 participants responded."
+    },
+    {
+      "id": "summer-studio-response-rate",
+      "project_id": "summer-ai-studio",
+      "label": "End-of-Studio survey response rate",
+      "value": 97.1,
+      "unit": "%",
+      "numerator": 33,
+      "denominator": 34,
+      "source_artifact_id": "artifact-7b5a622ada5ca534",
+      "basis": "Calculated as 33 ÷ 34 × 100; rounded to one decimal. Not a learning-outcome measure."
+    }
+  ]
 }
