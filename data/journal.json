@@ -13426,7 +13426,7 @@
     {
       "id": "artifact-notebooklm-20688444-6bc8-49e0-8ee2-a4484f4d2509",
       "title": "Gemini Notebooks",
-      "description": "Three registered NotebookLM notebooks, including a publicly viewable slide deck on assessing student learning in the age of AI.",
+      "description": "Three registered NotebookLM notebooks, with public slide decks on AI-era assessment and CITL workplace operations.",
       "type": "NotebookLM collection",
       "collection": "Gemini Notebooks",
       "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/gemini-notebooks.html",
@@ -13435,20 +13435,24 @@
       "year": null,
       "projects": [],
       "url": "../artifacts/index.html#artifact-notebooklm-20688444-6bc8-49e0-8ee2-a4484f4d2509",
-      "search_text": "Gemini Notebooks Google NotebookLM notebook collection Assessing Student Learning in the Age of Artificial Intelligence Assessing What Students Know in the Age of AI assessment design independent learning AI fluency CITL slide deck",
+      "search_text": "Gemini Notebooks Google NotebookLM notebook collection Assessing Student Learning in the Age of Artificial Intelligence Assessing What Students Know in the Age of AI assessment design independent learning AI fluency CITL slide deck CITL Operations and Workplace Policies Handbook CITL Employee Operating System staff handbook workplace operations",
       "display": "standard",
       "pin_order": 0,
       "thumbnail": "../thumbnails/gemini-notebooks.svg",
       "discovered_date": "2026-12-05",
-      "access_status": "Public assessment slide deck verified signed out; full notebooks require Google sign-in",
+      "access_status": "Public assessment and workplace operations slide decks verified signed out; full notebooks require Google sign-in",
       "source_links": [
         {
           "title": "Gemini Notebook 1",
           "url": "https://notebook.google.com/notebook/20688444-6bc8-49e0-8ee2-a4484f4d2509"
         },
         {
-          "title": "Gemini Notebook 2",
+          "title": "CITL Operations and Workplace Policies Handbook",
           "url": "https://notebook.google.com/notebook/844e36cd-780d-4ea5-8246-60c5b866f538"
+        },
+        {
+          "title": "CITL Employee Operating System — public slide deck",
+          "url": "https://notebooklm.link.google/9fJngcaLZemK"
         },
         {
           "title": "Assessing Student Learning in the Age of Artificial Intelligence",
