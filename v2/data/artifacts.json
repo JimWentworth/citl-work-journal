@@ -6101,7 +6101,7 @@
     },
     {
       "id": "citl:Studio/ai-integration-activity.html",
-      "project_id": null,
+      "project_id": "summer-ai-studio",
       "title": "8 Lenses for AI Integration — Summer AI Studio",
       "type": "HTML",
       "collection": "Studio",
@@ -6123,7 +6123,7 @@
     },
     {
       "id": "citl:Studio/Summer_AI_Studio_Outcomes.html",
-      "project_id": null,
+      "project_id": "summer-ai-studio",
       "title": "A Field Guide to AI in the Classroom — Summer AI Studio 2026 — Illinois",
       "type": "HTML",
       "collection": "Studio",
@@ -6144,7 +6144,7 @@
     },
     {
       "id": "citl:Studio/Summer_AI_Studio_Outcomes_2026.html",
-      "project_id": null,
+      "project_id": "summer-ai-studio",
       "title": "AI in the Classroom",
       "type": "HTML",
       "collection": "Studio",
@@ -6166,7 +6166,7 @@
     },
     {
       "id": "citl:Studio/Summer_AI_Studio_Outcomes_final.html",
-      "project_id": null,
+      "project_id": "summer-ai-studio",
       "title": "AI in the Classroom — Summer AI Studio 2026 — Illinois",
       "type": "HTML",
       "collection": "Studio",
@@ -6187,7 +6187,7 @@
     },
     {
       "id": "citl:Studio/integration-design-assignment.html",
-      "project_id": null,
+      "project_id": "summer-ai-studio",
       "title": "Integration Design Assignment",
       "type": "HTML",
       "collection": "Studio",
@@ -6208,7 +6208,7 @@
     },
     {
       "id": "citl:Studio/marginalia.html",
-      "project_id": null,
+      "project_id": "summer-ai-studio",
       "title": "Marginalia",
       "type": "HTML",
       "collection": "Studio",
@@ -6229,7 +6229,7 @@
     },
     {
       "id": "citl:Studio/Summer_AI_Studio_Participant_Survey_Results_2026.html",
-      "project_id": null,
+      "project_id": "summer-ai-studio",
       "title": "Participant Survey Results | Summer AI Studio 2026",
       "type": "HTML",
       "collection": "Studio",
@@ -6250,7 +6250,7 @@
     },
     {
       "id": "citl:Studio/sandbox-activity-new.html",
-      "project_id": null,
+      "project_id": "summer-ai-studio",
       "title": "Sandbox Activity New",
       "type": "HTML",
       "collection": "Studio",
@@ -6271,7 +6271,7 @@
     },
     {
       "id": "citl:Studio/start-with-your-context.html",
-      "project_id": null,
+      "project_id": "summer-ai-studio",
       "title": "Start With Your Context",
       "type": "HTML",
       "collection": "Studio",
@@ -6292,7 +6292,7 @@
     },
     {
       "id": "citl:Studio/AI-Studio-Survey-Results.html",
-      "project_id": null,
+      "project_id": "summer-ai-studio",
       "title": "Summer AI Studio Results",
       "type": "HTML",
       "collection": "Studio",
@@ -6313,7 +6313,7 @@
     },
     {
       "id": "citl:Studio/ai-sandbox-activity.html",
-      "project_id": null,
+      "project_id": "summer-ai-studio",
       "title": "Summer AI Studio — AI Sandbox",
       "type": "HTML",
       "collection": "Studio",
@@ -6334,7 +6334,7 @@
     },
     {
       "id": "citl:Studio/strategy_to_prototype.html",
-      "project_id": null,
+      "project_id": "summer-ai-studio",
       "title": "Summer AI Studio — From Strategy to Prototype",
       "type": "HTML",
       "collection": "Studio",
@@ -6355,7 +6355,7 @@
     },
     {
       "id": "citl:Studio/no_ai_presentation_guide.html",
-      "project_id": null,
+      "project_id": "summer-ai-studio",
       "title": "Summer AI Studio — Presentation Guide",
       "type": "HTML",
       "collection": "Studio",
@@ -11774,7 +11774,10 @@
       "review_status": "approved",
       "visibility": "public",
       "group_id": "purpose:conference-presentations",
-      "display": "standard"
+      "display": "standard",
+      "related_project_ids": [
+        "ai-fluency"
+      ]
     },
     {
       "id": "drive:148aJfPXiqJCY2Dyre8zKgUedL4JkzURV",
