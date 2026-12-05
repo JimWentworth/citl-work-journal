@@ -13426,7 +13426,7 @@
     {
       "id": "artifact-notebooklm-20688444-6bc8-49e0-8ee2-a4484f4d2509",
       "title": "Gemini Notebooks",
-      "description": "Two registered Google NotebookLM notebooks; titles and contents pending verification.",
+      "description": "Three registered NotebookLM notebooks, including a publicly viewable slide deck on assessing student learning in the age of AI.",
       "type": "NotebookLM collection",
       "collection": "Gemini Notebooks",
       "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/gemini-notebooks.html",
@@ -13435,12 +13435,12 @@
       "year": null,
       "projects": [],
       "url": "../artifacts/index.html#artifact-notebooklm-20688444-6bc8-49e0-8ee2-a4484f4d2509",
-      "search_text": "Gemini Notebooks Google NotebookLM notebook collection",
+      "search_text": "Gemini Notebooks Google NotebookLM notebook collection Assessing Student Learning in the Age of Artificial Intelligence Assessing What Students Know in the Age of AI assessment design independent learning AI fluency CITL slide deck",
       "display": "standard",
       "pin_order": 0,
       "thumbnail": "../thumbnails/gemini-notebooks.svg",
       "discovered_date": "2026-12-05",
-      "access_status": "User-supplied link; original permissions unchanged; contents not verified",
+      "access_status": "Public assessment slide deck verified signed out; full notebooks require Google sign-in",
       "source_links": [
         {
           "title": "Gemini Notebook 1",
@@ -13449,6 +13449,14 @@
         {
           "title": "Gemini Notebook 2",
           "url": "https://notebook.google.com/notebook/844e36cd-780d-4ea5-8246-60c5b866f538"
+        },
+        {
+          "title": "Assessing Student Learning in the Age of Artificial Intelligence",
+          "url": "https://notebook.google.com/notebook/48e6251b-8aec-4006-9a56-e275a408923b"
+        },
+        {
+          "title": "Assessing Learning in the Age of AI — public slide deck",
+          "url": "https://notebooklm.link.google/5QnMgsiCxDyP"
         }
       ]
     }
