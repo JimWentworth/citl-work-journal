@@ -549,7 +549,7 @@
         "Build seminar slides, participant resource access and rehearsal plan"
       ],
       "key_artifact_ids": [
-        "artifact-drive-1J5n_h29vnilt2uf180NlNM3nh6b11cUD"
+        "artifact-drive-1J5n-h29vnilt2uf180NlNM3nh6b11cUD"
       ],
       "snapshot_updated": "2026-12-05",
       "session_agenda": [
@@ -14027,14 +14027,14 @@
       "access_status": "Public page text verified"
     },
     {
-      "id": "artifact-drive-1J5n_h29vnilt2uf180NlNM3nh6b11cUD",
+      "id": "artifact-drive-1J5n-h29vnilt2uf180NlNM3nh6b11cUD",
       "title": "AAC&U — Faculty Engagement Seminar Proposal",
       "description": "Proposal for a 75-minute interactive seminar adapting the Summer AI Studio faculty engagement model. Includes the AI Lenses Activity, Course Design Sprint, learning outcomes, preliminary evidence and plans for a transferable Facilitator’s Workshop Kit.",
       "type": "Word",
       "collection": "Conference presentations",
       "source_platform": "Google Drive",
       "destination": "https://docs.google.com/document/d/1J5n_h29vnilt2uf180NlNM3nh6b11cUD/edit",
-      "url": "../artifacts/index.html#artifact-drive-1J5n_h29vnilt2uf180NlNM3nh6b11cUD",
+      "url": "../artifacts/index.html#artifact-drive-1J5n-h29vnilt2uf180NlNM3nh6b11cUD",
       "date": null,
       "year": null,
       "projects": [
@@ -14146,7 +14146,7 @@
       "value": 75,
       "unit": "minutes",
       "basis": "Proposal design specification, not a completed deliverable or outcome.",
-      "source_artifact_id": "artifact-drive-1J5n_h29vnilt2uf180NlNM3nh6b11cUD"
+      "source_artifact_id": "artifact-drive-1J5n-h29vnilt2uf180NlNM3nh6b11cUD"
     },
     {
       "id": "aac-u-plan-1",
@@ -14155,7 +14155,7 @@
       "value": 2,
       "unit": "activities",
       "basis": "Proposal design specification, not a completed deliverable or outcome.",
-      "source_artifact_id": "artifact-drive-1J5n_h29vnilt2uf180NlNM3nh6b11cUD"
+      "source_artifact_id": "artifact-drive-1J5n-h29vnilt2uf180NlNM3nh6b11cUD"
     },
     {
       "id": "aac-u-plan-2",
@@ -14164,7 +14164,7 @@
       "value": 5,
       "unit": "outcomes",
       "basis": "Proposal design specification, not a completed deliverable or outcome.",
-      "source_artifact_id": "artifact-drive-1J5n_h29vnilt2uf180NlNM3nh6b11cUD"
+      "source_artifact_id": "artifact-drive-1J5n-h29vnilt2uf180NlNM3nh6b11cUD"
     },
     {
       "id": "aac-u-plan-3",
@@ -14173,7 +14173,7 @@
       "value": 8,
       "unit": "components",
       "basis": "Proposal design specification, not a completed deliverable or outcome.",
-      "source_artifact_id": "artifact-drive-1J5n_h29vnilt2uf180NlNM3nh6b11cUD"
+      "source_artifact_id": "artifact-drive-1J5n-h29vnilt2uf180NlNM3nh6b11cUD"
     }
   ]
 }
