@@ -1,0 +1,48 @@
+import { chromium } from 'playwright';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+const base=process.env.SITE_URL||'http://127.0.0.1:8765/';
+const data=JSON.parse(await fs.readFile(process.env.REGISTRY||'data/journal.json','utf8'));
+const eligible=data.artifacts.filter(a=>!['hidden','archived'].includes(a.display));
+const browser=await chromium.launch({headless:true});
+const page=await browser.newPage();
+const errors=[];page.on('pageerror',e=>errors.push(e.message));
+const sorted=a=>a.slice().sort();
+const ids=()=>page.locator('article[id^="artifact-"]:not([hidden])').evaluateAll(els=>els.map(e=>e.id));
+async function expectRecords(expected,label){
+ await page.waitForFunction(n=>document.getElementById('global-count')?.textContent===n+' matching artifacts',expected.length);
+ assert.deepEqual(sorted(await ids()),sorted(expected.map(a=>a.id)),label);
+ console.log('PASS '+label+' ('+expected.length+')');
+}
+async function reset(){await page.locator('#global-reset').click();}
+try{
+ await page.goto(new URL('artifacts/index.html',base).href);
+ await expectRecords(eligible,'initial registry parity and canonical data mode');
+ assert.equal(await page.locator('article[id^="artifact-"]').count(),data.artifacts.length);
+ assert.equal(await page.locator('#journal-default details[open]').count(),0,'initial groups collapsed');
+ assert.match(await page.locator('label').filter({has:page.locator('#global-collection')}).innerText(),/^Category\b/);
+ assert.equal(await page.locator('#global-collection option[value=""]').textContent(),'All categories');
+ for(const [selector,values,match] of [
+ ['#global-platform',[...new Set(eligible.map(a=>a.source_platform).filter(Boolean))],(a,v)=>a.source_platform===v],
+ ['#global-project',data.projects.map(p=>p.id),(a,v)=>a.projects.includes(v)],
+ ['#global-year',[...new Set(eligible.map(a=>a.year).filter(Boolean).map(String))],(a,v)=>String(a.year)===v],
+ ['#global-collection',[...new Set(eligible.map(a=>a.collection).filter(Boolean))],(a,v)=>a.collection===v],
+ ['#global-type',[...new Set(eligible.map(a=>a.type).filter(v=>v&&v.length<40))],(a,v)=>a.type===v]
+ ]){
+ for(const value of values){await reset();await page.locator(selector).selectOption(value);await expectRecords(eligible.filter(a=>match(a,value)),selector+' '+value);}
+ }
+ const sample=eligible.find(a=>a.source_platform&&a.collection&&a.projects.length&&a.year);
+ if(sample){await reset();await page.locator('#global-platform').selectOption(sample.source_platform);await page.locator('#global-collection').selectOption(sample.collection);await page.locator('#global-project').selectOption(sample.projects[0]);await page.locator('#global-year').selectOption(String(sample.year));await expectRecords(eligible.filter(a=>a.source_platform===sample.source_platform&&a.collection===sample.collection&&a.projects.includes(sample.projects[0])&&String(a.year)===String(sample.year)),'combined filters');}
+ await reset();await page.locator('#global-query').fill('zzqnonexistentartifactzzq');await expectRecords([],'no search results');assert.equal(await page.locator('#artifact-empty').isVisible(),true);
+ await reset();await expectRecords(eligible,'clear filters');
+ const target=eligible.find(a=>a.display==='standard');
+ if(target){await page.goto(new URL('artifacts/index.html#'+target.id,base).href);await page.locator('#'+target.id).waitFor({state:'visible'});console.log('PASS artifact deep link');}
+ for(const route of ['artifacts/gemini-notebooks.html','artifacts/spotify.html','artifacts/presentations.html','projects/index.html','reports/index.html']){
+ const response=await page.goto(new URL(route,base).href);assert.ok(response?.ok(),route);assert.ok(await page.locator('h1').count(),route);console.log('PASS page '+route);
+ }
+ for(const [route,id,expected] of [['reports/index.html','report-data',data],['projects/index.html','project-data',data.projects]]){
+ await page.goto(new URL(route,base).href);const actual=JSON.parse(await page.locator('#'+id).textContent());assert.deepEqual(actual,expected,route);console.log('PASS snapshot '+route);
+ }
+ assert.deepEqual(errors,[],'uncaught browser errors');
+ console.log('Browser parity tests passed.');
+}finally{await browser.close();}
