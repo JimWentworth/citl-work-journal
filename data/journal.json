@@ -471,6 +471,26 @@
   ],
   "artifacts": [
     {
+      "id": "artifact-video-learning-brain-metacognition",
+      "title": "The Learning Brain — Metacognition (Video)",
+      "description": "A 2-minute, 20-second video on metacognition from The Learning Brain series.",
+      "type": "Video",
+      "date": null,
+      "year": null,
+      "projects": [
+        "learning-brain"
+      ],
+      "collection": "The Learning Brain",
+      "url": "../artifacts/index.html#artifact-video-learning-brain-metacognition",
+      "search_text": "the learning brain metacognition learning science google vids video",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "destination": "https://docs.google.com/videos/d/1AYH8qEDignwp3D9Hp03A0ysDInbmUv_rlvoOzC-rC1k/play",
+      "source_platform": "Google Drive",
+      "discovered_date": "2026-12-05"
+    },
+    {
       "title": "8 Lenses for AI Integration — Summer AI Studio",
       "description": null,
       "type": "HTML",
