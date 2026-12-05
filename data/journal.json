@@ -13426,7 +13426,7 @@
     {
       "id": "artifact-notebooklm-20688444-6bc8-49e0-8ee2-a4484f4d2509",
       "title": "Gemini Notebooks",
-      "description": "Three NotebookLM notebooks with public companion slide decks on AI-era assessment, CITL workplace operations, and feedback from the Generative AI Fluency training pilot.",
+      "description": "Four NotebookLM notebooks with public companion decks on assessment in the age of AI, CITL workplace operations, AI Fluency pilot feedback, and managed retreat in New Orleans.",
       "type": "NotebookLM collection",
       "collection": "Gemini Notebooks",
       "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/gemini-notebooks.html",
@@ -13435,12 +13435,12 @@
       "year": null,
       "projects": [],
       "url": "../artifacts/index.html#artifact-notebooklm-20688444-6bc8-49e0-8ee2-a4484f4d2509",
-      "search_text": "Gemini Notebooks Google NotebookLM notebook collection Assessing Student Learning in the Age of Artificial Intelligence Assessing What Students Know in the Age of AI assessment design independent learning AI fluency CITL slide deck CITL Operations and Workplace Policies Handbook CITL Employee Operating System staff handbook workplace operations Generative AI Fluency Training Feedback Analysis Report Architecting AI Fluency training pilot participant feedback course evaluation",
+      "search_text": "Gemini Notebooks Google NotebookLM notebook collection Assessing Student Learning in the Age of Artificial Intelligence Assessing What Students Know in the Age of AI assessment design independent learning AI fluency CITL slide deck CITL Operations and Workplace Policies Handbook CITL Employee Operating System staff handbook workplace operations Generative AI Fluency Training Feedback Analysis Report Architecting AI Fluency training pilot participant feedback course evaluation The Terminal Tide: New Orleans and the Managed Retreat New Orleans Point of No Return coastal adaptation sea-level rise wetland loss relocation",
       "display": "standard",
       "pin_order": 0,
       "thumbnail": "../thumbnails/gemini-notebooks.svg",
       "discovered_date": "2026-12-05",
-      "access_status": "Three public companion slide decks verified signed out; full notebooks require Google sign-in",
+      "access_status": "Four public companion slide decks verified signed out; full notebooks require Google sign-in",
       "source_links": [
         {
           "title": "Generative AI Fluency Training Feedback Analysis Report",
@@ -13465,6 +13465,14 @@
         {
           "title": "Assessing Learning in the Age of AI — public slide deck",
           "url": "https://notebooklm.link.google/5QnMgsiCxDyP"
+        },
+        {
+          "title": "The Terminal Tide: New Orleans and the Managed Retreat",
+          "url": "https://notebook.google.com/notebook/a6e0ef4a-18d4-418a-9a98-c0b1a078c58b"
+        },
+        {
+          "title": "New Orleans Point of No Return — public slide deck",
+          "url": "https://notebooklm.link.google/3iZZLQmDyZO8"
         }
       ]
     }
