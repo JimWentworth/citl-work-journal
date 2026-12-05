@@ -47,6 +47,23 @@ try{
  for(const [route,id,expected] of [['reports/index.html','report-data',data],['projects/index.html','project-data',data.projects]]){
  await page.goto(new URL(route,base).href);const actual=JSON.parse(await page.locator('#'+id).textContent());assert.deepEqual(actual,expected,route);console.log('PASS snapshot '+route);
  }
+
+ const conference=data.projects.find(p=>p.id==='aac-u-presentation');
+ if(conference?.dashboard_type==='visual'&&conference.session_agenda?.length){
+  for(const route of ['projects/aac-u-presentation.html','projects/detail.html?id=aac-u-presentation']){
+   const response=await page.goto(new URL(route,base).href);assert.ok(response?.ok(),route);
+   await page.locator('.project-conference-cover img').waitFor({state:'visible'});
+   await page.waitForFunction(()=>{const i=document.querySelector('.project-conference-cover img');return i?.complete&&i.naturalWidth>0});
+   assert.deepEqual(await page.locator('.project-visual-dashboard > .visual-stats strong').allTextContents(),[String(conference.session_agenda.reduce((n,a)=>n+a.minutes,0)),'2',String(conference.learning_outcomes.length),String(conference.deliverables.length)]);
+   assert.equal(await page.locator('.project-agenda-bar > div').count(),conference.session_agenda.length);
+   assert.equal(await page.locator('.project-agenda-list li').count(),conference.session_agenda.length);
+   assert.ok(await page.getByRole('heading',{name:'Facilitator’s Workshop Kit',exact:true}).isVisible());
+   assert.ok(await page.getByRole('heading',{name:'Proposed participant learning outcomes',exact:true}).isVisible());
+   assert.ok(await page.getByRole('heading',{name:'Registered artifacts',exact:true}).isVisible());
+   assert.ok(await page.getByRole('link',{name:'AAC&U — Faculty Engagement Seminar Proposal',exact:true}).isVisible());
+   console.log('PASS complete AAC&U landing page '+route);
+  }
+ }
  assert.deepEqual(errors,[],'uncaught browser errors');
  console.log('Browser parity tests passed.');
 }finally{await browser.close();}
