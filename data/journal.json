@@ -13776,7 +13776,9 @@
       "thumbnail": "../thumbnails/artifact-claude-Y3zdTPbeuXcAjLjj5LFsLS.jpg",
       "date": null,
       "year": null,
-      "projects": [],
+      "projects": [
+        "curriculum-coordination"
+      ],
       "discovered_date": "2026-12-05",
       "date_basis": "Original creation date unknown",
       "access_status": "Rendered in a signed-out browser on 2026-12-05"
