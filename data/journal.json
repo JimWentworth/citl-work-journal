@@ -513,35 +513,95 @@
     },
     {
       "id": "professional-journal",
-      "name": "Professional weekly journal",
+      "name": "Weekly Journal",
       "category": "Professional documentation",
       "status": "development",
       "display": "standard",
-      "objective": "Create a searchable, maintainable record of professional work and its supporting evidence.",
-      "progress": "Weekly journal, project registry and artifact library established; public records are drawn from reviewed resources across platforms.",
-      "next_steps": "Complete discovery, strengthen project associations, validate reporting and maintain a private review workflow.",
+      "objective": "Maintain a searchable, evidence-grounded professional record that captures weekly work, preserves reusable artifacts, tracks project development and supports contextual reporting for leadership.",
+      "progress": "The central registry, searchable artifact library, generated project dashboards, reviewed weekly capture workflow and report interface are established. Browser deployment checks are in place. Artifact discovery and classification continue; authenticated direct publishing remains a separate prototype and is not operational.",
+      "next_steps": "Demonstrate a reliable reviewed capture-to-report workflow by December 14, 2026, with routine use targeted for January 2027. Historical completeness is not an MVP release gate.",
       "workstreams": [
         {
-          "title": "Artifact inventory and discovery",
+          "title": "Central registry and generated site",
+          "status": "Ongoing"
+        },
+        {
+          "title": "Artifact discovery and metadata quality",
           "status": "Development"
         },
         {
-          "title": "Project dashboards and editing",
+          "title": "Project dashboards and artifact associations",
           "status": "Development"
         },
         {
-          "title": "Reporting and weekly review",
+          "title": "Weekly capture and contextual reporting",
           "status": "Development"
+        },
+        {
+          "title": "Authenticated publishing and operational readiness",
+          "status": "Exploration"
         }
       ],
       "next_actions": [
-        "Complete reviewed publication workflow",
-        "Reconcile artifact associations",
-        "Validate reporting and end-to-end usability"
+        "Reconcile project associations and metadata for discovered artifacts",
+        "Capture verified thumbnails and distinguish source dates from registration dates",
+        "Complete an approved weekly review-to-publication round trip",
+        "Verify reporting, accessibility and retrieval workflows for the December 14 demonstration",
+        "Resolve authenticated publishing dependencies before enabling direct writes",
+        "Backfill historical work after the operational workflow is stable"
       ],
       "key_artifact_ids": [],
-      "milestones": [],
-      "snapshot_updated": "2026-12-05"
+      "milestones": [
+        {
+          "date": "2026-12-04",
+          "title": "Weekly journal creation and cross-repository evidence test documented",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-12-05",
+          "title": "Central registry and browser parity checks established",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-12-05",
+          "title": "Visual dashboards enabled across all seven active projects",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Target feature freeze",
+          "status": "Planned"
+        },
+        {
+          "date": "2026-12-14",
+          "title": "MVP demonstration",
+          "status": "Planned"
+        },
+        {
+          "date": "2027-01",
+          "title": "Routine operational use",
+          "status": "Planned"
+        }
+      ],
+      "snapshot_updated": "2026-12-05",
+      "dashboard_type": "visual",
+      "registry_monitor": true,
+      "metric_targets": [
+        "Retrieval success",
+        "Weekly review effort",
+        "Reporting accuracy",
+        "Approved publication workflow reliability"
+      ],
+      "registry_baseline": {
+        "label": "Initial inventory recorded in DEVELOPMENT.md",
+        "date": "2026-12-05",
+        "artifacts": 516,
+        "associated": 160,
+        "dated": 16,
+        "activities": 23,
+        "weeks": 5,
+        "unassigned_activities": 11
+      }
     },
     {
       "id": "presentations",
