@@ -11557,6 +11557,359 @@
       "group_id": "purpose:ai-literacy",
       "project_id": null,
       "display": "standard"
+    },
+    {
+      "id": "drive:1qApay19I7mTSZDGWIDCKzylvTXM8-zwrgVAZyVdOn3k",
+      "title": "AI for Learning and Intellectual Inquiry — OLLI",
+      "type": "Google Slides",
+      "collection": "AI literacy",
+      "project_id": null,
+      "description": "Lifelong learning session on AI tutoring, summarizing, research, source evaluation and study guides.",
+      "created_date": "2026-07-22",
+      "tags": [
+        "AI literacy",
+        "presentation",
+        "2026"
+      ],
+      "source": {
+        "platform": "Google Drive",
+        "file_id": "1qApay19I7mTSZDGWIDCKzylvTXM8-zwrgVAZyVdOn3k"
+      },
+      "candidate_url": "https://docs.google.com/presentation/d/1qApay19I7mTSZDGWIDCKzylvTXM8-zwrgVAZyVdOn3k/edit",
+      "live_url": "https://docs.google.com/presentation/d/1qApay19I7mTSZDGWIDCKzylvTXM8-zwrgVAZyVdOn3k/edit",
+      "url_status": "verified",
+      "verification_basis": "Drive content text reviewed and anyone-reader permission confirmed; original file creation date",
+      "preview_type": "text",
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:ai-literacy",
+      "display": "standard"
+    },
+    {
+      "id": "drive:1uelUOYi-shga_X-El8iC3gbKJpp0Z0gPX8d4gVur40M",
+      "title": "Hands-On Introduction to Generative AI",
+      "type": "Google Slides",
+      "collection": "Faculty development",
+      "project_id": null,
+      "description": "Workshop covering AI fundamentals, prompting, NotebookLM, deep research, multimodal tools and vibe coding.",
+      "created_date": "2026-06-07",
+      "tags": [
+        "Faculty development",
+        "presentation",
+        "2026"
+      ],
+      "source": {
+        "platform": "Google Drive",
+        "file_id": "1uelUOYi-shga_X-El8iC3gbKJpp0Z0gPX8d4gVur40M"
+      },
+      "candidate_url": "https://docs.google.com/presentation/d/1uelUOYi-shga_X-El8iC3gbKJpp0Z0gPX8d4gVur40M/edit",
+      "live_url": "https://docs.google.com/presentation/d/1uelUOYi-shga_X-El8iC3gbKJpp0Z0gPX8d4gVur40M/edit",
+      "url_status": "verified",
+      "verification_basis": "Drive content text reviewed and anyone-reader permission confirmed; original file creation date",
+      "preview_type": "text",
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:faculty-development",
+      "display": "standard"
+    },
+    {
+      "id": "drive:1XDQ2GK3qxhYWdkqBc5FvOPrFMunIo9WFx96AidA13Jw",
+      "title": "Supporting Student Success with AI",
+      "type": "Google Slides",
+      "collection": "Teaching and learning",
+      "project_id": null,
+      "description": "Summer of AI presentation on student AI fluency, evaluation and learning activities.",
+      "created_date": "2025-06-09",
+      "tags": [
+        "Teaching and learning",
+        "presentation",
+        "2025"
+      ],
+      "source": {
+        "platform": "Google Drive",
+        "file_id": "1XDQ2GK3qxhYWdkqBc5FvOPrFMunIo9WFx96AidA13Jw"
+      },
+      "candidate_url": "https://docs.google.com/presentation/d/1XDQ2GK3qxhYWdkqBc5FvOPrFMunIo9WFx96AidA13Jw/edit",
+      "live_url": "https://docs.google.com/presentation/d/1XDQ2GK3qxhYWdkqBc5FvOPrFMunIo9WFx96AidA13Jw/edit",
+      "url_status": "verified",
+      "verification_basis": "Drive content text reviewed and anyone-reader permission confirmed; original file creation date",
+      "preview_type": "text",
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:teaching-and-learning",
+      "display": "standard"
+    },
+    {
+      "id": "drive:11grs4tIaGBPYbhSlkEEuglrPmbwJ5kzq",
+      "title": "AI, Writing, and Academic Judgment — Asian American Studies",
+      "type": "PowerPoint",
+      "collection": "Departmental workshops",
+      "project_id": null,
+      "description": "Workshop on generative AI, authorship, independent writing and assessment.",
+      "created_date": "2026-11-18",
+      "tags": [
+        "Departmental workshops",
+        "presentation",
+        "2026"
+      ],
+      "source": {
+        "platform": "Google Drive",
+        "file_id": "11grs4tIaGBPYbhSlkEEuglrPmbwJ5kzq"
+      },
+      "candidate_url": "https://docs.google.com/presentation/d/11grs4tIaGBPYbhSlkEEuglrPmbwJ5kzq/edit",
+      "live_url": "https://docs.google.com/presentation/d/11grs4tIaGBPYbhSlkEEuglrPmbwJ5kzq/edit",
+      "url_status": "verified",
+      "verification_basis": "Drive content text reviewed and anyone-reader permission confirmed; original file creation date",
+      "preview_type": "text",
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:departmental-workshops",
+      "display": "standard"
+    },
+    {
+      "id": "drive:1Oi27Zmt9oyOw02vpIIUZp8tOa4vF9sAT",
+      "title": "Generative AI: Concerns, Opportunities & Best Practices — Social Work",
+      "type": "PowerPoint",
+      "collection": "Departmental workshops",
+      "project_id": null,
+      "description": "Campus AI tools, data guidelines, instructional innovation and evidence of learning.",
+      "created_date": "2026-08-16",
+      "tags": [
+        "Departmental workshops",
+        "presentation",
+        "2026"
+      ],
+      "source": {
+        "platform": "Google Drive",
+        "file_id": "1Oi27Zmt9oyOw02vpIIUZp8tOa4vF9sAT"
+      },
+      "candidate_url": "https://docs.google.com/presentation/d/1Oi27Zmt9oyOw02vpIIUZp8tOa4vF9sAT/edit",
+      "live_url": "https://docs.google.com/presentation/d/1Oi27Zmt9oyOw02vpIIUZp8tOa4vF9sAT/edit",
+      "url_status": "verified",
+      "verification_basis": "Drive content text reviewed and anyone-reader permission confirmed; original file creation date",
+      "preview_type": "text",
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:departmental-workshops",
+      "display": "standard"
+    },
+    {
+      "id": "drive:1WrLUtcvOB_5MAqTnjcLJhrrBDVN62AJn",
+      "title": "AI Course Design Workflows",
+      "type": "PowerPoint",
+      "collection": "Instructional design",
+      "project_id": null,
+      "description": "Course design workflows using projects, grounded sources, Canvas and course cartridges.",
+      "created_date": "2026-06-11",
+      "tags": [
+        "Instructional design",
+        "presentation",
+        "2026"
+      ],
+      "source": {
+        "platform": "Google Drive",
+        "file_id": "1WrLUtcvOB_5MAqTnjcLJhrrBDVN62AJn"
+      },
+      "candidate_url": "https://docs.google.com/presentation/d/1WrLUtcvOB_5MAqTnjcLJhrrBDVN62AJn/edit",
+      "live_url": "https://docs.google.com/presentation/d/1WrLUtcvOB_5MAqTnjcLJhrrBDVN62AJn/edit",
+      "url_status": "verified",
+      "verification_basis": "Drive content text reviewed and anyone-reader permission confirmed; original file creation date",
+      "preview_type": "text",
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:instructional-design",
+      "display": "standard"
+    },
+    {
+      "id": "drive:1pLJhLKtRowQ0Fwm_0_OevGMB0v-Bf0B5",
+      "title": "Beyond the Chatbot — Generative AI Fluency Certificate",
+      "type": "PowerPoint",
+      "collection": "AI Fluency Certificate",
+      "project_id": "ai-fluency",
+      "description": "Overview of the certificate, responsible fluency, learning pathways and intentional design.",
+      "created_date": "2026-06-04",
+      "tags": [
+        "AI Fluency Certificate",
+        "presentation",
+        "2026"
+      ],
+      "source": {
+        "platform": "Google Drive",
+        "file_id": "1pLJhLKtRowQ0Fwm_0_OevGMB0v-Bf0B5"
+      },
+      "candidate_url": "https://docs.google.com/presentation/d/1pLJhLKtRowQ0Fwm_0_OevGMB0v-Bf0B5/edit",
+      "live_url": "https://docs.google.com/presentation/d/1pLJhLKtRowQ0Fwm_0_OevGMB0v-Bf0B5/edit",
+      "url_status": "verified",
+      "verification_basis": "Drive content text reviewed and anyone-reader permission confirmed; original file creation date",
+      "preview_type": "text",
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:ai-fluency-certificate",
+      "display": "standard"
+    },
+    {
+      "id": "drive:1sfuYVfDhsOGp2tF4T8QiW6Ub6MP_lNPb",
+      "title": "GenAI for Course Design — Lincoln Legacy Teaching & Learning Conference 2026",
+      "type": "PowerPoint",
+      "collection": "Conference presentations",
+      "project_id": "presentations",
+      "description": "Building the Generative AI Fluency Certificate: pilot design, AI-supported production and lessons learned.",
+      "created_date": "2026-05-19",
+      "tags": [
+        "Conference presentations",
+        "presentation",
+        "2026",
+        "AI Fluency Certificate",
+        "conference"
+      ],
+      "source": {
+        "platform": "Google Drive",
+        "file_id": "1sfuYVfDhsOGp2tF4T8QiW6Ub6MP_lNPb"
+      },
+      "candidate_url": "https://docs.google.com/presentation/d/1sfuYVfDhsOGp2tF4T8QiW6Ub6MP_lNPb/edit",
+      "live_url": "https://docs.google.com/presentation/d/1sfuYVfDhsOGp2tF4T8QiW6Ub6MP_lNPb/edit",
+      "url_status": "verified",
+      "verification_basis": "Drive content text reviewed and anyone-reader permission confirmed; original file creation date",
+      "preview_type": "text",
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:conference-presentations",
+      "display": "standard"
+    },
+    {
+      "id": "drive:148aJfPXiqJCY2Dyre8zKgUedL4JkzURV",
+      "title": "Creating and Using Custom AI Agents — June 2025",
+      "type": "PowerPoint",
+      "collection": "AI literacy",
+      "project_id": null,
+      "description": "Workshop on locating, evaluating and creating custom AI agents.",
+      "created_date": "2025-06-05",
+      "tags": [
+        "AI literacy",
+        "presentation",
+        "2025"
+      ],
+      "source": {
+        "platform": "Google Drive",
+        "file_id": "148aJfPXiqJCY2Dyre8zKgUedL4JkzURV"
+      },
+      "candidate_url": "https://docs.google.com/presentation/d/148aJfPXiqJCY2Dyre8zKgUedL4JkzURV/edit",
+      "live_url": "https://docs.google.com/presentation/d/148aJfPXiqJCY2Dyre8zKgUedL4JkzURV/edit",
+      "url_status": "verified",
+      "verification_basis": "Drive content text reviewed and anyone-reader permission confirmed; original file creation date",
+      "preview_type": "text",
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:ai-literacy",
+      "display": "standard"
+    },
+    {
+      "id": "drive:11L__qDd0rsONdXv3uV0odt6otiEq0cSh",
+      "title": "Creating and Using Custom AI Agents — July 2025",
+      "type": "PowerPoint",
+      "collection": "AI literacy",
+      "project_id": null,
+      "description": "Later workshop version on custom AI agents and teaching applications.",
+      "created_date": "2025-07-28",
+      "tags": [
+        "AI literacy",
+        "presentation",
+        "2025"
+      ],
+      "source": {
+        "platform": "Google Drive",
+        "file_id": "11L__qDd0rsONdXv3uV0odt6otiEq0cSh"
+      },
+      "candidate_url": "https://docs.google.com/presentation/d/11L__qDd0rsONdXv3uV0odt6otiEq0cSh/edit",
+      "live_url": "https://docs.google.com/presentation/d/11L__qDd0rsONdXv3uV0odt6otiEq0cSh/edit",
+      "url_status": "verified",
+      "verification_basis": "Drive content text reviewed and anyone-reader permission confirmed; original file creation date",
+      "preview_type": "text",
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:ai-literacy",
+      "display": "standard"
+    },
+    {
+      "id": "drive:1fOVo5j465pROS2mYUr1HNFuYst08HpMQ",
+      "title": "An Interactive Introduction to Generative AI — October 2023",
+      "type": "PowerPoint",
+      "collection": "Faculty development",
+      "project_id": null,
+      "description": "Historical introductory AI presentation; tool descriptions reflect the period.",
+      "created_date": "2023-09-29",
+      "tags": [
+        "Faculty development",
+        "presentation",
+        "2023"
+      ],
+      "source": {
+        "platform": "Google Drive",
+        "file_id": "1fOVo5j465pROS2mYUr1HNFuYst08HpMQ"
+      },
+      "candidate_url": "https://docs.google.com/presentation/d/1fOVo5j465pROS2mYUr1HNFuYst08HpMQ/edit",
+      "live_url": "https://docs.google.com/presentation/d/1fOVo5j465pROS2mYUr1HNFuYst08HpMQ/edit",
+      "url_status": "verified",
+      "verification_basis": "Drive content text reviewed and anyone-reader permission confirmed; original file creation date",
+      "preview_type": "text",
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:faculty-development",
+      "display": "standard"
+    },
+    {
+      "id": "drive:1ZAzQeDw6W_TGfLC52J3-h0XnkhMdrqO5",
+      "title": "Graduate Academy — Generative AI for Teaching & Learning (2025)",
+      "type": "PowerPoint",
+      "collection": "Faculty development",
+      "project_id": null,
+      "description": "Introductory AI workshop for graduate educators; filename and title-slide dates differ.",
+      "created_date": "2025-08-19",
+      "tags": [
+        "Faculty development",
+        "presentation",
+        "2025"
+      ],
+      "source": {
+        "platform": "Google Drive",
+        "file_id": "1ZAzQeDw6W_TGfLC52J3-h0XnkhMdrqO5"
+      },
+      "candidate_url": "https://docs.google.com/presentation/d/1ZAzQeDw6W_TGfLC52J3-h0XnkhMdrqO5/edit",
+      "live_url": "https://docs.google.com/presentation/d/1ZAzQeDw6W_TGfLC52J3-h0XnkhMdrqO5/edit",
+      "url_status": "verified",
+      "verification_basis": "Drive content text reviewed and anyone-reader permission confirmed; original file creation date",
+      "preview_type": "text",
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:faculty-development",
+      "display": "standard"
+    },
+    {
+      "id": "drive:1kDX6_LpjR6fNOpYQryme3pMHCTE9KPJ-",
+      "title": "Graduate Academy — Generative AI for Teaching & Learning (2024)",
+      "type": "PowerPoint",
+      "collection": "Faculty development",
+      "project_id": null,
+      "description": "Historical introductory workshop for graduate educators.",
+      "created_date": "2024-01-09",
+      "tags": [
+        "Faculty development",
+        "presentation",
+        "2024"
+      ],
+      "source": {
+        "platform": "Google Drive",
+        "file_id": "1kDX6_LpjR6fNOpYQryme3pMHCTE9KPJ-"
+      },
+      "candidate_url": "https://docs.google.com/presentation/d/1kDX6_LpjR6fNOpYQryme3pMHCTE9KPJ-/edit",
+      "live_url": "https://docs.google.com/presentation/d/1kDX6_LpjR6fNOpYQryme3pMHCTE9KPJ-/edit",
+      "url_status": "verified",
+      "verification_basis": "Drive content text reviewed and anyone-reader permission confirmed; original file creation date",
+      "preview_type": "text",
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "purpose:faculty-development",
+      "display": "standard"
     }
   ],
   "sources": [
