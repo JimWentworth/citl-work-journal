@@ -161,6 +161,13 @@
       "kind": "collection",
       "classification_status": "provisional",
       "basis": "Resource type"
+    },
+    {
+      "id": "citl:Quick-Tips",
+      "name": "Quick Tips",
+      "kind": "collection",
+      "classification_status": "source-defined",
+      "basis": "CITL Quick Tips index"
     }
   ],
   "possible_version_families": [
