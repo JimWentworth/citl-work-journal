@@ -1,0 +1,13 @@
+{
+  "name": "citl-artifact-enrichment",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "login": "node capture.mjs --login",
+    "pilot": "node capture.mjs --pilot",
+    "batch": "node capture.mjs --all"
+  },
+  "dependencies": {
+    "playwright": "^1.51.1"
+  }
+}
