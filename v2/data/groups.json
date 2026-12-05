@@ -269,6 +269,42 @@
       "name": "Learning Brain · Collection overview",
       "kind": "collection",
       "classification_status": "source-defined"
+    },
+    {
+      "id": "purpose:ai-literacy",
+      "name": "AI literacy",
+      "kind": "collection",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "purpose:learning-tools",
+      "name": "Learning tools",
+      "kind": "collection",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "purpose:instructional-design",
+      "name": "Instructional design",
+      "kind": "collection",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "purpose:visual-literacy",
+      "name": "Visual literacy",
+      "kind": "collection",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "purpose:prompt-engineering",
+      "name": "Prompt engineering",
+      "kind": "collection",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "purpose:ai-essentials",
+      "name": "AI Essentials",
+      "kind": "collection",
+      "classification_status": "provisional"
     }
   ],
   "possible_version_families": [
