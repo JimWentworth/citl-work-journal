@@ -7,6 +7,8 @@ if dest == root or root in dest.parents:
 nav = (root / "templates/navigation.html").read_text().strip()
 footer = (root / "templates/footer.html").read_text().strip()
 shutil.copytree(root, dest, dirs_exist_ok=True, ignore=shutil.ignore_patterns(".git", ".github", "__pycache__"))
+from render_records import render
+render(dest)
 pages = [dest / "index.html"]
 for folder in ("archive", "artifacts", "capture", "journal", "projects", "reports"):
     pages.extend(sorted((dest / folder).glob("*.html")))

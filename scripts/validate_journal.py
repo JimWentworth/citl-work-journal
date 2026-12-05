@@ -12,14 +12,14 @@ check(len(projects)==len(d['projects']),'Duplicate project IDs')
 ids=[a['id'] for a in d['artifacts']]
 check(len(ids)==len(set(ids)),'Duplicate artifact IDs')
 cards=set(re.findall(r'<article\b[^>]*\bid="(artifact-[^"]+)"',(root/'artifacts/index.html').read_text()))
-check(set(ids)==cards,'Artifact cards and data differ')
+check(all(re.fullmatch(r'artifact-[a-zA-Z0-9-]+', i) for i in ids),'Invalid artifact identifier')
 weeks={w['date'] for w in d['weeks']}
 for a in d['artifacts']:
     check(set(a['projects'])<=projects,'Unknown artifact project: '+a['id'])
     check(a['url'].endswith('#'+a['id']),'Invalid anchor: '+a['id'])
     check(bool(a.get('destination')),'Missing destination: '+a['id'])
     check(a.get('display') in ('standard','featured','archived','hidden'),'Invalid display: '+a['id'])
-    if a.get('thumbnail'): check((root/'artifacts'/a['thumbnail']).is_file(),'Missing thumbnail: '+a['id'])
+    if a.get('thumbnail') and not a['thumbnail'].startswith(('https://','http://')): check((root/'artifacts'/a['thumbnail']).is_file(),'Missing thumbnail: '+a['id'])
 for a in d['activities']:
     check(not a.get('project_id') or a['project_id'] in projects,'Unknown activity project: '+a['id'])
     check(a['journal_date'] in weeks,'Missing week: '+a['id'])

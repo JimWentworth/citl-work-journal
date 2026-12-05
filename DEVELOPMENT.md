@@ -54,3 +54,5 @@ Demonstration: reconstruct a week of work, retrieve a prior presentation, explor
 - 2026-12-05: Removed project search/category controls; added local project pinning and ordering with reviewed publication export. Added artifact registration drafts (multiple project associations, metadata, duplicate URL check) and shared footer link. No direct public writes from browser; publication integration and browser tests remain pending.
 
 - 2026-12-05: Broadened Presentations to include workshop and other professional presentation materials. Associated 13 previously indexed slide decks and four documented preparation/session activities; delivery remains unverified where not documented. Preserved other project associations and withheld materials.
+
+- 2026-12-05: Build now regenerates artifact cards and report/project snapshots from central data, validates rendered card parity, and refreshes artifact project/year filters. Existing custom project detail pages remain preserved. Approved data edits can add artifact cards without editing source HTML.
