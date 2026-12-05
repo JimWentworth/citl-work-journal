@@ -6,42 +6,60 @@
       "name": "The Learning Brain",
       "category": "Research and experimentation",
       "status": "development",
-      "display": "featured"
+      "display": "featured",
+      "objective": "Develop learning-science resources that explain cognitive mechanisms and connect them to instructional decisions.",
+      "progress": "139 illustrated topic pages across 11 thematic series and 116 accompanying videos are documented in the source repository. Recent journal entries record presentation development and exploration of narrated media.",
+      "next_steps": "Reconcile companion slide decks and videos, review scientific claims and accessibility, and document use and feedback."
     },
     {
       "id": "curriculum-coordination",
       "name": "CITL curriculum coordination",
       "category": "Institutional initiatives",
       "status": "planning",
-      "display": "featured"
+      "display": "featured",
+      "objective": "Improve discovery, coordination and evaluation of CITL professional development offerings.",
+      "progress": "December 4 journal records a workshop discovery audit and December 2 curriculum planning discussion, including a unified catalog, asynchronous materials and follow-up evaluation.",
+      "next_steps": "Develop shared workflow, catalog and evaluation approach with colleagues; distinguish proposed changes from implementation."
     },
     {
       "id": "campus-ai-infrastructure",
       "name": "Campus AI infrastructure",
       "category": "Institutional initiatives",
       "status": "exploration",
-      "display": "standard"
+      "display": "standard",
+      "objective": "Explore secure and scalable institutional support for responsible AI experimentation and deployment.",
+      "progress": "December 4 journal records exploratory discussion of managed model access, agentic AI, shared resources and governance.",
+      "next_steps": "Continue cross-campus collaboration and document decisions, approved infrastructure and implementation milestones."
     },
     {
       "id": "summer-ai-studio",
       "name": "Summer AI Studio",
       "category": "Faculty development",
       "status": "ongoing",
-      "display": "featured"
+      "display": "featured",
+      "objective": "Support faculty experimentation with AI integration in courses and assessment through shared examples and consultation.",
+      "progress": "The journal documents preparation and delivery of the November 9 assessment workshop and a project library of 34 faculty-developed examples. Follow-up communications were prepared for review.",
+      "next_steps": "Connect faculty-developed examples to workshop resources and document implementation and evaluation evidence."
     },
     {
       "id": "ai-fluency",
       "name": "AI Fluency Certificate",
       "category": "AI fluency and literacy",
       "status": "ongoing",
-      "display": "featured"
+      "display": "featured",
+      "objective": "Develop practical, responsible generative AI fluency for campus audiences through modular learning and applied activities.",
+      "progress": "The certificate has a documented pilot and revision process; the registry includes course resources and presentations describing its design. November journal entries document module development and framework-alignment preparation.",
+      "next_steps": "Continue refining learning outcomes, assessments and module resources; document completion and application evidence."
     },
     {
       "id": "professional-journal",
       "name": "Professional weekly journal",
       "category": "Professional documentation",
       "status": "development",
-      "display": "standard"
+      "display": "standard",
+      "objective": "Create a searchable, maintainable record of professional work and its supporting evidence.",
+      "progress": "Weekly journal, project registry and artifact library established; public records are drawn from reviewed resources across platforms.",
+      "next_steps": "Complete discovery, strengthen project associations, validate reporting and maintain a private review workflow."
     },
     {
       "id": "presentations",
@@ -50,7 +68,7 @@
       "status": "ongoing",
       "display": "standard",
       "objective": "Document and organize conference presentations, invited talks, professional symposia and external speaking engagements, with associated slides, handouts and supporting resources.",
-      "progress": "Conference materials identified during the initial Google Drive discovery, including the 2026 UPCEA presentation on AI as co-designer; individual resources await review and classification.",
+      "progress": "A reviewed Lincoln Legacy Teaching & Learning Conference 2026 deck documents AI-assisted development of the AI Fluency Certificate. The UPCEA 2026 AI as Co-Designer deck is identified but withheld pending sharing review.",
       "next_steps": "Review historical conference materials, verify event details and sharing permissions, reconcile presentation versions, and associate approved artifacts with relevant projects."
     }
   ]
