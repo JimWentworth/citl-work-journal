@@ -305,6 +305,36 @@
       "name": "AI Essentials",
       "kind": "collection",
       "classification_status": "provisional"
+    },
+    {
+      "id": "purpose:faculty-development",
+      "name": "Faculty development",
+      "kind": "collection",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "purpose:teaching-and-learning",
+      "name": "Teaching and learning",
+      "kind": "collection",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "purpose:departmental-workshops",
+      "name": "Departmental workshops",
+      "kind": "collection",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "purpose:ai-fluency-certificate",
+      "name": "AI Fluency Certificate",
+      "kind": "collection",
+      "classification_status": "provisional"
+    },
+    {
+      "id": "purpose:conference-presentations",
+      "name": "Conference presentations",
+      "kind": "collection",
+      "classification_status": "provisional"
     }
   ],
   "possible_version_families": [
