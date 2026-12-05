@@ -14272,6 +14272,24 @@
       "destination": "https://jimwentworth.github.io/citl-work-journal/index.html",
       "source_platform": "GitHub",
       "registered_at": "2026-12-05T18:01:36.588Z"
+    },
+    {
+      "id": "artifact-jim-wentworth-professional-portfolio",
+      "title": "Jim Wentworth — Professional Portfolio",
+      "description": "A professional portfolio documenting Jim Wentworth’s work at the University of Illinois Urbana-Champaign and earlier roles, with examples of faculty development, instructional design, learning spaces, and educational technology.",
+      "type": "Website",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "Professional portfolio",
+      "url": "../artifacts/index.html#artifact-jim-wentworth-professional-portfolio",
+      "search_text": "Jim Wentworth professional portfolio Illinois CITL faculty development instructional design learning spaces educational technology",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "destination": "https://wentworth.web.illinois.edu/wentworth2023.html",
+      "source_platform": "University of Illinois",
+      "registered_at": "2026-12-05T18:10:59.813Z"
     }
   ],
   "metrics": [
