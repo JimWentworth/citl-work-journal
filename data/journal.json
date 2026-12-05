@@ -31,7 +31,29 @@
       "display": "featured",
       "objective": "Develop learning-science resources that explain cognitive mechanisms and connect them to instructional decisions.",
       "progress": "139 illustrated topic pages across 11 thematic series and 116 accompanying videos are documented in the source repository. Recent journal entries record presentation development and exploration of narrated media.",
-      "next_steps": "Reconcile companion slide decks and videos, review scientific claims and accessibility, and document use and feedback."
+      "next_steps": "Reconcile companion slide decks and videos, review scientific claims and accessibility, and document use and feedback.",
+      "workstreams": [
+        {
+          "title": "Learning science topic development",
+          "status": "Development"
+        },
+        {
+          "title": "Illustrations and media",
+          "status": "Development"
+        },
+        {
+          "title": "Scientific accuracy and accessibility",
+          "status": "Review"
+        }
+      ],
+      "next_actions": [
+        "Reconcile companion slide decks and videos",
+        "Review scientific claims and accessibility",
+        "Document use and feedback"
+      ],
+      "key_artifact_ids": [],
+      "milestones": [],
+      "snapshot_updated": "2026-12-05"
     },
     {
       "id": "curriculum-coordination",
@@ -78,7 +100,28 @@
       "display": "standard",
       "objective": "Explore secure and scalable institutional support for responsible AI experimentation and deployment.",
       "progress": "December 4 journal records exploratory discussion of managed model access, agentic AI, shared resources and governance.",
-      "next_steps": "Continue cross-campus collaboration and document decisions, approved infrastructure and implementation milestones."
+      "next_steps": "Continue cross-campus collaboration and document decisions, approved infrastructure and implementation milestones.",
+      "workstreams": [
+        {
+          "title": "Managed model access",
+          "status": "Exploration"
+        },
+        {
+          "title": "Agentic AI infrastructure",
+          "status": "Exploration"
+        },
+        {
+          "title": "Shared resources and governance",
+          "status": "Exploration"
+        }
+      ],
+      "next_actions": [
+        "Continue cross-campus collaboration",
+        "Document approved decisions and infrastructure milestones"
+      ],
+      "key_artifact_ids": [],
+      "milestones": [],
+      "snapshot_updated": "2026-12-05"
     },
     {
       "id": "summer-ai-studio",
@@ -88,7 +131,38 @@
       "display": "featured",
       "objective": "Support faculty experimentation with AI integration in courses and assessment through shared examples and consultation.",
       "progress": "The journal documents preparation and delivery of the November 9 assessment workshop and a project library of 34 faculty-developed examples. Follow-up communications were prepared for review.",
-      "next_steps": "Connect faculty-developed examples to workshop resources and document implementation and evaluation evidence."
+      "next_steps": "Connect faculty-developed examples to workshop resources and document implementation and evaluation evidence.",
+      "workstreams": [
+        {
+          "title": "Faculty project collection",
+          "status": "Ongoing"
+        },
+        {
+          "title": "Assessment workshops and resources",
+          "status": "Ongoing"
+        },
+        {
+          "title": "Implementation and evaluation evidence",
+          "status": "Planning"
+        }
+      ],
+      "next_actions": [
+        "Connect faculty examples to workshop resources",
+        "Document implementation and evaluation evidence"
+      ],
+      "key_artifact_ids": [
+        "artifact-578ddf13ec78a3f1",
+        "artifact-4307abd79de9202d",
+        "artifact-7b5a622ada5ca534"
+      ],
+      "milestones": [
+        {
+          "date": "2026-11-09",
+          "title": "Assessment workshop delivered",
+          "status": "Completed"
+        }
+      ],
+      "snapshot_updated": "2026-12-05"
     },
     {
       "id": "ai-fluency",
@@ -98,7 +172,33 @@
       "display": "featured",
       "objective": "Develop practical, responsible generative AI fluency for campus audiences through modular learning and applied activities.",
       "progress": "The certificate has a documented pilot and revision process; the registry includes course resources and presentations describing its design. November journal entries document module development and framework-alignment preparation.",
-      "next_steps": "Continue refining learning outcomes, assessments and module resources; document completion and application evidence."
+      "next_steps": "Continue refining learning outcomes, assessments and module resources; document completion and application evidence.",
+      "workstreams": [
+        {
+          "title": "Module development",
+          "status": "Ongoing"
+        },
+        {
+          "title": "Learning outcomes and assessment",
+          "status": "Development"
+        },
+        {
+          "title": "Framework alignment",
+          "status": "Exploration"
+        }
+      ],
+      "next_actions": [
+        "Refine learning outcomes and assessments",
+        "Review module resources",
+        "Document completion and application evidence"
+      ],
+      "key_artifact_ids": [
+        "artifact-44c4b568afdef90e",
+        "artifact-9f81f6025e95134d",
+        "artifact-09ddc315e43245e8"
+      ],
+      "milestones": [],
+      "snapshot_updated": "2026-12-05"
     },
     {
       "id": "professional-journal",
@@ -108,7 +208,29 @@
       "display": "standard",
       "objective": "Create a searchable, maintainable record of professional work and its supporting evidence.",
       "progress": "Weekly journal, project registry and artifact library established; public records are drawn from reviewed resources across platforms.",
-      "next_steps": "Complete discovery, strengthen project associations, validate reporting and maintain a private review workflow."
+      "next_steps": "Complete discovery, strengthen project associations, validate reporting and maintain a private review workflow.",
+      "workstreams": [
+        {
+          "title": "Artifact inventory and discovery",
+          "status": "Development"
+        },
+        {
+          "title": "Project dashboards and editing",
+          "status": "Development"
+        },
+        {
+          "title": "Reporting and weekly review",
+          "status": "Development"
+        }
+      ],
+      "next_actions": [
+        "Complete reviewed publication workflow",
+        "Reconcile artifact associations",
+        "Validate reporting and end-to-end usability"
+      ],
+      "key_artifact_ids": [],
+      "milestones": [],
+      "snapshot_updated": "2026-12-05"
     },
     {
       "id": "presentations",
@@ -118,7 +240,33 @@
       "display": "standard",
       "objective": "Document conference presentations, invited talks, departmental workshops, faculty development sessions and associated presentation materials. Distinguish preparation from confirmed delivery.",
       "progress": "The artifact registry includes 13 presentation decks, including Lincoln Legacy Conference, departmental workshops, Graduate Academy, OLLI and other faculty development materials. Journal records document preparation and session activity; deck existence does not establish delivery. The UPCEA 2026 AI as Co-Designer deck remains withheld pending sharing review.",
-      "next_steps": "Review historical conference materials, verify event details and sharing permissions, reconcile presentation versions, and associate approved artifacts with relevant projects."
+      "next_steps": "Review historical conference materials, verify event details and sharing permissions, reconcile presentation versions, and associate approved artifacts with relevant projects.",
+      "workstreams": [
+        {
+          "title": "Conference and invited presentations",
+          "status": "Ongoing"
+        },
+        {
+          "title": "Departmental and faculty workshops",
+          "status": "Ongoing"
+        },
+        {
+          "title": "Historical materials reconciliation",
+          "status": "Development"
+        }
+      ],
+      "next_actions": [
+        "Verify event details and delivery status",
+        "Reconcile versions and sharing permissions",
+        "Associate approved supporting resources"
+      ],
+      "key_artifact_ids": [
+        "artifact-09ddc315e43245e8",
+        "artifact-1cdba5fb4f3226f2",
+        "artifact-89bb30396122e69e"
+      ],
+      "milestones": [],
+      "snapshot_updated": "2026-12-05"
     }
   ],
   "activities": [
@@ -208,7 +356,10 @@
       "section": "Asian American Studies workshop — November 16",
       "project_id": "presentations",
       "classification_status": "provisional",
-      "summary": "Faculty development and consultation Developed a 19-slide discipline-specific workshop for the Ethnic and Gender Studies cluster, emphasizing authorship, independent writing, critical evaluation of AI outputs and practical experimentation. Incorporated Gemini Deep Research and NotebookLM activities, faculty examples and a separate departmental policy discussion. Delivery is not established by the recovered records."
+      "summary": "Faculty development and consultation Developed a 19-slide discipline-specific workshop for the Ethnic and Gender Studies cluster, emphasizing authorship, independent writing, critical evaluation of AI outputs and practical experimentation. Incorporated Gemini Deep Research and NotebookLM activities, faculty examples and a separate departmental policy discussion. Delivery is not established by the recovered records.",
+      "artifact_ids": [
+        "artifact-1cdba5fb4f3226f2"
+      ]
     },
     {
       "id": "2026-11-20-4",

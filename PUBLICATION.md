@@ -1,0 +1,11 @@
+# Reviewed publication workflow
+
+The footer Publication review page collects local work drafts, artifact registrations, project drafts, ordering and curation preferences. Select records, copy or export the package, and submit it in the private journal chat. The site has no write credentials and cannot publish automatically.
+
+Before committing: inspect current main and central data; verify public-safe links and content, preserve existing identifiers, detect duplicates, reconcile conflicting drafts, and distinguish manual activities from approved weekly entries.
+
+For project drafts, merge approved project fields rather than replace unrelated metadata. If associated_artifact_ids is supplied, reconcile the project's membership in each artifact.projects array; validate key_artifact_ids as a subset. Do not remove hidden or archived associations merely because a dashboard picker excluded them. Remove the temporary associated_artifact_ids field after normalization.
+
+For new artifacts, allocate a stable unique artifact ID, create the artifact-index anchor, preserve destination, type, optional date, tags, collection and project associations. Never invent dates or thumbnail links. Apply reviewed ordering/curation only to known IDs. Manual work drafts belong in the private weekly review until publication is explicitly approved.
+
+Commit the normalized central dataset, check GitHub Actions and verify the published interface. Keep local drafts until confirmation; clear them manually. Do not commit private review packages to the public repository.
