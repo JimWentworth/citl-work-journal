@@ -61,14 +61,49 @@ def main():
         return '<div class="filters"><label>Search <input type="search" id="query" placeholder="Search titles and descriptions"></label><label>'+esc(label)+' <select id="category"><option value="">All</option>'+''.join('<option>'+esc(o)+'</option>' for o in sorted(set(options)))+'</select></label><p id="count" aria-live="polite"></p></div>'
     def card(heading,body,category="",search=""):
         return '<article class="item" data-category="'+esc(category)+'" data-search="'+esc(search)+'"><h2>'+heading+'</h2>'+body+'</article>'
+    # Preserve original Markdown; enhance only rendered journal presentation.
+    journal_related={
+        ("2026-12-04","the-learning-brain-development"):["learning-brain:site/index.html"],
+        ("2026-11-20","the-learning-brain-november-19"):["learning-brain:site/index.html"],
+        ("2026-12-04","ai-faculty-development-communications-submitted-for-review"):["citl:Studio/Summer_AI_Studio_Outcomes_2026.html"],
+        ("2026-11-13","november-9-assessment-workshop-delivered"):["citl:Studio/Summer_AI_Studio_Outcomes_2026.html"],
+        ("2026-11-06","assessment-workshop-and-project-library-preparation"):["citl:Studio/Summer_AI_Studio_Outcomes_2026.html"],
+    }
+    import hashlib
+    approved_artifacts={a["id"]:a for a in artifacts if a.get("visibility")=="public" and a.get("review_status")=="approved" and a.get("display")!="hidden"}
+    journal_captures=ROOT/"v2-captures"
+    journal_manifest=json.loads((journal_captures/"results.json").read_text()) if (journal_captures/"results.json").exists() else {}
+    def journal_html(d,s,prefix=""):
+        raw=render("\n".join(s.splitlines()[1:]))
+        pieces=re.split(r'(<h2 id="([^"]+)">.*?</h2>)',raw,flags=re.S)
+        result=pieces[0]
+        for i in range(1,len(pieces),3):
+            heading,anchor,body=pieces[i:i+3]
+            thumbs=[]
+            for aid in journal_related.get((d,anchor),[]):
+                a=approved_artifacts.get(aid)
+                c=journal_manifest.get(aid,{})
+                name=c.get("thumbnail")
+                if not a or c.get("status")!="reachable" or not name or not re.fullmatch(r"[a-f0-9]{16}\.jpg",name) or not (journal_captures/name).is_file(): continue
+                (out/"thumbnails").mkdir(exist_ok=True)
+                shutil.copyfile(journal_captures/name,out/"thumbnails"/name)
+                target=prefix+"artifacts/index.html#artifact-"+hashlib.sha256(aid.encode()).hexdigest()[:16]
+                thumbs.append('<a class="journal-thumb" href="'+esc(target)+'"><img loading="lazy" src="'+esc(prefix+"thumbnails/"+name)+'" alt="'+esc(a["title"])+' screenshot"><span>'+esc(a["title"])+'</span></a>')
+            gallery=('<div class="journal-thumbs" aria-label="Related artifact previews">'+''.join(thumbs)+'</div>') if thumbs else ""
+            first=re.match(r'\s*(<p>.*?</p>)(.*)',body,flags=re.S)
+            if first and first.group(2).strip() and (len(re.sub(r"<[^>]+>","",body).split())>=100 or "<ul>" in body or "<ol>" in body):
+                body=first.group(1)+gallery+'<details class="journal-more"><summary>Read full section</summary><div class="journal-expanded">'+first.group(2)+'</div></details>'
+            else: body=body+gallery
+            result+='<section class="journal-section">'+heading+body+'</section>'
+        return result
     for d,s in weeks.items():
-        page("journal/"+d+".html",title(s),render("\n".join(s.splitlines()[1:])),1)
+        page("journal/"+d+".html",title(s),journal_html(d,s,"../"),1)
     recent=list(weeks.items())
     profile='<section class="profile"><p class="role">Associate Director, AI Strategist · Center for Innovation in Teaching &amp; Learning · University of Illinois Urbana-Champaign</p><p>My work focuses on responsible generative AI integration in higher education, faculty development, instructional innovation, and institutional strategy. I collaborate with colleagues across campus to explore emerging technologies, develop learning resources, and support practical applications in teaching and learning.</p><p>This journal is an evolving record of that work: a place to document progress, reconnect with resources I have created, follow projects over time, and reflect on contributions and outcomes. It is a personal professional record rather than an official university publication or an exhaustive account of my work.</p><div class="profile-links">'+link("projects/index.html","Explore projects")+' · '+link("artifacts/index.html","Find artifacts") +'</div></section>'
     home='<div id="journal-default"><span id="journal"></span>'
     if recent:
         d,s=recent[0]
-        home+='<section id="'+esc(d)+'" class="latest"><p class="eyebrow">LATEST WEEK · '+d+'</p><h2>'+link("journal/"+d+".html",title(s))+'</h2>'+render("\n".join(s.splitlines()[1:]))+'</section>'
+        home+='<section id="'+esc(d)+'" class="latest"><p class="eyebrow">LATEST WEEK · '+d+'</p><h2>'+link("journal/"+d+".html",title(s))+'</h2>'+journal_html(d,s)+'</section>'
     home+='<section class="featured-projects"><h2>Featured initiatives</h2><div class="cards">'+''.join(card(link("projects/"+p["id"]+".html",p["name"]),"<p>"+esc(p["category"])+"</p>") for p in projects if p.get("display")=="featured")+'</div></section>'
     home+='<h2>Earlier entries</h2>'+''.join('<p id="'+esc(d)+'">'+link("journal/"+d+".html",title(s))+'</p>' for d,s in recent[1:])
     home+='<p>'+link("archive/index.html","Browse all years")+'</p>'
