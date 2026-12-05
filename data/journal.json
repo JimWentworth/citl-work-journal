@@ -250,29 +250,59 @@
       "status": "exploration",
       "display": "standard",
       "objective": "Explore secure and scalable institutional support for responsible AI experimentation and deployment.",
-      "progress": "December 4 journal records exploratory discussion of managed model access, agentic AI, shared resources and governance.",
+      "progress": "November 30 exploratory meeting considered shared foundations for managed AI model access and agentic tool integration. December 4 journal records cross-campus discussion; an executive briefing draft documents implications for CITL. Proposed architecture, approvals and deployment decisions remain unresolved.",
       "next_steps": "Continue cross-campus collaboration and document decisions, approved infrastructure and implementation milestones.",
       "workstreams": [
         {
-          "title": "Managed model access",
+          "title": "Managed model access and AI gateway",
           "status": "Exploration"
         },
         {
-          "title": "Agentic AI infrastructure",
+          "title": "Agentic AI and controlled tool access (MCP)",
           "status": "Exploration"
         },
         {
-          "title": "Shared resources and governance",
+          "title": "Shared governance and institutional approvals",
           "status": "Exploration"
+        },
+        {
+          "title": "CITL instructional use cases and support pathways",
+          "status": "Planning"
         }
       ],
       "next_actions": [
-        "Continue cross-campus collaboration",
-        "Document approved decisions and infrastructure milestones"
+        "Clarify approved services, eligibility and data protection requirements",
+        "Identify representative faculty and student instructional use cases",
+        "Coordinate with campus technology partners on managed access and prototyping pathways",
+        "Document governance decisions, dependencies and implementation milestones"
       ],
-      "key_artifact_ids": [],
-      "milestones": [],
-      "snapshot_updated": "2026-12-05"
+      "key_artifact_ids": [
+        "artifact-drive-18W3anOJd58QQlaMyeTe1qQITi47JDbvGB-xYneoMR94"
+      ],
+      "milestones": [
+        {
+          "date": "2026-11-30",
+          "title": "Shared infrastructure architecture discussed",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Cross-campus discussion recorded in weekly journal",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-12-05",
+          "title": "Executive overview draft registered",
+          "status": "Documented"
+        }
+      ],
+      "snapshot_updated": "2026-12-05",
+      "dashboard_type": "visual",
+      "metric_targets": [
+        "Approved infrastructure services",
+        "Supported instructional pilots",
+        "Verified governance and access decisions"
+      ]
     },
     {
       "id": "summer-ai-studio",
@@ -14067,6 +14097,27 @@
       "source_platform": "Faculty Focus",
       "date_basis": "Publisher publication date",
       "registered_at": "2026-12-05T17:20:44.146Z"
+    },
+    {
+      "id": "artifact-drive-18W3anOJd58QQlaMyeTe1qQITi47JDbvGB-xYneoMR94",
+      "title": "Campus AI Infrastructure Initiative — Executive Overview (reconstructed draft)",
+      "description": "Director briefing on proposed shared AI model access, agentic tool governance, implications for CITL and next steps. Reconstructed from the November 30 meeting diagram, journal record and recovered outline; not the verbatim earlier briefing.",
+      "type": "Google Docs",
+      "collection": "Institutional initiatives",
+      "source_platform": "Google Drive",
+      "destination": "https://docs.google.com/document/d/18W3anOJd58QQlaMyeTe1qQITi47JDbvGB_xYneoMR94/edit",
+      "url": "../artifacts/index.html#artifact-drive-18W3anOJd58QQlaMyeTe1qQITi47JDbvGB-xYneoMR94",
+      "date": null,
+      "year": null,
+      "projects": [
+        "campus-ai-infrastructure"
+      ],
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "discovered_date": "2026-12-05",
+      "search_text": "campus AI infrastructure executive overview AI gateway MCP governance CITL faculty experimentation",
+      "access_status": "Google Drive access may be restricted; reconstructed draft"
     }
   ],
   "metrics": [
