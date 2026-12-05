@@ -3,6 +3,7 @@ const host=document.getElementById("review-queue"),status=document.getElementByI
 const el=(t,s)=>{const e=document.createElement(t);if(s!==undefined)e.textContent=s;return e};
 const get=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key)||JSON.stringify(fallback))??fallback}catch{return fallback}};
 const groups=[
+{label:"Artifact metadata edits",schema:"citl-artifact-edits-v1",records:Object.values(get("citl-artifact-edits-v1",{})),field:"edits"},
 {label:"Manual work entries",schema:"citl-work-capture-v1",records:get("citl-work-capture-v1",[]),field:"drafts"},
 {label:"New artifacts",schema:"citl-artifact-drafts-v1",records:get("citl-artifact-drafts-v1",[]),field:"drafts"},
 {label:"Project edits",schema:"citl-project-curation-v1",records:Object.values(get("citl-project-drafts-v1",{})),field:"projects"}];
