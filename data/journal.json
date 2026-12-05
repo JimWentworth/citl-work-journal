@@ -471,6 +471,26 @@
   ],
   "artifacts": [
     {
+      "id": "artifact-video-ai-fluency-certificate-introduction",
+      "title": "A Quick Introduction to CITL’s Generative AI Fluency Certificate",
+      "description": "In this 23-minute, 44-second workshop recording, CITL introduces the certificate structure and modules on AI literacy, human–AI collaboration, and multimodal tools, with examples of how the modules support responsible AI use in courses.",
+      "type": "Video",
+      "date": null,
+      "year": null,
+      "projects": [
+        "ai-fluency"
+      ],
+      "collection": "Faculty development",
+      "url": "../artifacts/index.html#artifact-video-ai-fluency-certificate-introduction",
+      "search_text": "CITL generative AI fluency certificate workshop AI literacy collaboration multimodal YouTube video",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "destination": "https://www.youtube.com/watch?v=x_eN3xVpqMg",
+      "source_platform": "YouTube",
+      "discovered_date": "2026-12-05"
+    },
+    {
       "id": "artifact-video-hands-on-introduction-to-generative-ai",
       "title": "Hands-On Introduction to Generative AI (Video)",
       "description": "A 2-minute, 54-second video introducing a hands-on generative AI workshop for new users.",
