@@ -4,7 +4,7 @@
     {
       "date": "2026-12-11",
       "title": "December 5 – December 11, 2026 (in progress)",
-      "overview": "Work recorded so far this week focuses on an evidence-informed redesign approach for undergraduate assessment: motivating purposeful intellectual effort while giving students deliberate agency over AI use.",
+      "overview": "Work recorded so far this week focuses on an evidence-informed redesign approach for undergraduate assessment: motivating purposeful intellectual effort while giving students deliberate agency over AI use. Also refined student-facing AI fluency and academic integrity materials for the AI Fluency Certificate.",
       "next_steps": "Review boundary conditions in the learning-science evidence; develop discipline-specific assignment examples and a hands-on faculty workshop; design separate measures of motivation, learning and self-regulation. Continue adding verified work during the reporting week.",
       "render_mode": "canonical"
     },
@@ -816,6 +816,16 @@
     }
   ],
   "activities": [
+    {
+      "id": "2026-12-11-ai-fluency-integrity-content",
+      "date": "2026-12-05",
+      "journal_date": "2026-12-11",
+      "section": "AI Fluency Certificate — Academic integrity and responsible AI use",
+      "project_id": "ai-fluency",
+      "classification_status": "confirmed",
+      "summary": "Refined student-facing instructional content on productive struggle and the distinction between AI fluency and accuracy. Developed and revised knowledge checks on AI fluency and academic integrity. Consolidated two instructional pages covering academic integrity, verification, attribution, transparency and accountability into one concise resource titled Academic Integrity, Verification, and Responsible AI Use.",
+      "outcome": "Prepared the consolidated page in Canvas-ready HTML without an embedded knowledge check. Canvas publication and student use have not been confirmed."
+    },
     {
       "id": "2026-12-11-ai-fluency-module-cards-backfill",
       "date": "2026-12-05",
