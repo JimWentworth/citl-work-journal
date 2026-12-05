@@ -14,5 +14,7 @@ def render_projects(dest):
         if original.exists():
             legacy=dest/'projects'/f'{ident}-history.html'
             legacy.write_text(original.read_text())
+        if p.get('record_kind') == 'collection':
+            page = page.replace('<section id="project-content">Loading project…</section>', '<p>This collection has moved to the artifact library.</p><p><a href="../artifacts/presentations.html">Open the Presentations collection</a></p>').replace('<script src="../project-detail.js"></script>', '')
         original.write_text(page)
     print(f"Generated {len(data['projects'])} project dashboards.")

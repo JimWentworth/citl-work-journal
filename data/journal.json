@@ -238,7 +238,7 @@
       "category": "Professional dissemination",
       "status": "ongoing",
       "display": "standard",
-      "objective": "Document conference presentations, invited talks, departmental workshops, faculty development sessions and associated presentation materials. Distinguish preparation from confirmed delivery.",
+      "objective": "Historical presentation classification retained for reporting compatibility. Browse all PowerPoint and Google Slides files in the Presentations collection.",
       "progress": "The artifact registry includes 13 presentation decks, including Lincoln Legacy Conference, departmental workshops, Graduate Academy, OLLI and other faculty development materials. Journal records document preparation and session activity; deck existence does not establish delivery. The UPCEA 2026 AI as Co-Designer deck remains withheld pending sharing review.",
       "next_steps": "Review historical conference materials, verify event details and sharing permissions, reconcile presentation versions, and associate approved artifacts with relevant projects.",
       "workstreams": [
@@ -266,7 +266,8 @@
         "artifact-89bb30396122e69e"
       ],
       "milestones": [],
-      "snapshot_updated": "2026-12-05"
+      "snapshot_updated": "2026-12-05",
+      "record_kind": "collection"
     }
   ],
   "activities": [

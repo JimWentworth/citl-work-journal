@@ -6,7 +6,7 @@ const button=(t,fn)=>{const b=el("button",t);b.type="button";b.onclick=fn;return
 let data,patch={display:{},order:[]};try{const x=JSON.parse(localStorage.getItem(key)||"null");if(x&&typeof x.display==="object"&&Array.isArray(x.order))patch=x}catch{}
 try{const r=await fetch("../data/journal.json",{cache:"no-cache"});if(!r.ok)throw Error("HTTP "+r.status);data=await r.json();if(data.schema_version!==1||!Array.isArray(data.projects))throw Error("Invalid data")}catch(err){count.textContent="Showing published snapshot; ordering unavailable.";return}
 const display=p=>patch.display[p.id]||p.display;
-function sorted(){return [...data.projects].sort((a,b)=>(display(a)==="featured"?0:1)-(display(b)==="featured"?0:1)||rank(a)-rank(b)||a.name.localeCompare(b.name))}
+function sorted(){return data.projects.filter(p=>p.record_kind!=="collection").sort((a,b)=>(display(a)==="featured"?0:1)-(display(b)==="featured"?0:1)||rank(a)-rank(b)||a.name.localeCompare(b.name))}
 function rank(p){const i=patch.order.indexOf(p.id);return i>=0?i:10000+(Number.isFinite(p.pin_order)?p.pin_order:1000)}
 const status=el("p");status.setAttribute("role","status");
 function save(){try{localStorage.setItem(key,JSON.stringify(patch));status.textContent="Saved in this browser. Copy changes for permanent publication."}catch{status.textContent="Storage unavailable; copy changes before leaving."}render()}
