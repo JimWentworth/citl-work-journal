@@ -168,6 +168,24 @@
       "kind": "collection",
       "classification_status": "source-defined",
       "basis": "CITL Quick Tips index"
+    },
+    {
+      "id": "workshop-indexes",
+      "name": "Workshop and learning resource indexes",
+      "kind": "collection",
+      "classification_status": "source-defined"
+    },
+    {
+      "id": "customizing-output",
+      "name": "Customizing AI output — cognitive architecture",
+      "kind": "collection",
+      "classification_status": "source-defined"
+    },
+    {
+      "id": "repository-indexes",
+      "name": "Original repository galleries",
+      "kind": "collection",
+      "classification_status": "source-defined"
     }
   ],
   "possible_version_families": [
