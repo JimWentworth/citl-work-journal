@@ -1,0 +1,8 @@
+# Change log
+
+## 2026-12-05 — stabilization branch
+Baseline: 36cbed4cae610788cfa491ec4c3cc7c165f5dd04. Existing DEVELOPMENT.md retains earlier history. Registry observed: 723 artifacts, 8 project records (7 strategic, 1 collection), 23 activities, 5 weeks, 15 metrics. Added development handoff, schema and workflow documentation. No historical imports or changes to project evidence. The staged build, not legacy HTML, is the intended published view. Browser and deployment verification remain separate release gates.
+
+Added a read-only registry validator, common monthly activity/registration history for visual project dashboards, and removed duplicate album/notebook injection (both records confirmed in canonical data). Independent connector-side structural checks found no duplicate IDs, invalid display states or broken registry references. The Python validator and staged build still require execution; browser behavior has not been verified.
+
+Added read-only Data quality review page linked from shared footer, with overlapping metadata queues, platform/display/search filters, pagination and JSON export. No registry edits, external link verification or automatic deduplication performed. Browser testing remains pending.
