@@ -1,5 +1,14 @@
-(()=>{"use strict";
-const data=JSON.parse(document.getElementById("report-data").textContent);
+(async()=>{"use strict";
+let data=JSON.parse(document.getElementById("report-data").textContent);
+let dataSource="Embedded compatibility snapshot";
+try {
+ const response=await fetch("../data/journal.json",{cache:"no-cache"});
+ if(!response.ok)throw Error("HTTP "+response.status);
+ const candidate=await response.json();
+ if(candidate.schema_version!==1||!["weeks","projects","activities","artifacts","metrics"].every(k=>Array.isArray(candidate[k])))throw Error("Invalid journal dataset");
+ data=candidate;dataSource="Central journal dataset";
+} catch(error){console.warn("Journal data fallback:",error)}
+
 const $=id=>document.getElementById(id);
 const projects=new Map(data.projects.map(p=>[p.id,p]));
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
@@ -15,7 +24,7 @@ const matched=new Set(rows.map(a=>a.journal_date));
 const weeks=data.weeks.filter(w=>inPeriod(w.date)&&(!restricted||matched.has(w.date)));
 const distinct=new Set(rows.map(a=>a.project_id).filter(Boolean));
 r.append(el("h2","Professional contribution report"),el("p",(start||"Earliest record")+" through "+(end||"Latest record"),"meta"),el("p",["Project: "+(project==="unclassified"?"Unclassified":projects.get(project)?.name||"All"),"Category: "+(category||"All"),"Keyword: "+($("report-keyword").value||"None")].join(" · "),"meta"));
-const cards=el("div",undefined,"cards");for(const [label,n] of [["Documented weeks",weeks.length],["Indexed activities",rows.length],["Represented projects",distinct.size],["Unclassified activities",rows.filter(a=>!a.project_id).length]]){const card=el("article",undefined,"item");card.append(el("h3",label),el("p",String(n),"number"));cards.append(card)}r.append(cards,el("p","These are documentation counts, not measures of individual productivity or demonstrated impact. Week-ending dates determine period membership. Historical annual retrospectives are not included in the counts.","note"));
+const cards=el("div",undefined,"cards");for(const [label,n] of [["Documented weeks",weeks.length],["Indexed activities",rows.length],["Represented projects",distinct.size],["Unclassified activities",rows.filter(a=>!a.project_id).length]]){const card=el("article",undefined,"item");card.append(el("h3",label),el("p",String(n),"number"));cards.append(card)}r.append(cards,el("p","Data source: "+dataSource,"meta"),el("p","These are documentation counts, not measures of individual productivity or demonstrated impact. Week-ending dates determine period membership. Historical annual retrospectives are not included in the counts.","note"));
 r.append(el("h3","Executive overview"));
 r.append(el("p","This report documents professional work in responsible generative AI integration, faculty development, instructional innovation and institutional collaboration at the University of Illinois Urbana-Champaign. The selected reporting period is based on recorded journal activity; artifact creation dates are treated separately from reporting dates."));
 const selectedProjects=project&&project!=="unclassified"?[project]:[...distinct];
