@@ -766,6 +766,23 @@
         "Apply pedagogically grounded AI integration design frameworks",
         "Develop an initial institutional implementation plan"
       ]
+    },
+    {
+      "id": "quick-tips",
+      "name": "Generative AI Quick Tips",
+      "category": "Faculty development",
+      "status": "ongoing",
+      "display": "standard",
+      "objective": "Develop concise, practical guides to generative AI tools and workflows.",
+      "progress": "The registry includes 15 Quick Tips artifact records, including the collection page. The journal documents an image-to-JSON example.",
+      "next_steps": "Maintain the collection and document new tips as they are developed.",
+      "key_artifact_ids": [
+        "artifact-4799069f0bfe89df",
+        "artifact-9494a5649b4ac786"
+      ],
+      "milestones": [],
+      "snapshot_updated": "2026-12-05",
+      "thumbnail": "../thumbnails/4799069f0bfe89df.jpg"
     }
   ],
   "activities": [
@@ -774,7 +791,7 @@
       "date": "2026-12-05",
       "journal_date": "2026-12-11",
       "section": "Generative AI Quick Tips — Image to JSON",
-      "project_id": "ai-fluency",
+      "project_id": "quick-tips",
       "classification_status": "confirmed",
       "summary": "Cataloged an August 31, 2026 example of turning a poster image into structured JSON. The Gemini review-and-retention example uses a reusable image schema to capture layout, typography, visible text, alt text, and areas of uncertainty where the source is obscured.",
       "outcome": "Created a JSON context file and checked it against the supplied schema. Added this historical example to the journal on December 5."
@@ -2663,7 +2680,7 @@
       "type": "HTML",
       "date": null,
       "projects": [
-        "ai-fluency"
+        "quick-tips"
       ],
       "url": "../artifacts/index.html#artifact-96cecad440b6f4e7",
       "id": "artifact-96cecad440b6f4e7",
@@ -2735,7 +2752,7 @@
       "type": "HTML",
       "date": null,
       "projects": [
-        "ai-fluency"
+        "quick-tips"
       ],
       "url": "../artifacts/index.html#artifact-4799069f0bfe89df",
       "id": "artifact-4799069f0bfe89df",
@@ -3250,7 +3267,7 @@
       "type": "HTML",
       "date": null,
       "projects": [
-        "ai-fluency"
+        "quick-tips"
       ],
       "url": "../artifacts/index.html#artifact-f3a6496968852f0f",
       "id": "artifact-f3a6496968852f0f",
@@ -3269,7 +3286,7 @@
       "type": "HTML",
       "date": null,
       "projects": [
-        "ai-fluency"
+        "quick-tips"
       ],
       "url": "../artifacts/index.html#artifact-0a34370234b6fe5e",
       "id": "artifact-0a34370234b6fe5e",
@@ -3288,7 +3305,7 @@
       "type": "HTML",
       "date": null,
       "projects": [
-        "ai-fluency"
+        "quick-tips"
       ],
       "url": "../artifacts/index.html#artifact-748230963fa33bcc",
       "id": "artifact-748230963fa33bcc",
@@ -3307,7 +3324,7 @@
       "type": "HTML",
       "date": null,
       "projects": [
-        "ai-fluency"
+        "quick-tips"
       ],
       "url": "../artifacts/index.html#artifact-ec16df63c9b00ff6",
       "id": "artifact-ec16df63c9b00ff6",
@@ -4447,7 +4464,7 @@
       "type": "HTML",
       "date": null,
       "projects": [
-        "ai-fluency"
+        "quick-tips"
       ],
       "url": "../artifacts/index.html#artifact-8639effa71dcb61c",
       "id": "artifact-8639effa71dcb61c",
@@ -4910,7 +4927,7 @@
       "type": "HTML",
       "date": null,
       "projects": [
-        "ai-fluency"
+        "quick-tips"
       ],
       "url": "../artifacts/index.html#artifact-a9edb07318c487a7",
       "id": "artifact-a9edb07318c487a7",
@@ -4929,7 +4946,7 @@
       "type": "HTML",
       "date": null,
       "projects": [
-        "ai-fluency"
+        "quick-tips"
       ],
       "url": "../artifacts/index.html#artifact-44d04fe694949209",
       "id": "artifact-44d04fe694949209",
@@ -4948,7 +4965,7 @@
       "type": "HTML",
       "date": null,
       "projects": [
-        "ai-fluency"
+        "quick-tips"
       ],
       "url": "../artifacts/index.html#artifact-4c405c012c7943af",
       "id": "artifact-4c405c012c7943af",
@@ -9324,7 +9341,7 @@
       "type": "HTML",
       "date": null,
       "projects": [
-        "ai-fluency"
+        "quick-tips"
       ],
       "url": "../artifacts/index.html#artifact-ad7158505a39e73a",
       "id": "artifact-ad7158505a39e73a",
@@ -9343,7 +9360,7 @@
       "type": "HTML",
       "date": null,
       "projects": [
-        "ai-fluency"
+        "quick-tips"
       ],
       "url": "../artifacts/index.html#artifact-c87ef8115ceb5269",
       "id": "artifact-c87ef8115ceb5269",
@@ -9362,7 +9379,7 @@
       "type": "HTML",
       "date": null,
       "projects": [
-        "ai-fluency"
+        "quick-tips"
       ],
       "url": "../artifacts/index.html#artifact-b0a588de469d85f8",
       "id": "artifact-b0a588de469d85f8",
@@ -9381,7 +9398,7 @@
       "type": "HTML",
       "date": null,
       "projects": [
-        "ai-fluency"
+        "quick-tips"
       ],
       "url": "../artifacts/index.html#artifact-9494a5649b4ac786",
       "id": "artifact-9494a5649b4ac786",
@@ -9468,7 +9485,7 @@
       "type": "HTML",
       "date": null,
       "projects": [
-        "ai-fluency"
+        "quick-tips"
       ],
       "url": "../artifacts/index.html#artifact-4c789c78ea004b29",
       "id": "artifact-4c789c78ea004b29",
