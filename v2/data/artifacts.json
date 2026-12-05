@@ -7073,6 +7073,384 @@
       "visibility": "public",
       "group_id": "citl:Quick-Tips",
       "display": "standard"
+    },
+    {
+      "id": "citl:Hands-on-intro/index.html",
+      "project_id": null,
+      "title": "Hands-On Introduction to Generative AI — Workshop Overview",
+      "type": "HTML",
+      "collection": "Workshop and learning resource indexes",
+      "description": null,
+      "tags": [
+        "CITL",
+        "collection"
+      ],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Hands-on-intro/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/index.html",
+      "live_url": "https://jimwentworth.github.io/CITL/Hands-on-intro/index.html",
+      "url_status": "verified",
+      "verification_basis": "Repository file inspected; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "workshop-indexes",
+      "display": "standard"
+    },
+    {
+      "id": "citl:Quick-Tips/standalone/index.html",
+      "project_id": null,
+      "title": "Create a Spreadsheet with Copilot",
+      "type": "HTML",
+      "collection": "Quick Tips",
+      "description": null,
+      "tags": [
+        "CITL",
+        "collection",
+        "Copilot",
+        "Excel",
+        "spreadsheet"
+      ],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "Quick-Tips/standalone/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/Quick-Tips/standalone/index.html",
+      "live_url": "https://jimwentworth.github.io/CITL/Quick-Tips/standalone/index.html",
+      "url_status": "verified",
+      "verification_basis": "Repository file inspected; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "citl:Quick-Tips",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/index.html",
+      "project_id": null,
+      "title": "LLM Cognitive Architecture Curriculum",
+      "type": "HTML",
+      "collection": "Customizing AI output — cognitive architecture",
+      "description": null,
+      "tags": [
+        "CITL",
+        "collection"
+      ],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/index.html",
+      "live_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/index.html",
+      "url_status": "verified",
+      "verification_basis": "Repository file inspected; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "customizing-output",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/context/index.html",
+      "project_id": null,
+      "title": "Context Engineering Examples (1–6)",
+      "type": "HTML",
+      "collection": "Customizing AI output — cognitive architecture",
+      "description": null,
+      "tags": [
+        "CITL",
+        "collection"
+      ],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/context/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/context/index.html",
+      "live_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/context/index.html",
+      "url_status": "verified",
+      "verification_basis": "Repository file inspected; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "customizing-output",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/prompt/index.html",
+      "project_id": null,
+      "title": "Prompt-based Teaching Examples (1–6)",
+      "type": "HTML",
+      "collection": "Customizing AI output — cognitive architecture",
+      "description": null,
+      "tags": [
+        "CITL",
+        "collection"
+      ],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/prompt/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/prompt/index.html",
+      "live_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/prompt/index.html",
+      "url_status": "verified",
+      "verification_basis": "Repository file inspected; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "customizing-output",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/reasoning/index.html",
+      "project_id": null,
+      "title": "Reasoning Engineering Examples (1–6)",
+      "type": "HTML",
+      "collection": "Customizing AI output — cognitive architecture",
+      "description": null,
+      "tags": [
+        "CITL",
+        "collection"
+      ],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/reasoning/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/reasoning/index.html",
+      "live_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/reasoning/index.html",
+      "url_status": "verified",
+      "verification_basis": "Repository file inspected; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "customizing-output",
+      "display": "standard"
+    },
+    {
+      "id": "citl:customizing_output_feb24/modules/uncertainty/index.html",
+      "project_id": null,
+      "title": "Uncertainty Engineering Examples (1–6)",
+      "type": "HTML",
+      "collection": "Customizing AI output — cognitive architecture",
+      "description": null,
+      "tags": [
+        "CITL",
+        "collection"
+      ],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "customizing_output_feb24/modules/uncertainty/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/uncertainty/index.html",
+      "live_url": "https://jimwentworth.github.io/CITL/customizing_output_feb24/modules/uncertainty/index.html",
+      "url_status": "verified",
+      "verification_basis": "Repository file inspected; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "customizing-output",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:RAG_docs/index.html",
+      "project_id": "ai-fluency",
+      "title": "RAG Docs — AI Fluency Certificate",
+      "type": "HTML",
+      "collection": "Workshop and learning resource indexes",
+      "description": null,
+      "tags": [
+        "AI-Fluency",
+        "collection"
+      ],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "RAG_docs/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/RAG_docs/index.html",
+      "live_url": "https://jimwentworth.github.io/AI-Fluency/RAG_docs/index.html",
+      "url_status": "verified",
+      "verification_basis": "Repository file inspected; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "workshop-indexes",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/feb16/index.html",
+      "project_id": "ai-fluency",
+      "title": "LLM Workshop — University of Illinois",
+      "type": "HTML",
+      "collection": "Workshop and learning resource indexes",
+      "description": null,
+      "tags": [
+        "AI-Fluency",
+        "collection"
+      ],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/feb16/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/feb16/index.html",
+      "live_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/feb16/index.html",
+      "url_status": "verified",
+      "verification_basis": "Repository file inspected; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "workshop-indexes",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:Workshops/index.html",
+      "project_id": "ai-fluency",
+      "title": "AI Teaching Hub",
+      "type": "HTML",
+      "collection": "Workshop and learning resource indexes",
+      "description": null,
+      "tags": [
+        "AI-Fluency",
+        "collection"
+      ],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "Workshops/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/index.html",
+      "live_url": "https://jimwentworth.github.io/AI-Fluency/Workshops/index.html",
+      "url_status": "verified",
+      "verification_basis": "Repository file inspected; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "workshop-indexes",
+      "display": "standard"
+    },
+    {
+      "id": "genai:H5P-Library/index.html",
+      "project_id": null,
+      "title": "GenAI Fluency — Interaction Library",
+      "type": "HTML",
+      "collection": "Workshop and learning resource indexes",
+      "description": null,
+      "tags": [
+        "GenAI",
+        "collection"
+      ],
+      "source": {
+        "repository": "JimWentworth/GenAI",
+        "path": "H5P-Library/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/GenAI/H5P-Library/index.html",
+      "live_url": "https://jimwentworth.github.io/GenAI/H5P-Library/index.html",
+      "url_status": "verified",
+      "verification_basis": "Repository file inspected; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "workshop-indexes",
+      "display": "standard"
+    },
+    {
+      "id": "genai:LLMs/index.html",
+      "project_id": null,
+      "title": "LLM Model Families & Timeline",
+      "type": "HTML",
+      "collection": "Workshop and learning resource indexes",
+      "description": null,
+      "tags": [
+        "GenAI",
+        "collection"
+      ],
+      "source": {
+        "repository": "JimWentworth/GenAI",
+        "path": "LLMs/index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/GenAI/LLMs/index.html",
+      "live_url": "https://jimwentworth.github.io/GenAI/LLMs/index.html",
+      "url_status": "verified",
+      "verification_basis": "Repository file inspected; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "workshop-indexes",
+      "display": "standard"
+    },
+    {
+      "id": "citl:index.html",
+      "project_id": null,
+      "title": "CITL — Original AI Projects Gallery",
+      "type": "HTML",
+      "collection": "Original repository galleries",
+      "description": null,
+      "tags": [
+        "CITL",
+        "collection"
+      ],
+      "source": {
+        "repository": "JimWentworth/CITL",
+        "path": "index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/CITL/index.html",
+      "live_url": "https://jimwentworth.github.io/CITL/index.html",
+      "url_status": "verified",
+      "verification_basis": "Repository file inspected; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "repository-indexes",
+      "display": "standard"
+    },
+    {
+      "id": "ai-fluency:index.html",
+      "project_id": "ai-fluency",
+      "title": "AI-Fluency — Original AI Projects Gallery",
+      "type": "HTML",
+      "collection": "Original repository galleries",
+      "description": null,
+      "tags": [
+        "AI-Fluency",
+        "collection"
+      ],
+      "source": {
+        "repository": "JimWentworth/AI-Fluency",
+        "path": "index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/AI-Fluency/index.html",
+      "live_url": "https://jimwentworth.github.io/AI-Fluency/index.html",
+      "url_status": "verified",
+      "verification_basis": "Repository file inspected; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "repository-indexes",
+      "display": "standard"
+    },
+    {
+      "id": "genai:index.html",
+      "project_id": null,
+      "title": "GenAI — Original AI Projects Gallery",
+      "type": "HTML",
+      "collection": "Original repository galleries",
+      "description": null,
+      "tags": [
+        "GenAI",
+        "collection"
+      ],
+      "source": {
+        "repository": "JimWentworth/GenAI",
+        "path": "index.html"
+      },
+      "candidate_url": "https://jimwentworth.github.io/GenAI/index.html",
+      "live_url": "https://jimwentworth.github.io/GenAI/index.html",
+      "url_status": "verified",
+      "verification_basis": "Repository file inspected; live capture required before release",
+      "thumbnail": null,
+      "review_status": "approved",
+      "visibility": "public",
+      "group_id": "repository-indexes",
+      "display": "standard"
     }
   ],
   "sources": [
