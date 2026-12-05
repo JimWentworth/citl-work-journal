@@ -58,3 +58,6 @@ https://claude.ai/artifact/C3P8iecy8bW6JfSq267LZp
 https://claude.ai/artifact/KeC9jZ5MTf5LbWxwfW4T7A#subscribe
 https://notebook.google.com/notebook/20688444-6bc8-49e0-8ee2-a4484f4d2509
 https://notebook.google.com/notebook/844e36cd-780d-4ea5-8246-60c5b866f538
+
+## Registration ordering
+For genuinely new artifact records, set registered_at to the actual UTC registration timestamp in ISO 8601 form and append new records to the registry array. Preserve registered_at on existing records during enrichment; never infer creation dates from registration. This ensures the latest three tiles update regardless of source platform.
