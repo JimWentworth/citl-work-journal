@@ -471,44 +471,6 @@
   ],
   "artifacts": [
     {
-      "id": "artifact-video-mechanisms-of-visual-attention",
-      "title": "Mechanisms of Visual Attention (Video)",
-      "description": "A 3-minute, 34-second overview of the mechanisms of visual attention.",
-      "type": "Video",
-      "date": null,
-      "year": null,
-      "projects": [],
-      "collection": "Learning science and cognition",
-      "url": "../artifacts/index.html#artifact-video-mechanisms-of-visual-attention",
-      "search_text": "mechanisms of visual attention learning science cognition google vids video",
-      "display": "standard",
-      "pin_order": 0,
-      "thumbnail": null,
-      "destination": "https://docs.google.com/videos/d/1qIP6suFgvb6RC4ZXBijflGQCJ05zpjNms9uUG6bDd7c/play",
-      "source_platform": "Google Drive",
-      "discovered_date": "2026-12-05"
-    },
-    {
-      "id": "artifact-video-learning-brain-metacognition",
-      "title": "The Learning Brain — Metacognition (Video)",
-      "description": "A 2-minute, 20-second video on metacognition from The Learning Brain series.",
-      "type": "Video",
-      "date": null,
-      "year": null,
-      "projects": [
-        "learning-brain"
-      ],
-      "collection": "The Learning Brain",
-      "url": "../artifacts/index.html#artifact-video-learning-brain-metacognition",
-      "search_text": "the learning brain metacognition learning science google vids video",
-      "display": "standard",
-      "pin_order": 0,
-      "thumbnail": null,
-      "destination": "https://docs.google.com/videos/d/1AYH8qEDignwp3D9Hp03A0ysDInbmUv_rlvoOzC-rC1k/play",
-      "source_platform": "Google Drive",
-      "discovered_date": "2026-12-05"
-    },
-    {
       "title": "8 Lenses for AI Integration — Summer AI Studio",
       "description": null,
       "type": "HTML",
@@ -13610,6 +13572,46 @@
           "title": "Open the full notebook (Google sign-in required)"
         }
       ]
+    },
+    {
+      "id": "artifact-video-mechanisms-of-visual-attention",
+      "title": "Mechanisms of Visual Attention (Video)",
+      "description": "A 3-minute, 34-second overview of the mechanisms of visual attention.",
+      "type": "Video",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "Learning science and cognition",
+      "url": "../artifacts/index.html#artifact-video-mechanisms-of-visual-attention",
+      "search_text": "mechanisms of visual attention learning science cognition google vids video",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "destination": "https://docs.google.com/videos/d/1qIP6suFgvb6RC4ZXBijflGQCJ05zpjNms9uUG6bDd7c/play",
+      "source_platform": "Google Drive",
+      "discovered_date": "2026-12-05",
+      "registered_date": "2026-12-05"
+    },
+    {
+      "id": "artifact-video-learning-brain-metacognition",
+      "title": "The Learning Brain — Metacognition (Video)",
+      "description": "A 2-minute, 20-second video on metacognition from The Learning Brain series.",
+      "type": "Video",
+      "date": null,
+      "year": null,
+      "projects": [
+        "learning-brain"
+      ],
+      "collection": "The Learning Brain",
+      "url": "../artifacts/index.html#artifact-video-learning-brain-metacognition",
+      "search_text": "the learning brain metacognition learning science google vids video",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "destination": "https://docs.google.com/videos/d/1AYH8qEDignwp3D9Hp03A0ysDInbmUv_rlvoOzC-rC1k/play",
+      "source_platform": "Google Drive",
+      "discovered_date": "2026-12-05",
+      "registered_date": "2026-12-05"
     }
   ],
   "metrics": []
