@@ -14252,6 +14252,26 @@
       "source_platform": "Faculty Focus",
       "date_basis": "Publisher publication date",
       "registered_at": "2026-12-05T17:51:39.253Z"
+    },
+    {
+      "id": "artifact-citl-weekly-journal",
+      "title": "CITL Weekly Journal",
+      "description": "A public record of work by the CITL AI Strategist at the University of Illinois Urbana-Champaign. The site brings together weekly entries, project updates, and a searchable archive of teaching resources, presentations, and other artifacts.",
+      "type": "Website",
+      "date": null,
+      "year": null,
+      "projects": [
+        "professional-journal"
+      ],
+      "collection": "Weekly Journal",
+      "url": "../artifacts/index.html#artifact-citl-weekly-journal",
+      "search_text": "CITL weekly journal professional journal project archive artifact registry reports AI strategist Illinois",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "destination": "https://jimwentworth.github.io/citl-work-journal/index.html",
+      "source_platform": "GitHub",
+      "registered_at": "2026-12-05T18:01:36.588Z"
     }
   ],
   "metrics": [
