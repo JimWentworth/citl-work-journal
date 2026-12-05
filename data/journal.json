@@ -817,6 +817,19 @@
   ],
   "activities": [
     {
+      "id": "2026-12-11-ai-fluency-module-cards-backfill",
+      "date": "2026-12-05",
+      "journal_date": "2026-12-11",
+      "section": "AI Fluency Certificate — Module card redesign",
+      "project_id": "ai-fluency",
+      "classification_status": "confirmed",
+      "summary": "Cataloged the August 15 redesign of 12 module cards for the Generative AI Fluency Certificate. Recreated the cards as individual assets using the grid’s titles and iconography, with consistent numbering and a more compact footer as a design goal. The Beginner label appears only on cards 01–04.",
+      "outcome": "Added a gallery of the 12 recreated designs to the journal on December 5.",
+      "artifact_ids": [
+        "artifact-ai-fluency-module-card-gallery"
+      ]
+    },
+    {
       "id": "2026-12-11-gemini-image-context-backfill",
       "date": "2026-12-05",
       "journal_date": "2026-12-11",
@@ -1028,6 +1041,27 @@
     }
   ],
   "artifacts": [
+    {
+      "id": "artifact-ai-fluency-module-card-gallery",
+      "title": "Generative AI Fluency Certificate Module Cards",
+      "description": "Gallery of 12 individual card designs recreated from the certificate grid, with consistent numbering and no Beginner label on cards 05–12.",
+      "type": "Gallery",
+      "date": "2026-08-15",
+      "year": 2026,
+      "projects": [
+        "ai-fluency"
+      ],
+      "collection": "AI Fluency Certificate",
+      "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/ai-fluency-module-cards/",
+      "url": "../artifacts/index.html#artifact-ai-fluency-module-card-gallery",
+      "search_text": "AI Fluency Certificate module cover visual identity card grid iconography",
+      "display": "standard",
+      "pin_order": null,
+      "thumbnail": "ai-fluency-module-cards/card-01.webp",
+      "source_platform": "ChatGPT",
+      "registered_date": "2026-12-05",
+      "registered_at": "2026-12-05T23:06:39Z"
+    },
     {
       "id": "artifact-summer-ai-studio-assessment-redesign-review-20260826",
       "title": "Projects Responding to the Assessment Challenge of Generative AI",

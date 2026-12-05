@@ -18,3 +18,5 @@ Added read-only Data quality review page linked from shared footer, with overlap
 2026-12-05: Recorded the August Gemini image-to-JSON example as a historical addition under AI Fluency. Registry validation and the staged build passed. Public deployment verification remains pending.
 
 2026-12-05: Registered the August 26 assessment redesign review under Summer AI Studio. Registry validation and the staged build passed, and the staged artifact card links to a byte-identical copy of the revised PDF. The deployment workflow runs browser parity checks.
+
+2026-12-05: Cataloged the August 15 AI Fluency Certificate module card redesign and added a gallery of all 12 designs. The registry validator and staged site build passed, and the gallery is linked from the current journal and project. Deployment verification follows the commit.
