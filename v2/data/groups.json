@@ -186,6 +186,89 @@
       "name": "Original repository galleries",
       "kind": "collection",
       "classification_status": "source-defined"
+    },
+    {
+      "id": "learning-brain:series-01",
+      "name": "Learning Brain · Brain regions",
+      "kind": "collection",
+      "classification_status": "source-defined",
+      "basis": "src/nav/site.json"
+    },
+    {
+      "id": "learning-brain:series-02",
+      "name": "Learning Brain · The Learning Brain",
+      "kind": "collection",
+      "classification_status": "source-defined",
+      "basis": "src/nav/site.json"
+    },
+    {
+      "id": "learning-brain:series-03",
+      "name": "Learning Brain · Memory",
+      "kind": "collection",
+      "classification_status": "source-defined",
+      "basis": "src/nav/site.json"
+    },
+    {
+      "id": "learning-brain:series-04",
+      "name": "Learning Brain · Generative AI",
+      "kind": "collection",
+      "classification_status": "source-defined",
+      "basis": "src/nav/site.json"
+    },
+    {
+      "id": "learning-brain:series-05",
+      "name": "Learning Brain · Habits of the Learner",
+      "kind": "collection",
+      "classification_status": "source-defined",
+      "basis": "src/nav/site.json"
+    },
+    {
+      "id": "learning-brain:series-06",
+      "name": "Learning Brain · Belonging",
+      "kind": "collection",
+      "classification_status": "source-defined",
+      "basis": "src/nav/site.json"
+    },
+    {
+      "id": "learning-brain:series-07",
+      "name": "Learning Brain · Neuromyths",
+      "kind": "collection",
+      "classification_status": "source-defined",
+      "basis": "src/nav/site.json"
+    },
+    {
+      "id": "learning-brain:series-08",
+      "name": "Learning Brain · Digital Learning",
+      "kind": "collection",
+      "classification_status": "source-defined",
+      "basis": "src/nav/site.json"
+    },
+    {
+      "id": "learning-brain:series-09",
+      "name": "Learning Brain · Assessment That Teaches",
+      "kind": "collection",
+      "classification_status": "source-defined",
+      "basis": "src/nav/site.json"
+    },
+    {
+      "id": "learning-brain:series-10",
+      "name": "Learning Brain · Perception",
+      "kind": "collection",
+      "classification_status": "source-defined",
+      "basis": "src/nav/site.json"
+    },
+    {
+      "id": "learning-brain:series-11",
+      "name": "Learning Brain · Language and Learning",
+      "kind": "collection",
+      "classification_status": "source-defined",
+      "basis": "src/nav/site.json"
+    },
+    {
+      "id": "learning-brain:overview",
+      "name": "Learning Brain · Collection overview",
+      "kind": "collection",
+      "classification_status": "source-defined"
     }
   ],
   "possible_version_families": [
