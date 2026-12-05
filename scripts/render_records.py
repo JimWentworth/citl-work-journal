@@ -29,9 +29,21 @@ def render(dest):
     marker='<div id="journal-default">'
     begin=s.index(marker)
     finish=s.index('<link rel="stylesheet" href="../curation.css',begin)
-    recent_group='<details class="artifact-group" id="recently-registered" open><summary>Recently Registered</summary><p class="meta">Latest 24 non-featured registrations, newest first.</p><div class="cards">'+''.join(map(card,recent))+'</div></details>'
-    all_group='<details class="artifact-group" id="all-artifacts"><summary>All Artifacts</summary><p class="meta">Browse the full inventory below, excluding cards already displayed above. Search and filters cover every artifact.</p><div class="cards">'+''.join(map(card,remaining))+'</div></details>'
-    s=s[:begin]+marker+recent_group+all_group+'</div>'+s[finish:]
+    recent_group='<details class="artifact-group" id="recently-registered" data-group-label="Recently Registered"><summary>Recently Registered</summary><p class="meta">Latest 24 non-featured registrations, newest first.</p><div class="cards">'+''.join(map(card,recent))+'</div></details>'
+    # Group by canonical collection rather than one large inventory.
+    # Retain source distinctions for generic repository folder names.
+    groups={}
+    generic={'Main','Tools','Tutorials','Workshops','Studio','Website','Canvas','Canvas Embeds','Rag Docs','Certificate','Ai-Fluency','Customizing Output Feb24','Hands-On-Intro'}
+    for a in remaining:
+        name=a.get('collection') or 'Other resources'
+        if name in generic:
+            match=re.search(r'jimwentworth\\.github\\.io/(AI-Fluency|CITL)/',a.get('destination',''),re.I)
+            if match:
+                repo='AI-Fluency' if match[1].lower()=='ai-fluency' else 'CITL'
+                name=repo+' · '+name
+        groups.setdefault(name,[]).append(a)
+    category_groups=''.join('<details class="artifact-group" data-group-label="'+esc(name)+'"><summary>'+esc(name)+'</summary><div class="cards">'+''.join(map(card,items))+'</div></details>' for name,items in sorted(groups.items(),key=lambda p:p[0].casefold()))
+    s=s[:begin]+marker+recent_group+'<h2>Browse by category</h2>'+category_groups+'</div>'+s[finish:]
     recs=[r for r in old if r.get('type')!='Artifact']+[dict(type='Artifact',title=a['title'],year=a.get('year'),projects=a['projects'],collection=a.get('collection'),source_platform=a.get('source_platform'),text=' '.join(str(x or '') for x in [a.get('description'),a.get('source_platform'),a.get('search_text'),' '.join(a.get('tags',[]))]),url='index.html#'+a['id']) for a in d['artifacts']]
     s=replace_json(s,'global-data',recs)
     for ident,values,default in [('global-project',[(p['id'],p['name']) for p in d['projects']],'All projects'),('global-platform',[(s,s) for s in sorted({a.get('source_platform','Other / unknown') for a in d['artifacts']})],'All platforms'),('global-year',[(y,y) for y in sorted({str(a['year']) for a in d['artifacts'] if a.get('year')},reverse=True)],'All years')]:
