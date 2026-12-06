@@ -15545,6 +15545,210 @@
           "url": "https://github.com/JimWentworth/demos/blob/main/atomstobits.html"
         }
       ]
+    },
+    {
+      "id": "artifact-demos-chemistry-atlas",
+      "title": "Chemistry Conceptual Atlas",
+      "description": "Interactive concept map connecting atomic structure, bonding and chemistry foundations.",
+      "type": "HTML",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "AI-Generated Educational Applications",
+      "destination": "https://jimwentworth.github.io/demos/chemterms.html",
+      "url": "../artifacts/index.html#artifact-demos-chemistry-atlas",
+      "search_text": "Chemistry Conceptual Atlas · Interactive concept map connecting atomic structure, bonding and chemistry foundations. · Concept map · 2025 repository evidence · AI-Generated Educational Applications",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/demos-chemistry-atlas.svg",
+      "thumbnail_status": "placeholder — actual application preview pending",
+      "source_platform": "GitHub",
+      "registered_at": "2026-12-06T15:15:23.442Z",
+      "registered_date": "2026-12-06",
+      "attribution_status": "verified",
+      "attribution_evidence": "JimWentworth file-level commit evidence: https://github.com/JimWentworth/demos/commit/d77c0f4a494abd498055677c6ae5737e8797c0bd (2025-11-16); establishes repository contribution, not exclusive authorship.",
+      "contribution": "AI-assisted application development or repository contribution",
+      "access_status": "Public repository; live functionality not independently verified",
+      "tags": [
+        "Concept map",
+        "AI-generated educational applications"
+      ],
+      "source_links": [
+        {
+          "title": "Repository source",
+          "url": "https://github.com/JimWentworth/demos/blob/main/chemterms.html"
+        }
+      ]
+    },
+    {
+      "id": "artifact-demos-visual-communication-atlas",
+      "title": "Visual Communication Conceptual Atlas",
+      "description": "Interactive map connecting visual perception, Gestalt principles, composition and design concepts.",
+      "type": "HTML",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "AI-Generated Educational Applications",
+      "destination": "https://jimwentworth.github.io/demos/viscom_concepts.html",
+      "url": "../artifacts/index.html#artifact-demos-visual-communication-atlas",
+      "search_text": "Visual Communication Conceptual Atlas · Interactive map connecting visual perception, Gestalt principles, composition and design concepts. · Concept map · 2025 repository evidence · AI-Generated Educational Applications",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/demos-visual-communication-atlas.svg",
+      "thumbnail_status": "placeholder — actual application preview pending",
+      "source_platform": "GitHub",
+      "registered_at": "2026-12-06T15:15:23.442Z",
+      "registered_date": "2026-12-06",
+      "attribution_status": "verified",
+      "attribution_evidence": "JimWentworth file-level commit evidence: https://github.com/JimWentworth/demos/commit/ba14e727af104c848dc6b1d5edb6aa9ffa45b541 (2025-11-03); establishes repository contribution, not exclusive authorship.",
+      "contribution": "AI-assisted application development or repository contribution",
+      "access_status": "Public repository; live functionality not independently verified",
+      "tags": [
+        "Concept map",
+        "AI-generated educational applications"
+      ],
+      "source_links": [
+        {
+          "title": "Repository source",
+          "url": "https://github.com/JimWentworth/demos/blob/main/viscom_concepts.html"
+        }
+      ]
+    },
+    {
+      "id": "artifact-demos-color-terms",
+      "title": "Color Terms Fill-in-the-Blank",
+      "description": "Interactive color theory vocabulary practice.",
+      "type": "HTML",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "AI-Generated Educational Applications",
+      "destination": "https://jimwentworth.github.io/demos/interactions/color_fill_in_blank.html",
+      "url": "../artifacts/index.html#artifact-demos-color-terms",
+      "search_text": "Color Terms Fill-in-the-Blank · Interactive color theory vocabulary practice. · Learning activity · 2025 repository evidence · AI-Generated Educational Applications",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/demos-color-terms.svg",
+      "thumbnail_status": "placeholder — actual application preview pending",
+      "source_platform": "GitHub",
+      "registered_at": "2026-12-06T15:15:23.442Z",
+      "registered_date": "2026-12-06",
+      "attribution_status": "verified",
+      "attribution_evidence": "JimWentworth file-level commit evidence: https://github.com/JimWentworth/demos/commit/4266cf68b1d480820eb54900509b83a78306e91a (2025-10-06); establishes repository contribution, not exclusive authorship.",
+      "contribution": "AI-assisted application development or repository contribution",
+      "access_status": "Public repository; live functionality not independently verified",
+      "tags": [
+        "Learning activity",
+        "AI-generated educational applications"
+      ],
+      "source_links": [
+        {
+          "title": "Repository source",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/color_fill_in_blank.html"
+        }
+      ]
+    },
+    {
+      "id": "artifact-demos-study-aid",
+      "title": "StudyAid — Course Materials to Study Tools",
+      "description": "Prototype interface for uploading course materials and producing study resources.",
+      "type": "HTML",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "AI-Generated Educational Applications",
+      "destination": "https://jimwentworth.github.io/demos/study_master/study_aid.html",
+      "url": "../artifacts/index.html#artifact-demos-study-aid",
+      "search_text": "StudyAid — Course Materials to Study Tools · Prototype interface for uploading course materials and producing study resources. · Study support · 2025 repository evidence · AI-Generated Educational Applications",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/demos-study-aid.svg",
+      "thumbnail_status": "placeholder — actual application preview pending",
+      "source_platform": "GitHub",
+      "registered_at": "2026-12-06T15:15:23.442Z",
+      "registered_date": "2026-12-06",
+      "attribution_status": "verified",
+      "attribution_evidence": "JimWentworth file-level commit evidence: https://github.com/JimWentworth/demos/commit/07e10ab858b3484c7674ec09c3be583de757feda (2025-10-06); establishes repository contribution, not exclusive authorship.",
+      "contribution": "AI-assisted application development or repository contribution",
+      "access_status": "Public repository; live functionality not independently verified",
+      "tags": [
+        "Study support",
+        "AI-generated educational applications"
+      ],
+      "source_links": [
+        {
+          "title": "Repository source",
+          "url": "https://github.com/JimWentworth/demos/blob/main/study_master/study_aid.html"
+        }
+      ]
+    },
+    {
+      "id": "artifact-demos-educards",
+      "title": "EduCards — Course Reading and Study Aid Generator",
+      "description": "Prototype for transforming uploaded or pasted course content into flashcards and a content library.",
+      "type": "HTML",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "AI-Generated Educational Applications",
+      "destination": "https://jimwentworth.github.io/demos/study_master/educards.html",
+      "url": "../artifacts/index.html#artifact-demos-educards",
+      "search_text": "EduCards — Course Reading and Study Aid Generator · Prototype for transforming uploaded or pasted course content into flashcards and a content library. · Study support · 2025 repository evidence · AI-Generated Educational Applications",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/demos-educards.svg",
+      "thumbnail_status": "placeholder — actual application preview pending",
+      "source_platform": "GitHub",
+      "registered_at": "2026-12-06T15:15:23.442Z",
+      "registered_date": "2026-12-06",
+      "attribution_status": "verified",
+      "attribution_evidence": "JimWentworth file-level commit evidence: https://github.com/JimWentworth/demos/commit/c20ed328a3bac429ec00779b2245cfef3e50d406 (2025-10-06); establishes repository contribution, not exclusive authorship.",
+      "contribution": "AI-assisted application development or repository contribution",
+      "access_status": "Public repository; live functionality not independently verified",
+      "tags": [
+        "Study support",
+        "AI-generated educational applications"
+      ],
+      "source_links": [
+        {
+          "title": "Repository source",
+          "url": "https://github.com/JimWentworth/demos/blob/main/study_master/educards.html"
+        }
+      ]
+    },
+    {
+      "id": "artifact-demos-model-matching",
+      "title": "Model Matching — Accessible Drag and Drop",
+      "description": "Interactive exercise matching AI models to descriptions, with accessibility-oriented markup.",
+      "type": "HTML",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "AI-Generated Educational Applications",
+      "destination": "https://jimwentworth.github.io/demos/model_matching_accessible.html",
+      "url": "../artifacts/index.html#artifact-demos-model-matching",
+      "search_text": "Model Matching — Accessible Drag and Drop · Interactive exercise matching AI models to descriptions, with accessibility-oriented markup. · Learning activity · 2025 repository evidence · AI-Generated Educational Applications",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/demos-model-matching.svg",
+      "thumbnail_status": "placeholder — actual application preview pending",
+      "source_platform": "GitHub",
+      "registered_at": "2026-12-06T15:15:23.442Z",
+      "registered_date": "2026-12-06",
+      "attribution_status": "verified",
+      "attribution_evidence": "JimWentworth file-level commit evidence: https://github.com/JimWentworth/demos/commit/48622c9f906a1f37bde7a83193a7f4574faf2227 (2025-11-16); establishes repository contribution, not exclusive authorship.",
+      "contribution": "AI-assisted application development or repository contribution",
+      "access_status": "Public repository; live functionality not independently verified",
+      "tags": [
+        "Learning activity",
+        "AI-generated educational applications"
+      ],
+      "source_links": [
+        {
+          "title": "Repository source",
+          "url": "https://github.com/JimWentworth/demos/blob/main/model_matching_accessible.html"
+        }
+      ]
     }
   ],
   "metrics": [
