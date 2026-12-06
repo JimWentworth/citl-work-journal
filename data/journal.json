@@ -15174,6 +15174,181 @@
       "attribution_status": "unverified",
       "registered_at": "2026-12-05T21:03:47Z",
       "registration_time_basis": "Registry commit timestamp"
+    },
+    {
+      "id": "artifact-demos-deconstructing-reality",
+      "title": "Deconstructing Reality: An Interactive Guide",
+      "description": "Interactive exploration of simulacra, hyperreality and case studies in simulation.",
+      "type": "HTML",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "AI-Generated Educational Applications",
+      "destination": "https://jimwentworth.github.io/demos/deconstructing_reality.html",
+      "url": "../artifacts/index.html#artifact-demos-deconstructing-reality",
+      "search_text": "Deconstructing Reality: An Interactive Guide · Interactive exploration of simulacra, hyperreality and case studies in simulation. · Media theory · Interactive guide · 2025 repository evidence · AI-Generated Educational Applications",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/demos-deconstructing-reality.svg",
+      "thumbnail_status": "placeholder — actual application preview pending",
+      "source_platform": "GitHub",
+      "registered_at": "2026-12-06T14:42:30.718Z",
+      "registered_date": "2026-12-06",
+      "attribution_status": "verified",
+      "attribution_evidence": "JimWentworth file-level commit evidence: https://github.com/JimWentworth/demos/commit/547207a034fab381645fcb36502ef3b98c338b84 (2025-11-09); establishes repository contribution, not exclusive authorship.",
+      "contribution": "AI-assisted application development or repository contribution",
+      "access_status": "Public repository; live functionality not independently verified",
+      "tags": [
+        "Media theory",
+        "Interactive guide",
+        "AI-generated educational applications"
+      ],
+      "source_links": [
+        {
+          "title": "Repository source",
+          "url": "https://github.com/JimWentworth/demos/blob/main/deconstructing_reality.html"
+        }
+      ]
+    },
+    {
+      "id": "artifact-demos-gpt-prompt-tester",
+      "title": "GPT Prompt Tester",
+      "description": "Prompt selection, evaluation form and rubric for comparing model responses.",
+      "type": "HTML",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "AI-Generated Educational Applications",
+      "destination": "https://jimwentworth.github.io/demos/gpt_tester/index.html",
+      "url": "../artifacts/index.html#artifact-demos-gpt-prompt-tester",
+      "search_text": "GPT Prompt Tester · Prompt selection, evaluation form and rubric for comparing model responses. · AI experimentation · Evaluation tool · 2025 repository evidence · AI-Generated Educational Applications",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/demos-gpt-prompt-tester.svg",
+      "thumbnail_status": "placeholder — actual application preview pending",
+      "source_platform": "GitHub",
+      "registered_at": "2026-12-06T14:42:30.718Z",
+      "registered_date": "2026-12-06",
+      "attribution_status": "verified",
+      "attribution_evidence": "JimWentworth file-level commit evidence: https://github.com/JimWentworth/demos/commit/e1300b74fe8bd237e44c75f3e48bcc23dba9ba21 (2025-10-06); establishes repository contribution, not exclusive authorship.",
+      "contribution": "AI-assisted application development or repository contribution",
+      "access_status": "Public repository; live functionality not independently verified",
+      "tags": [
+        "AI experimentation",
+        "Evaluation tool",
+        "AI-generated educational applications"
+      ],
+      "source_links": [
+        {
+          "title": "Repository source",
+          "url": "https://github.com/JimWentworth/demos/blob/main/gpt_tester/index.html"
+        }
+      ]
+    },
+    {
+      "id": "artifact-demos-conceptual-atlas-101",
+      "title": "Conceptual Atlas — 101 Concepts",
+      "description": "Zoomable and searchable concept map with highlighting and drag interactions; distinct from the registered 60-concept atlas.",
+      "type": "HTML",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "AI-Generated Educational Applications",
+      "destination": "https://jimwentworth.github.io/demos/Concept_Map_final.html",
+      "url": "../artifacts/index.html#artifact-demos-conceptual-atlas-101",
+      "search_text": "Conceptual Atlas — 101 Concepts · Zoomable and searchable concept map with highlighting and drag interactions; distinct from the registered 60-concept atlas. · Interactive learning · Concept map · 2025 repository evidence · AI-Generated Educational Applications",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/demos-conceptual-atlas-101.svg",
+      "thumbnail_status": "placeholder — actual application preview pending",
+      "source_platform": "GitHub",
+      "registered_at": "2026-12-06T14:42:30.718Z",
+      "registered_date": "2026-12-06",
+      "attribution_status": "verified",
+      "attribution_evidence": "JimWentworth file-level commit evidence: https://github.com/JimWentworth/demos/commit/d77c0f4a494abd498055677c6ae5737e8797c0bd (2025-11-16); establishes repository contribution, not exclusive authorship.",
+      "contribution": "AI-assisted application development or repository contribution",
+      "access_status": "Public repository; live functionality not independently verified",
+      "tags": [
+        "Interactive learning",
+        "Concept map",
+        "AI-generated educational applications"
+      ],
+      "source_links": [
+        {
+          "title": "Repository source",
+          "url": "https://github.com/JimWentworth/demos/blob/main/Concept_Map_final.html"
+        }
+      ]
+    },
+    {
+      "id": "artifact-demos-andragogy-in-action",
+      "title": "Andragogy in Action — Faculty Development Portal",
+      "description": "Interactive faculty development portal exploring adult learning principles and diagnostic activities.",
+      "type": "HTML",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "AI-Generated Educational Applications",
+      "destination": "https://jimwentworth.github.io/demos/androgogy.html",
+      "url": "../artifacts/index.html#artifact-demos-andragogy-in-action",
+      "search_text": "Andragogy in Action — Faculty Development Portal · Interactive faculty development portal exploring adult learning principles and diagnostic activities. · Faculty development · Learning portal · 2025 repository evidence · AI-Generated Educational Applications",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/demos-andragogy-in-action.svg",
+      "thumbnail_status": "placeholder — actual application preview pending",
+      "source_platform": "GitHub",
+      "registered_at": "2026-12-06T14:42:30.718Z",
+      "registered_date": "2026-12-06",
+      "attribution_status": "verified",
+      "attribution_evidence": "JimWentworth file-level commit evidence: https://github.com/JimWentworth/demos/commit/d77c0f4a494abd498055677c6ae5737e8797c0bd (2025-11-16); establishes repository contribution, not exclusive authorship.",
+      "contribution": "AI-assisted application development or repository contribution",
+      "access_status": "Public repository; live functionality not independently verified",
+      "tags": [
+        "Faculty development",
+        "Learning portal",
+        "AI-generated educational applications"
+      ],
+      "source_links": [
+        {
+          "title": "Repository source",
+          "url": "https://github.com/JimWentworth/demos/blob/main/androgogy.html"
+        }
+      ]
+    },
+    {
+      "id": "artifact-demos-being-digital",
+      "title": "Being Digital: An Interactive Exploration",
+      "description": "Interactive exploration of the transition from atoms to bits and its implications.",
+      "type": "HTML",
+      "date": null,
+      "year": null,
+      "projects": [],
+      "collection": "AI-Generated Educational Applications",
+      "destination": "https://jimwentworth.github.io/demos/atomstobits.html",
+      "url": "../artifacts/index.html#artifact-demos-being-digital",
+      "search_text": "Being Digital: An Interactive Exploration · Interactive exploration of the transition from atoms to bits and its implications. · Media theory · Interactive guide · 2025 repository evidence · AI-Generated Educational Applications",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/demos-being-digital.svg",
+      "thumbnail_status": "placeholder — actual application preview pending",
+      "source_platform": "GitHub",
+      "registered_at": "2026-12-06T14:42:30.718Z",
+      "registered_date": "2026-12-06",
+      "attribution_status": "verified",
+      "attribution_evidence": "JimWentworth file-level commit evidence: https://github.com/JimWentworth/demos/commit/59810a026a54b1c72649d9fb1029610204c0920f (2025-11-16); establishes repository contribution, not exclusive authorship.",
+      "contribution": "AI-assisted application development or repository contribution",
+      "access_status": "Public repository; live functionality not independently verified",
+      "tags": [
+        "Media theory",
+        "Interactive guide",
+        "AI-generated educational applications"
+      ],
+      "source_links": [
+        {
+          "title": "Repository source",
+          "url": "https://github.com/JimWentworth/demos/blob/main/atomstobits.html"
+        }
+      ]
     }
   ],
   "metrics": [
