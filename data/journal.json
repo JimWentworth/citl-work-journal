@@ -2462,7 +2462,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/0605acd17cc38775.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/17_adaptive_followup.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/17_adaptive_followup.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Adult plasticity and belief: earned, specific, kept by use",
@@ -2608,7 +2615,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/51121968e7c5445a.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/27_audio_prompt_response.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/27_audio_prompt_response.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Automation bias: practise disagreeing",
@@ -2738,7 +2752,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/97147c98e7b120bd.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/08_bias_probe_next_word.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/08_bias_probe_next_word.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Bloom's Taxonomy Verb Selector",
@@ -3106,7 +3127,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/6a51339c4d56587c.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/22_categorize_buckets.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/22_categorize_buckets.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Certificate Completion Checklist",
@@ -3140,7 +3168,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/dd97cf257194cbf7.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/26_chat_simulation_role_prompt.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/26_chat_simulation_role_prompt.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Choose the Right AI Tool – Decision Wizard",
@@ -3259,7 +3294,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/6613c2aaba7299a3.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/23_concept_map_builder.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/23_concept_map_builder.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Conceptual Atlas — 60 Concepts",
@@ -3310,7 +3352,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/dfd42685d21ceb4c.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/15_confidence_question.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/15_confidence_question.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Confident and wrong: fluency is not understanding",
@@ -3642,7 +3691,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/52abf1f6a36152da.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/11_pairs_click_match.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/11_pairs_click_match.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Depth and meaning: what you think about is what you keep",
@@ -4027,7 +4083,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/c75d585e98459063.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/12_ethics_self_check.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/12_ethics_self_check.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Ethics, Privacy & Risk",
@@ -4790,7 +4853,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/17811f73f2641ff0.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/09_flashcards_model_tool_agent.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/09_flashcards_model_tool_agent.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Focused and diffuse modes: why stepping away helps",
@@ -4898,7 +4968,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/17bcac86dcf42222.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/01_mcq_basics.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/01_mcq_basics.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "GenAI Fluency — Interaction Library",
@@ -4915,7 +4992,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/aeb6c1469ca927de.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/index.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/index.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "GenAI Glossary",
@@ -5057,7 +5141,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/3b5d500737b26f31.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/20_generate_evaluate_compare.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/20_generate_evaluate_compare.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Generate HTML from a website screenshot",
@@ -5372,7 +5463,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/2a9380d9ecf4bea7.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/02_true_false_guardrails.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/02_true_false_guardrails.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Habits, not willpower: how study becomes automatic",
@@ -6162,7 +6260,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/4507dc2a83808351.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/10_hotspots_risks.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/10_hotspots_risks.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "How To Use This Course",
@@ -6304,7 +6409,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/30760976e0cc1c43.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/13_image_mcq.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/13_image_mcq.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Impostor feelings: common, real, and not evidence",
@@ -6378,7 +6490,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/16f8091e145d40e3.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/21_timeline_milestones.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/21_timeline_milestones.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Interactive Video — Pause & Respond",
@@ -6395,7 +6514,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/50c425e9bb7e9536.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/25_interactive_video.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/25_interactive_video.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Intrinsic motivation: find your own reason",
@@ -6501,7 +6627,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/83908b6aa4ea51fa.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/04_fill_in_blank.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/04_fill_in_blank.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "LLM Cognitive Architecture Curriculum",
@@ -6907,7 +7040,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/0ad015d1030fcd5a.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/03_drag_match_terms.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/03_drag_match_terms.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Mechanics",
@@ -7653,7 +7793,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/dd36b1074ab5e5b0.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/07_prompt_improvement_lab.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/07_prompt_improvement_lab.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Prompt Pattern Flip Cards",
@@ -8026,7 +8173,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/a050cb0265a6004d.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/19_scenario_reflection_journal.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/19_scenario_reflection_journal.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Scenario — Using AI for Research",
@@ -8043,7 +8197,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/16e3028336ac26e7.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/06_scenario_branching.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/06_scenario_branching.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Seeing yourself: same-race teachers",
@@ -8079,7 +8240,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/837d22e4df6f9f68.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/14_select_all_apply.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/14_select_all_apply.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Short Answer — Keyword Check",
@@ -8096,7 +8264,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/c49ecc7d99698224.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/18_short_answer_keywords.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/18_short_answer_keywords.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Sleep on a schedule: timing matters, not just hours",
@@ -8151,7 +8326,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/ffa99062562d9f28.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/05_sort_workflow.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/05_sort_workflow.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Spacing and sleep: time apart makes it last",
@@ -8282,7 +8464,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/3dad0020716a09ba.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/24_step_by_step_accordion.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/24_step_by_step_accordion.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Stereotype threat, carefully",
@@ -9229,7 +9418,14 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/e63bd98c35a49fb8.jpg",
       "destination": "https://jimwentworth.github.io/GenAI/H5P-Library/16_timed_quickfire.html",
-      "source_platform": "GitHub"
+      "source_platform": "GitHub",
+      "source_links": [
+        {
+          "title": "Original demos repository source (identical Git blob)",
+          "url": "https://github.com/JimWentworth/demos/blob/main/interactions/h5p/16_timed_quickfire.html"
+        }
+      ],
+      "attribution_evidence": "Identical Git blob in demos and GenAI repositories; JimWentworth upload commit https://github.com/JimWentworth/demos/commit/f52dcf8a25ea0b5d30390284c152b5ef1de6826b (2025-10-16). Repository contribution documented; exclusive authorship not established."
     },
     {
       "title": "Tokens and Context Windows — Understanding Limits",
