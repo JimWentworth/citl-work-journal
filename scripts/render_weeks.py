@@ -1,5 +1,6 @@
 """Generate approved canonical weekly pages while preserving legacy entries."""
-import html,json,re
+import html,json,re,posixpath
+from urllib.parse import urlsplit
 def esc(v): return html.escape(str(v or ''),quote=True)
 def render_weeks(dest):
     d=json.loads((dest/'data/journal.json').read_text())
@@ -8,20 +9,43 @@ def render_weeks(dest):
     if not generated:return
     artifacts={a['id']:a for a in d['artifacts']}
     projects={p['id']:p for p in d['projects']}
+    def preview_src(value,base,prefix):
+        if not isinstance(value,str) or not value:return None
+        u=urlsplit(value)
+        if u.scheme=='https' and u.netloc and not u.username and not u.password:return value
+        if u.scheme or u.netloc or value.startswith('/'):return None
+        local=posixpath.normpath(posixpath.join(base,value))
+        if local.startswith('../') or not (dest/local).is_file():return None
+        return prefix+local
+    def preview(src,href,title):
+        return f'<a class="journal-thumb" href="{esc(href)}"><img loading="lazy" src="{esc(src)}" alt=""><span>{esc(title)}</span></a>'
     def content(w,prefix):
         sections=[]
+        shown=set()
         for a in d['activities']:
             if a['journal_date']!=w['date']:continue
             links=[]
+            thumbs=[]
             for ident in a.get('artifact_ids',[]):
                 item=artifacts[ident]
                 if item['display'] not in ('hidden','archived'):
-                    links.append(f'<a href="{prefix}artifacts/index.html#{esc(ident)}">{esc(item["title"])}</a>')
+                    href=f'{prefix}artifacts/index.html#{ident}'
+                    links.append(f'<a href="{esc(href)}">{esc(item["title"])}</a>')
+                    src=preview_src(item.get('thumbnail'),'artifacts',prefix)
+                    if src and ident not in shown and len(thumbs)<3:
+                        thumbs.append(preview(src,href,item['title']))
+                        shown.add(ident)
             if a.get('project_id'):
                 p=projects[a['project_id']]
                 links.insert(0,f'<a href="{prefix}projects/{esc(p["id"])}.html">{esc(p["name"])}</a>')
+                if not thumbs and p['id'] not in shown and p.get('display') not in ('hidden','archived'):
+                    src=preview_src(p.get('thumbnail'),'projects',prefix)
+                    if src:
+                        thumbs.append(preview(src,f'{prefix}projects/{p["id"]}.html',p['name']+' — project'))
+                        shown.add(p['id'])
+            gallery='<div class="journal-thumbs" aria-label="Related artifact and project previews">'+''.join(thumbs)+'</div>' if thumbs else ''
             outcome=f'<p><strong>Outcome:</strong> {esc(a["outcome"])}</p>' if a.get('outcome') else ''
-            sections.append(f'<section class="journal-section"><h2>{esc(a["section"])}</h2><p>{esc(a["summary"])}</p>{outcome}<p>{" · ".join(links)}</p></section>')
+            sections.append(f'<section class="journal-section"><h2>{esc(a["section"])}</h2><p>{esc(a["summary"])}</p>{outcome}<p>{" · ".join(links)}</p>{gallery}</section>')
         return f'<p>{esc(w["overview"])}</p>'+''.join(sections)+f'<section class="journal-section"><h2>Next steps</h2><p>{esc(w["next_steps"])}</p></section>'
     for w in generated:
         title=esc(w['title'])
