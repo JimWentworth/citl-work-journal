@@ -3,9 +3,9 @@
   "weeks": [
     {
       "date": "2026-12-11",
-      "title": "December 5 – December 11, 2026 (in progress)",
-      "overview": "Work recorded so far this week focuses on an evidence-informed redesign approach for undergraduate assessment: motivating purposeful intellectual effort while giving students deliberate agency over AI use. Also refined student-facing AI fluency and academic integrity materials for the AI Fluency Certificate.",
-      "next_steps": "Review boundary conditions in the learning-science evidence; develop discipline-specific assignment examples and a hands-on faculty workshop; design separate measures of motivation, learning and self-regulation. Continue adding verified work during the reporting week.",
+      "title": "December 4 – December 11, 2026 (in progress)",
+      "overview": "Work recorded so far this week concentrates on translating CITL's generative AI faculty development experience into reusable institutional resources, developing the AAC&U presentation and toolkit, strengthening professional knowledge management infrastructure, and documenting earlier instructional development work. This is an in-progress entry, not a completed weekly report.",
+      "next_steps": "Advance the AAC&U toolkit and conference materials; continue developing assessment redesign resources; reconcile curriculum coordination and faculty development activities; and complete the first routine discovery, approval and publication cycle on December 11.",
       "render_mode": "canonical"
     },
     {
@@ -525,8 +525,8 @@
       "status": "development",
       "display": "standard",
       "objective": "Maintain a searchable, evidence-grounded professional record that captures weekly work, preserves reusable artifacts, tracks project development and supports contextual reporting for leadership.",
-      "progress": "The central registry, searchable artifact library, generated project dashboards, reviewed weekly capture workflow and report interface are established. Browser deployment checks are in place. Artifact discovery and classification continue; authenticated direct publishing remains a separate prototype and is not operational.",
-      "next_steps": "Demonstrate a reliable reviewed capture-to-report workflow by December 14, 2026, with routine use targeted for January 2027. Historical completeness is not an MVP release gate.",
+      "progress": "Canonical registry, searchable artifact library, project dashboards, metadata editing and reviewed weekly publication processor are established. Publication processor deployment and automated validation passed. A partial-week discovery rehearsal has identified the need for incremental updates to existing weeks.",
+      "next_steps": "Complete the December 11 routine weekly discovery and approved publication test; continue attribution review and implement controlled existing-week update support.",
       "workstreams": [
         {
           "title": "Central registry and generated site",
@@ -590,7 +590,7 @@
           "status": "Planned"
         }
       ],
-      "snapshot_updated": "2026-12-05",
+      "snapshot_updated": "2026-12-07",
       "dashboard_type": "visual",
       "registry_monitor": true,
       "metric_targets": [
@@ -652,8 +652,8 @@
       "category": "Conference",
       "status": "planning",
       "objective": "Develop an interactive, evidence-informed seminar that equips educational developers to facilitate pedagogically grounded AI curriculum conversations and adapt the Summer AI Studio faculty engagement model to their own institutions.",
-      "progress": "A seminar proposal is now registered. It establishes two signature active-learning activities, five participant learning outcomes, a 75-minute agenda and a transferable Facilitator’s Workshop Kit. Preliminary Studio evidence is identified; analysis, seminar materials and kit development remain planned. Conference acceptance and delivery are not established by the proposal.",
-      "next_steps": "Develop the resource packet as a reusable faculty engagement contribution rather than conference handouts alone. Proposal and deliverables remain subject to review.",
+      "progress": "A seminar proposal is registered, and a working AI Fluency Toolkit development preview has been established. Institutional context, faculty engagement framework, training development resources, knowledge and prompt libraries and reuse guidance are underway. Conference delivery and adoption remain unconfirmed.",
+      "next_steps": "Refine the toolkit, verify supporting resources, test institutional adaptation workflows and prepare conference materials for January 2027.",
       "display": "standard",
       "id": "aac-u-presentation",
       "dashboard_type": "visual",
@@ -695,9 +695,11 @@
         "Build seminar slides, participant resource access and rehearsal plan"
       ],
       "key_artifact_ids": [
-        "artifact-drive-1J5n-h29vnilt2uf180NlNM3nh6b11cUD"
+        "artifact-drive-1J5n-h29vnilt2uf180NlNM3nh6b11cUD",
+        "artifact-ai-fluency-toolkit-aacu-20261206",
+        "artifact-drive-1sB-6idhZr3ozwRlxWe4kz2iynRwPddJOrE-CeoJ9SsA"
       ],
-      "snapshot_updated": "2026-12-05",
+      "snapshot_updated": "2026-12-07",
       "session_agenda": [
         {
           "title": "Setting the Stage",
@@ -816,55 +818,6 @@
     }
   ],
   "activities": [
-    {
-      "id": "2026-12-11-ai-fluency-integrity-content",
-      "date": "2026-12-05",
-      "journal_date": "2026-12-11",
-      "section": "AI Fluency Certificate — Academic integrity and responsible AI use",
-      "project_id": "ai-fluency",
-      "classification_status": "confirmed",
-      "summary": "Refined student-facing instructional content on productive struggle and the distinction between AI fluency and accuracy. Developed and revised knowledge checks on AI fluency and academic integrity. Consolidated two instructional pages covering academic integrity, verification, attribution, transparency and accountability into one concise resource titled Academic Integrity, Verification, and Responsible AI Use.",
-      "outcome": "Prepared the consolidated page in Canvas-ready HTML without an embedded knowledge check. Canvas publication and student use have not been confirmed.",
-      "artifact_ids": [
-        "artifact-academic-integrity-verification-responsible-ai-20261205"
-      ]
-    },
-    {
-      "id": "2026-12-11-ai-fluency-module-cards-backfill",
-      "date": "2026-12-05",
-      "journal_date": "2026-12-11",
-      "section": "AI Fluency Certificate — Module card redesign",
-      "project_id": "ai-fluency",
-      "classification_status": "confirmed",
-      "summary": "Cataloged the August 15 redesign of 12 module cards for the Generative AI Fluency Certificate. Recreated the cards as individual assets using the grid’s titles and iconography, with consistent numbering and a more compact footer as a design goal. The Beginner label appears only on cards 01–04.",
-      "outcome": "Added a gallery of the 12 recreated designs to the journal on December 5.",
-      "artifact_ids": [
-        "artifact-ai-fluency-module-card-gallery"
-      ]
-    },
-    {
-      "id": "2026-12-11-gemini-image-context-backfill",
-      "date": "2026-12-05",
-      "journal_date": "2026-12-11",
-      "section": "Generative AI Quick Tips — Image to JSON",
-      "project_id": "quick-tips",
-      "classification_status": "confirmed",
-      "summary": "Cataloged an August 31, 2026 example of turning a poster image into structured JSON. The Gemini review-and-retention example uses a reusable image schema to capture layout, typography, visible text, alt text, and areas of uncertainty where the source is obscured.",
-      "outcome": "Created a JSON context file and checked it against the supplied schema. Added this historical example to the journal on December 5."
-    },
-    {
-      "id": "2026-12-11-assessment-redesign-1",
-      "date": "2026-12-05",
-      "journal_date": "2026-12-11",
-      "section": "Assessment redesign — Purposeful effort, learning science, and AI agency",
-      "project_id": null,
-      "classification_status": "unclassified",
-      "summary": "Developed an initial framework for redesigning undergraduate assignments so that the intellectual work required to meet learning goals is also meaningfully motivating, rather than merely easy or efficient. Explored prediction and curiosity, retrieval, metacognitive pauses, incubation, feedback after errors, spacing, self-explanation, interleaving, autonomy and competence. Added student choice about whether and what to offload to generative AI, distinguishing useful support from delegation that displaces essential learning. Proposed a faculty workshop built around diagnosing assignment incentives, identifying indispensable thinking, selecting mechanisms, and aligning evidence and rubrics. The framework is exploratory; it is not a completed literature review, delivered workshop or measured outcome.",
-      "outcome": "Produced a shareable working-framework page with provisional design moves, research starting points and a proposed workshop sequence.",
-      "artifact_ids": [
-        "artifact-assessment-redesign-learning-mechanisms-20261205"
-      ]
-    },
     {
       "id": "2026-12-04-1",
       "journal_date": "2026-12-04",
@@ -1051,6 +1004,104 @@
       "project_id": null,
       "classification_status": "unclassified",
       "summary": "Research, experimentation and prototyping Created and revised HTML-based workshop activities addressing instructional context, assessment constraints and AI use. Repository history documents revisions to the assessment materials on November 3 and November 6. Selective retrospective based on accessible professional conversations, activity records and dated repository evidence. Direct links to historical draft artifacts were not recovered; development is distinguished from confirmed delivery, publication and adoption."
+    },
+    {
+      "id": "2026-12-11-aacu-toolkit-development",
+      "date": "2026-12-06",
+      "section": "AAC&U — AI Fluency Toolkit",
+      "project_id": "aac-u-presentation",
+      "summary": "Established a working web-based toolkit to help educational developers and institutions adapt Illinois' approach to generative AI fluency training. Emphasized educational judgment rather than AI adoption. Developed institutional context resources, a faculty engagement framework, training development pathways, knowledge and prompt libraries, and reuse guidance. Refined navigation, visual presentation and the process for establishing reusable institutional context in AI-assisted development environments.",
+      "outcome": "Development preview and worked institutional context example available. Conference delivery, institutional adoption and evaluation outcomes remain unconfirmed.",
+      "artifact_ids": [
+        "artifact-ai-fluency-toolkit-aacu-20261206",
+        "artifact-drive-1sB-6idhZr3ozwRlxWe4kz2iynRwPddJOrE-CeoJ9SsA"
+      ],
+      "journal_date": "2026-12-11",
+      "classification_status": "confirmed"
+    },
+    {
+      "id": "2026-12-11-journal-operational-development",
+      "date": "2026-12-05",
+      "section": "Professional knowledge management — Weekly Journal",
+      "project_id": "professional-journal",
+      "summary": "Advanced the professional journal from an archive prototype toward an operational documentation and reporting system. Established reviewed weekly publication processing, artifact metadata editing, canonical page generation, duplicate detection, attribution requirements for new registrations and deployment testing. Corrected registration timestamp and identifier issues affecting recent additions.",
+      "outcome": "Automated validation and deployment passed for the publication processor. The first routine weekly review and an approved end-to-end publication transaction remain to be tested.",
+      "artifact_ids": [
+        "artifact-citl-weekly-journal"
+      ],
+      "journal_date": "2026-12-11",
+      "classification_status": "confirmed"
+    },
+    {
+      "id": "2026-12-11-campus-ai-infrastructure-brief",
+      "date": "2026-12-05",
+      "section": "Campus AI Infrastructure — Strategic synthesis",
+      "project_id": "campus-ai-infrastructure",
+      "summary": "Developed an executive overview of recent cross-campus discussions concerning AI gateways, agentic AI infrastructure, managed model access and governance. Identified potential implications for CITL's faculty support, instructional application development and responsible innovation activities. Organized the initiative as a distinct journal project.",
+      "outcome": "Executive briefing draft prepared. Infrastructure decisions and implementation commitments remain unconfirmed.",
+      "artifact_ids": [],
+      "journal_date": "2026-12-11",
+      "classification_status": "confirmed"
+    },
+    {
+      "id": "2026-12-11-ai-fluency-integrity-content",
+      "date": "2026-12-05",
+      "journal_date": "2026-12-11",
+      "section": "AI Fluency Certificate — Academic integrity and responsible AI use",
+      "project_id": "ai-fluency",
+      "classification_status": "confirmed",
+      "summary": "Recovered and documented earlier student-facing instructional development on productive struggle, AI fluency and accuracy, academic integrity, verification, attribution, transparency and accountability. The consolidated resource originated in an earlier 2026 conversation.",
+      "outcome": "Canvas-ready HTML preserved in the journal. Recent registration does not establish new development or Canvas publication this week.",
+      "artifact_ids": [
+        "artifact-academic-integrity-verification-responsible-ai-20261205"
+      ]
+    },
+    {
+      "id": "2026-12-11-ai-fluency-module-cards-backfill",
+      "date": "2026-12-05",
+      "journal_date": "2026-12-11",
+      "section": "AI Fluency Certificate — Module card redesign",
+      "project_id": "ai-fluency",
+      "classification_status": "confirmed",
+      "summary": "Cataloged the August 15 redesign of 12 module cards for the Generative AI Fluency Certificate. Recreated the cards as individual assets using the grid’s titles and iconography, with consistent numbering and a more compact footer as a design goal. The Beginner label appears only on cards 01–04.",
+      "outcome": "Added a gallery of the 12 recreated designs to the journal on December 5.",
+      "artifact_ids": [
+        "artifact-ai-fluency-module-card-gallery"
+      ]
+    },
+    {
+      "id": "2026-12-11-gemini-image-context-backfill",
+      "date": "2026-12-05",
+      "journal_date": "2026-12-11",
+      "section": "Generative AI Quick Tips — Image to JSON",
+      "project_id": "quick-tips",
+      "classification_status": "confirmed",
+      "summary": "Cataloged an August 31, 2026 example of turning a poster image into structured JSON. The Gemini review-and-retention example uses a reusable image schema to capture layout, typography, visible text, alt text, and areas of uncertainty where the source is obscured.",
+      "outcome": "Created a JSON context file and checked it against the supplied schema. Added this historical example to the journal on December 5."
+    },
+    {
+      "id": "2026-12-11-assessment-redesign-1",
+      "date": "2026-12-05",
+      "journal_date": "2026-12-11",
+      "section": "Assessment redesign — Purposeful effort, learning science, and AI agency",
+      "project_id": null,
+      "classification_status": "unclassified",
+      "summary": "Documented and revisited an earlier working framework for redesigning undergraduate assignments so that the intellectual work required to meet learning goals is also meaningfully motivating, rather than merely easy or efficient. Explored prediction and curiosity, retrieval, metacognitive pauses, incubation, feedback after errors, spacing, self-explanation, interleaving, autonomy and competence. Added student choice about whether and what to offload to generative AI, distinguishing useful support from delegation that displaces essential learning. Proposed a faculty workshop built around diagnosing assignment incentives, identifying indispensable thinking, selecting mechanisms, and aligning evidence and rubrics. The framework is exploratory; it is not a completed literature review, delivered workshop or measured outcome.",
+      "outcome": "Recovered a shareable working-framework page with provisional design moves, research starting points and a proposed workshop sequence. Original development discussion dates to October 2026; recent documentation is not new creation.",
+      "artifact_ids": [
+        "artifact-assessment-redesign-learning-mechanisms-20261205"
+      ]
+    },
+    {
+      "id": "2026-12-11-historical-artifact-recovery",
+      "date": "2026-12-05",
+      "section": "Historical artifact recovery — Documentation and curation",
+      "project_id": "professional-journal",
+      "summary": "Expanded documentation of earlier generative AI instructional materials, module designs, interactive applications, visual communication resources and professional presentations. Reviewed Google-sourced materials for attribution and excluded three confirmed externally authored resources from the professional inventory.",
+      "outcome": "Historical registration is distinct from new creation. Retrospective attribution review remains incomplete.",
+      "artifact_ids": [],
+      "journal_date": "2026-12-11",
+      "classification_status": "confirmed"
     }
   ],
   "artifacts": [
@@ -15749,6 +15800,62 @@
           "url": "https://github.com/JimWentworth/demos/blob/main/model_matching_accessible.html"
         }
       ]
+    },
+    {
+      "id": "artifact-ai-fluency-toolkit-aacu-20261206",
+      "title": "AI Fluency Toolkit — Institutional Development and Reuse",
+      "description": "Working toolkit for educational developers adapting Illinois' approach to generative AI fluency training. Includes institutional context, faculty engagement framework, training development, knowledge and prompt libraries, and reuse guidance.",
+      "type": "Website",
+      "date": "2026-12-06",
+      "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/",
+      "source_platform": "GitHub",
+      "attribution_evidence": "Documented December 6 collaborative development conversation and inspected repository overview; portfolio owner's direction and development documented.",
+      "contribution": "Developer and educational design lead",
+      "year": "2026",
+      "projects": [
+        "aac-u-presentation",
+        "ai-fluency"
+      ],
+      "collection": "Faculty development",
+      "url": "../artifacts/index.html#artifact-ai-fluency-toolkit-aacu-20261206",
+      "search_text": "AI Fluency Toolkit — Institutional Development and Reuse · Working toolkit for educational developers adapting Illinois' approach to generative AI fluency training. Includes institutional context, faculty engagement framework, training development, knowledge and prompt libraries, and reuse guidance. · Website · AAC&U AI fluency",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "thumbnail_status": "Preview pending",
+      "registered_at": "2026-12-07T11:42:04.183Z",
+      "registered_date": "2026-12-07",
+      "attribution_status": "verified",
+      "access_status": "Approved public-safe link",
+      "date_basis": "December 6 development documented in conversation and source"
+    },
+    {
+      "id": "artifact-drive-1sB-6idhZr3ozwRlxWe4kz2iynRwPddJOrE-CeoJ9SsA",
+      "title": "Institutional Context Template — Illinois Worked Example",
+      "description": "Version 0.1 canonical context example covering educational purpose, branding, technology governance, accessibility and instructional development; distinguishes local working decisions from institutional policy.",
+      "type": "Google Docs",
+      "date": "2026-12-06",
+      "destination": "https://docs.google.com/document/d/1sB-6idhZr3ozwRlxWe4kz2iynRwPddJOrE-CeoJ9SsA/edit",
+      "source_platform": "Google Drive",
+      "attribution_evidence": "December 6 collaborative development context, reviewed source document and user approval of trial review; anyone-with-link permission verified.",
+      "contribution": "Educational design and AI-assisted document development",
+      "year": "2026",
+      "projects": [
+        "aac-u-presentation",
+        "ai-fluency"
+      ],
+      "collection": "Faculty development",
+      "url": "../artifacts/index.html#artifact-drive-1sB-6idhZr3ozwRlxWe4kz2iynRwPddJOrE-CeoJ9SsA",
+      "search_text": "Institutional Context Template — Illinois Worked Example · Version 0.1 canonical context example covering educational purpose, branding, technology governance, accessibility and instructional development; distinguishes local working decisions from institutional policy. · Google Docs · AAC&U AI fluency",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": null,
+      "thumbnail_status": "Preview pending",
+      "registered_at": "2026-12-07T11:42:04.183Z",
+      "registered_date": "2026-12-07",
+      "attribution_status": "verified",
+      "access_status": "Approved public-safe link",
+      "date_basis": "December 6 development documented in conversation and source"
     }
   ],
   "metrics": [
