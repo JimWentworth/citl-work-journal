@@ -22,3 +22,5 @@ Added read-only Data quality review page linked from shared footer, with overlap
 2026-12-05: Cataloged the August 15 AI Fluency Certificate module card redesign and added a gallery of all 12 designs. The registry validator and staged site build passed, and the gallery is linked from the current journal and project. Deployment verification follows the commit.
 
 2026-12-07: Added opt-in anonymous website screenshot capture during staged deployment, limited to verified approved public owner-hosted sites. AI Fluency Toolkit is the first opt-in. Data Quality flags capture failures; no private content capture. Source registry retains pending preview until a durable image is supplied. CI/browser and actual screenshot verification pending. Google Drive and Claude previews are not automated by this change.
+
+2026-12-07: Canonical weekly renderer now embeds linked artifact thumbnails and project fallback previews, using existing journal styles and correct homepage/detail relative paths. Added synthetic thumbnail assertions. No activity or artifact records changed. Deployment and visual verification pending.
