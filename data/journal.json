@@ -15878,7 +15878,9 @@
       "registered_date": "2026-12-07",
       "attribution_status": "verified",
       "access_status": "Approved public-safe link",
-      "date_basis": "December 6 development documented in conversation and source"
+      "date_basis": "December 6 development documented in conversation and source",
+      "thumbnail_capture": "approved-public-website",
+      "thumbnail_expected_heading": "AI Fluency Toolkit"
     },
     {
       "id": "artifact-drive-1sB-6idhZr3ozwRlxWe4kz2iynRwPddJOrE-CeoJ9SsA",

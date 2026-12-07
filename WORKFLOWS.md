@@ -11,3 +11,6 @@ Use a clean checkout of the intended branch. Run python3 scripts/check_registry.
 
 ## Reporting
 Select dates and project; distinguish recorded activity, contextual artifacts and outcome metrics. Do not treat newly registered historical artifacts as newly created work. Browser reports are deterministic; export evidence for AI narrative synthesis and review before sharing.
+
+## Thumbnail acquisition
+Use real previews first. Public website screenshot capture is opt-in per verified artifact (thumbnail_capture=approved-public-website, approved public-safe access, Website type, owner-controlled jimwentworth.github.io destination). The deployment build captures the landing page in an isolated anonymous browser with external network requests blocked; screenshots and capture status are written only to the staged site registry. Capture failure leaves the artifact usable and flags the Data Quality queue. Limit twelve eligible captures per build; source records remain pending until a permanent approved thumbnail is supplied. Existing thumbnails are never replaced. Google Docs, Slides, videos and Claude require separately reviewed source previews or labeled placeholders; no private content capture or permissions changes.

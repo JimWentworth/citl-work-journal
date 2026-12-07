@@ -8,3 +8,5 @@ Canonical file: data/journal.json. Root arrays: weeks, projects, activities, art
 - metrics: id, project_id, label, value, unit, basis, optional source_artifact_id/source_activity_id. Counts of documentation are not impact measures.
 
 Relationships: artifact.projects -> projects.id; activity.project_id -> projects.id; activity.journal_date -> weeks.date; key_artifact_ids and activity.artifact_ids -> artifacts.id. Multiple artifact project associations are permitted. Preserve all unrelated fields during edits. Display values featured/standard/archived/hidden do not enforce privacy. New fields must be backward-compatible or require an explicit schema migration.
+
+Optional thumbnail_capture=approved-public-website and thumbnail_expected_heading authorize a staged anonymous capture for eligible public websites. The published registry may include thumbnail_captured_at and a generated thumbnail/status not present in source registry; builds do not write back. Missing or failed previews remain reviewable. Existing explicit thumbnails take precedence.

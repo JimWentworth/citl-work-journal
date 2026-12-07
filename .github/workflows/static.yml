@@ -40,12 +40,14 @@ jobs:
       - name: Check JavaScript syntax
         run: |
           for file in *.js; do node --check "$file"; done
-      - name: Render shared site components
-        run: python3 scripts/build_site.py "$RUNNER_TEMP/journal-site"
       - name: Install browser test dependencies
         run: |
           npm install --no-save --package-lock=false playwright@1.51.1
           npx playwright install --with-deps chromium
+      - name: Render shared site components
+        env:
+          CAPTURE_PUBLIC_PREVIEWS: '1'
+        run: python3 scripts/build_site.py "$RUNNER_TEMP/journal-site"
       - name: Verify staged site in browser
         run: |
           python3 -m http.server 8765 --bind 127.0.0.1 --directory "$RUNNER_TEMP/journal-site" > "$RUNNER_TEMP/journal-http.log" 2>&1 &
@@ -55,7 +57,7 @@ jobs:
             if curl --fail --silent http://127.0.0.1:8765/artifacts/index.html -o /dev/null; then break; fi
             sleep 1
           done
-          node scripts/browser_parity.mjs
+          REGISTRY="$RUNNER_TEMP/journal-site/data/journal.json" node scripts/browser_parity.mjs
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
