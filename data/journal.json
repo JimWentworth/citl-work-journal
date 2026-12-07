@@ -697,7 +697,8 @@
       "key_artifact_ids": [
         "artifact-drive-1J5n-h29vnilt2uf180NlNM3nh6b11cUD",
         "artifact-ai-fluency-toolkit-aacu-20261206",
-        "artifact-drive-1sB-6idhZr3ozwRlxWe4kz2iynRwPddJOrE-CeoJ9SsA"
+        "artifact-drive-1sB-6idhZr3ozwRlxWe4kz2iynRwPddJOrE-CeoJ9SsA",
+        "artifact-ai-fluency-toolkit-sitemap-20261207"
       ],
       "snapshot_updated": "2026-12-07",
       "session_agenda": [
@@ -1102,9 +1103,59 @@
       "artifact_ids": [],
       "journal_date": "2026-12-11",
       "classification_status": "confirmed"
+    },
+    {
+      "id": "2026-12-11-aacu-toolkit-sitemap-audit",
+      "date": "2026-12-07",
+      "journal_date": "2026-12-11",
+      "section": "AAC&U — AI Fluency Toolkit",
+      "project_id": "aac-u-presentation",
+      "classification_status": "confirmed",
+      "summary": "Audited the toolkit's 138 HTML pages, including Markdown-backed and catalog-generated navigation, and identified content-linked, development-only, orphaned and legacy pages. Created a searchable site map and CSV inventory with direct page links and incoming references.",
+      "outcome": "Dated audit registered as a supporting toolkit artifact. Five orphaned worked-example pages identified for possible contextual integration. Live HTTP responses and browser behavior remain untested; no toolkit pages changed.",
+      "artifact_ids": [
+        "artifact-ai-fluency-toolkit-aacu-20261206",
+        "artifact-ai-fluency-toolkit-sitemap-20261207"
+      ]
     }
   ],
   "artifacts": [
+    {
+      "id": "artifact-ai-fluency-toolkit-sitemap-20261207",
+      "title": "AI Fluency Toolkit — Site Map and Link Audit",
+      "description": "Dated audit of all 138 HTML pages in the AI Fluency Toolkit, grouped into 13 sections with direct links, incoming references, navigation routes and filters. Identifies 106 content-linked pages, 13 development-only pages, 16 orphan/inventory-only pages and 3 legacy redirects; records knowledge-library integration and priorities for reconnecting worked examples.",
+      "type": "HTML",
+      "date": "2026-12-07",
+      "year": "2026",
+      "projects": [
+        "aac-u-presentation",
+        "ai-fluency"
+      ],
+      "collection": "Faculty development",
+      "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/ai-fluency-toolkit-sitemap-2026-12-07.html",
+      "url": "../artifacts/index.html#artifact-ai-fluency-toolkit-sitemap-20261207",
+      "search_text": "AI Fluency Toolkit — Site Map and Link Audit · Dated audit of all 138 HTML pages in the AI Fluency Toolkit, grouped into 13 sections with direct links, incoming references, navigation routes and filters. Identifies 106 content-linked pages, 13 development-only pages, 16 orphan/inventory-only pages and 3 legacy redirects; records knowledge-library integration and priorities for reconnecting worked examples. · sitemap · repository · site architecture · AAC&U · AI fluency",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/toolkit-sitemap.svg",
+      "thumbnail_status": "Generated snapshot illustration",
+      "source_platform": "ChatGPT / GitHub Pages",
+      "date_basis": "December 7, 2026 site map and repository link audit conversation; pinned toolkit commit 302842cbb4e3be77452834151177804c07b47c27",
+      "registered_date": "2026-12-07",
+      "attribution_status": "verified",
+      "attribution_evidence": "User-directed December 7 repository audit and generated HTML/CSV; journal version reconstructed from the audit records and pinned repository page index.",
+      "contribution": "Directed toolkit architecture review and AI-assisted link audit",
+      "access_status": "Public journal artifact; repository paths verified, live HTTP and browser testing pending",
+      "tags": [
+        "AI Fluency Toolkit",
+        "site map",
+        "link audit",
+        "repository",
+        "quality assurance",
+        "AAC&U",
+        "faculty development"
+      ]
+    },
     {
       "id": "artifact-academic-integrity-verification-responsible-ai-20261205",
       "title": "Academic Integrity, Verification, and Responsible AI Use",
@@ -15818,7 +15869,7 @@
       ],
       "collection": "Faculty development",
       "url": "../artifacts/index.html#artifact-ai-fluency-toolkit-aacu-20261206",
-      "search_text": "AI Fluency Toolkit — Institutional Development and Reuse · Working toolkit for educational developers adapting Illinois' approach to generative AI fluency training. Includes institutional context, faculty engagement framework, training development, knowledge and prompt libraries, and reuse guidance. · Website · AAC&U AI fluency",
+      "search_text": "AI Fluency Toolkit — Institutional Development and Reuse · Working toolkit for educational developers adapting Illinois' approach to generative AI fluency training. Includes institutional context, faculty engagement framework, training development, knowledge and prompt libraries, and reuse guidance. · Website · AAC&U AI fluency · site map and link audit",
       "display": "standard",
       "pin_order": 0,
       "thumbnail": null,
