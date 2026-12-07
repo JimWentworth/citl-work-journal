@@ -25,10 +25,17 @@ class WeeklyReview(unittest.TestCase):
             source=ROOT/'archive'/f'{year}.html'
             if source.exists(): (dest/'archive'/source.name).write_text(source.read_text())
             (dest/'data/journal.json').write_text(json.dumps(candidate))
+            (dest/'thumbnails').mkdir()
+            (dest/'thumbnails/test.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg"/>')
+            candidate['artifacts'][-1]['thumbnail']='../thumbnails/test.svg'
+            (dest/'data/journal.json').write_text(json.dumps(candidate))
             render_weeks(dest)
             page=(dest/'journal'/f'{self.pkg["week"]["date"]}.html').read_text()
             self.assertIn('Synthetic &amp; &lt;test&gt;',page)
             self.assertIn('artifact-test-week',page)
+            self.assertIn('class="journal-thumb" href="../artifacts/index.html#artifact-test-week"',page)
+            self.assertIn('src="../thumbnails/test.svg"',page)
+            self.assertIn('src="thumbnails/test.svg"',(dest/'index.html').read_text())
             self.assertIn('Synthetic test week',(dest/'index.html').read_text())
             self.assertIn('Synthetic test week',(dest/'archive'/f'{year}.html').read_text())
     def test_approval(self):
