@@ -23,7 +23,9 @@ try{
  const registrationKey=a=>a.registered_at||a.registered_date||a.discovered_date||'';
  const recent=data.artifacts.map((a,i)=>({a,i})).filter(({a})=>a.display==='standard'&&registrationKey(a)).sort((x,y)=>registrationKey(y.a).localeCompare(registrationKey(x.a))||y.i-x.i).slice(0,6).map(({a})=>a.id);
  assert.deepEqual(await page.locator('#recently-registered article[id^="artifact-"]').evaluateAll(els=>els.map(e=>e.id)),recent,'latest six registration tiles');
- console.log('PASS recent tile ordering');
+ const sectionOrder=await page.evaluate(()=>{const recent=document.getElementById('recently-registered'),collections=document.querySelector('.curation-collections'),category=document.querySelector('#journal-default .artifact-group'),featured=document.querySelector('.curation-featured');const before=(a,b)=>!!(a&&b&&(a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING));return {recentBeforeCollections:before(recent,collections),collectionsBeforeCategories:before(collections,category),featuredBeforeRecent:before(featured,recent)};});
+ assert.deepEqual(sectionOrder,{recentBeforeCollections:true,collectionsBeforeCategories:true,featuredBeforeRecent:true},'artifact library section order');
+ console.log('PASS recent tile ordering and section placement');
  assert.match(await page.locator('label').filter({has:page.locator('#global-collection')}).innerText(),/^Category\b/);
  assert.equal(await page.locator('#global-collection option[value=""]').textContent(),'All categories');
  for(const [selector,values,match] of [
