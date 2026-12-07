@@ -1,5 +1,5 @@
 """Render shared navigation/footer into staged static Pages output."""
-import pathlib, re, shutil, sys, tempfile
+import pathlib, re, shutil, sys, tempfile, os, subprocess
 root = pathlib.Path(__file__).resolve().parents[1]
 dest = pathlib.Path(sys.argv[1]).resolve()
 if dest == root or root in dest.parents:
@@ -7,6 +7,8 @@ if dest == root or root in dest.parents:
 nav = (root / "templates/navigation.html").read_text().strip()
 footer = (root / "templates/footer.html").read_text().strip()
 shutil.copytree(root, dest, dirs_exist_ok=True, ignore=shutil.ignore_patterns(".git", ".github", "__pycache__"))
+if os.environ.get('CAPTURE_PUBLIC_PREVIEWS') == '1':
+    subprocess.run(['node', str(root/'scripts/capture_website_previews.mjs'), str(dest)], check=True)
 from render_records import render
 render(dest)
 from render_projects import render_projects
