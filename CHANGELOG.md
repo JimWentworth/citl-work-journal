@@ -10,6 +10,10 @@ Release validation against baseline `e020b71159b97259815c221b4f195eaa44ba54d7`: 
 
 Added the AI Fluency Toolkit as the ninth strategic project, with 44 existing resources and four Toolkit development activities. The AAC&U Presentation remains a separate project, with its existing reference materials. Registry validation, the staged build, and browser checks for project navigation, artifact filtering, report selection and weekly Markdown link parity passed.
 
+### Spring faculty development proposal
+
+Registered the public Campus AI Fluency sprint concept proposal under AI Fluency Certificate and Summer AI Studio. Registry validation, the staged build, and browser checks for title search, project filters, Recently Added, the thumbnail and the Google Docs link passed.
+
 ## 2026-12-05 — stabilization branch
 Baseline: 36cbed4cae610788cfa491ec4c3cc7c165f5dd04. Existing DEVELOPMENT.md retains earlier history. Registry observed: 723 artifacts, 8 project records (7 strategic, 1 collection), 23 activities, 5 weeks, 15 metrics. Added development handoff, schema and workflow documentation. No historical imports or changes to project evidence. The staged build, not legacy HTML, is the intended published view. Browser and deployment verification remain separate release gates.
 

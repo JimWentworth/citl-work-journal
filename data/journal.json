@@ -17629,6 +17629,34 @@
       "attribution_evidence": "Liquid AI, Inc. listed as developer in the Apple App Store. Hands-on testing documented December 9.",
       "contribution": "Hands-on evaluation of a third-party app",
       "access_status": "Approved public-safe link"
+    },
+    {
+      "id": "artifact-campus-ai-fluency-sprint-proposal",
+      "title": "Campus AI Fluency — Sprint-Based Faculty Development Program",
+      "description": "Concept proposal for two-week, faculty-selected sprints on topics such as AI policy, course design, assessment, and research. It outlines campus partnerships, nonfinancial incentives, and ways to assess a possible pilot.",
+      "type": "Google Docs",
+      "date": "2026-12-11",
+      "year": "2026",
+      "date_basis": "Date shown on the concept proposal.",
+      "projects": [
+        "ai-fluency",
+        "summer-ai-studio"
+      ],
+      "collection": "Faculty development",
+      "destination": "https://docs.google.com/document/d/1jo8YfsQLT21K3W-isDuzhSXLAeDoYDbXN9K5PAVzcvE/edit",
+      "url": "../artifacts/index.html#artifact-campus-ai-fluency-sprint-proposal",
+      "search_text": "Campus AI Fluency — Sprint-Based Faculty Development Program · Concept proposal for two-week, faculty-selected sprints on topics such as AI policy, course design, assessment, and research. It outlines campus partnerships, nonfinancial incentives, and ways to assess a possible pilot. · Spring 2027 faculty development proposal, AI fluency, Summer AI Studio",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/campus-ai-fluency-sprint-proposal.jpg",
+      "thumbnail_status": "Custom proposal cover",
+      "source_platform": "Google Drive",
+      "registered_at": "2026-12-11T19:51:04Z",
+      "registered_date": "2026-12-11",
+      "attribution_status": "verified",
+      "attribution_evidence": "User-directed proposal drafted in collaboration and verified against the approved public Google Doc.",
+      "contribution": "Faculty development program design and proposal",
+      "access_status": "Approved public-safe link"
     }
   ],
   "metrics": [
