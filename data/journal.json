@@ -1117,9 +1117,88 @@
         "artifact-ai-fluency-toolkit-aacu-20261206",
         "artifact-ai-fluency-toolkit-sitemap-20261207"
       ]
+    },
+    {
+      "id": "2026-12-11-studio",
+      "date": "2026-12-11",
+      "journal_date": "2026-12-11",
+      "section": "Summer AI Studio and faculty development",
+      "project_id": "summer-ai-studio",
+      "classification_status": "confirmed",
+      "summary": "Reorganized Canvas resources to connect summer faculty projects, the November assessment workshop, spring workshops and evaluation materials. Developed a structure for faculty baseline, post-program perspectives and student feedback. Continued planning flexible faculty development, including course and departmental AI policy development.",
+      "artifact_ids": []
+    },
+    {
+      "id": "2026-12-11-communications",
+      "date": "2026-12-11",
+      "journal_date": "2026-12-11",
+      "section": "Campus AI communications",
+      "project_id": null,
+      "classification_status": "unclassified",
+      "summary": "Developed plans for a final standalone AI newsletter, expanded the proposed campus resource directory and prepared a survey concept to identify unmet professional development needs.",
+      "artifact_ids": []
+    },
+    {
+      "id": "2026-12-11-practice",
+      "date": "2026-12-11",
+      "journal_date": "2026-12-11",
+      "section": "AI in Practice",
+      "project_id": null,
+      "classification_status": "unclassified",
+      "summary": "Refined the explanation of retrieval-augmented generation, visual identity of upcoming issues, thumbnail system and conventions for linking to interactive examples.",
+      "artifact_ids": [
+        "artifact-ai-in-practice-20261211"
+      ]
+    },
+    {
+      "id": "2026-12-11-accessibility",
+      "date": "2026-12-11",
+      "journal_date": "2026-12-11",
+      "section": "Instructional experimentation and accessibility",
+      "project_id": "ai-fluency",
+      "classification_status": "confirmed",
+      "summary": "Initiated an accessible matching activity covering six foundational AI concepts, with keyboard, mouse and touch interaction, explanatory feedback and screen-reader announcements. The concepts overlap rather than form mutually exclusive categories. Completion and accessibility testing remain undocumented.",
+      "artifact_ids": []
+    },
+    {
+      "id": "2026-12-11-literary",
+      "date": "2026-12-11",
+      "journal_date": "2026-12-11",
+      "section": "Critical perspectives on technology",
+      "project_id": null,
+      "classification_status": "unclassified",
+      "summary": "Explored speculative literature and technological dependence, automation, human agency and social costs. Initiated the concept for an interactive literary map, The Future We Bargain For.",
+      "artifact_ids": []
     }
   ],
   "artifacts": [
+    {
+      "id": "artifact-ai-in-practice-20261211",
+      "title": "AI in Practice",
+      "description": "Weekly publication exploring practical applications of generative AI in education.",
+      "type": "HTML",
+      "date": "2026-12-11",
+      "year": "2026",
+      "projects": [],
+      "collection": "Faculty development",
+      "destination": "https://jimwentworth.github.io/ai-in-practice/index.html",
+      "url": "../artifacts/index.html#artifact-ai-in-practice-20261211",
+      "search_text": "AI in Practice · generative AI · education · RAG",
+      "display": "standard",
+      "pin_order": 0,
+      "source_platform": "GitHub Pages",
+      "date_basis": "December 10–11 publication development discussion; date records documented activity, not original creation.",
+      "registered_date": "2026-12-11",
+      "attribution_status": "verified",
+      "attribution_evidence": "User-directed publication development and supplied public site URL.",
+      "contribution": "Publication development and editorial direction",
+      "access_status": "User-supplied public URL; live HTTP verification pending",
+      "tags": [
+        "AI",
+        "education",
+        "RAG"
+      ]
+    },
     {
       "id": "artifact-ai-fluency-toolkit-sitemap-20261207",
       "title": "AI Fluency Toolkit — Site Map and Link Audit",
