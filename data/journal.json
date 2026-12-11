@@ -17502,6 +17502,31 @@
       "attribution_evidence": "Created in the December 11 collaboration and verified in the saved standalone deliverable.",
       "contribution": "Educational design and resource development",
       "date_basis": "Created in the December 11 collaboration."
+    },
+    {
+      "id": "artifact-liquid-apollo",
+      "title": "Liquid Apollo",
+      "description": "Mobile app from Liquid AI for running AI models on-device. In an initial December 9 test, text and vision models worked without an active internet connection.",
+      "type": "App",
+      "date": "2026-12-09",
+      "year": "2026",
+      "date_basis": "Date of documented hands-on test.",
+      "projects": [],
+      "collection": "AI Tools",
+      "destination": "https://apps.apple.com/us/app/liquid-apollo/id6448019325",
+      "url": "../artifacts/index.html#artifact-liquid-apollo",
+      "search_text": "Liquid Apollo · Apollo AI Apps · mobile · local models · on-device · offline · text · vision",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/liquid-apollo-app-store.jpg",
+      "thumbnail_status": "Official App Store preview",
+      "source_platform": "Apple App Store",
+      "registered_date": "2026-12-11",
+      "registered_at": "2026-12-11T19:30:51Z",
+      "attribution_status": "verified",
+      "attribution_evidence": "Liquid AI, Inc. listed as developer in the Apple App Store. Hands-on testing documented December 9.",
+      "contribution": "Hands-on evaluation of a third-party app",
+      "access_status": "Approved public-safe link"
     }
   ],
   "metrics": [
