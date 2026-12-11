@@ -45,7 +45,13 @@ def render_weeks(dest):
                         shown.add(p['id'])
             gallery='<div class="journal-thumbs" aria-label="Related artifact and project previews">'+''.join(thumbs)+'</div>' if thumbs else ''
             outcome=f'<p><strong>Outcome:</strong> {esc(a["outcome"])}</p>' if a.get('outcome') else ''
-            sections.append(f'<section class="journal-section"><h2>{esc(a["section"])}</h2><p>{esc(a["summary"])}</p>{outcome}<p>{" · ".join(links)}</p>{gallery}</section>')
+            summary=a["summary"]
+            body=f'<p>{esc(summary)}</p>{outcome}'
+            if len(summary)>240 or outcome:
+                lead=re.split(r'(?<=[.!?])\s+',summary,maxsplit=1)[0]
+                if len(lead)>240: lead=summary[:237].rsplit(' ',1)[0]+'…'
+                body=f'<p>{esc(lead)}</p><details class="journal-more"><summary>Read full section</summary><div class="journal-expanded">{body}</div></details>'
+            sections.append(f'<section class="journal-section"><h2>{esc(a["section"])}</h2>{body}<p>{" · ".join(links)}</p>{gallery}</section>')
         return f'<p>{esc(w["overview"])}</p>'+''.join(sections)+f'<section class="journal-section"><h2>Next steps</h2><p>{esc(w["next_steps"])}</p></section>'
     for w in generated:
         title=esc(w['title'])
