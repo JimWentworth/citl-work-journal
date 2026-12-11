@@ -652,8 +652,8 @@
       "category": "Conference",
       "status": "planning",
       "objective": "Develop an interactive, evidence-informed seminar that equips educational developers to facilitate pedagogically grounded AI curriculum conversations and adapt the Summer AI Studio faculty engagement model to their own institutions.",
-      "progress": "A seminar proposal is registered, and a working AI Fluency Toolkit development preview has been established. Institutional context, faculty engagement framework, training development resources, knowledge and prompt libraries and reuse guidance are underway. Conference delivery and adoption remain unconfirmed.",
-      "next_steps": "Refine the toolkit, verify supporting resources, test institutional adaptation workflows and prepare conference materials for January 2027.",
+      "progress": "The seminar proposal and supporting resources are registered. Session planning emphasizes how participants can use the AI Fluency Toolkit, with the Eight Lenses activity as a worked example.",
+      "next_steps": "Prepare the January 2027 slides, plan the Toolkit walkthrough and rehearse the participant activity.",
       "display": "standard",
       "id": "aac-u-presentation",
       "dashboard_type": "visual",
@@ -700,7 +700,7 @@
         "artifact-drive-1sB-6idhZr3ozwRlxWe4kz2iynRwPddJOrE-CeoJ9SsA",
         "artifact-ai-fluency-toolkit-sitemap-20261207"
       ],
-      "snapshot_updated": "2026-12-07",
+      "snapshot_updated": "2026-12-11",
       "session_agenda": [
         {
           "title": "Setting the Stage",
@@ -769,6 +769,64 @@
         "Apply pedagogically grounded AI integration design frameworks",
         "Develop an initial institutional implementation plan"
       ]
+    },
+    {
+      "id": "ai-fluency-toolkit",
+      "name": "AI Fluency Toolkit",
+      "category": "Faculty Development",
+      "status": "in development",
+      "objective": "Help institutions build the capacity to support faculty in examining AI and making informed decisions about its use in teaching and learning. The toolkit draws on the Illinois Generative AI Fluency Certificate and gives educational developers materials they can adopt, adapt or use to create their own training.",
+      "progress": "A public development preview includes institutional context templates, a faculty engagement framework, training development pathways, and prompt and knowledge libraries. Worked examples help teams see how to adapt the materials to their own institutional context.",
+      "next_steps": "Test the reuse pathways with educational developers, prepare the four core Canvas modules for export, and document adaptation for other learning management systems.",
+      "display": "standard",
+      "dashboard_type": "visual",
+      "thumbnail": "../thumbnails/dec11-toolkit-home.jpg",
+      "workstreams": [
+        {
+          "title": "Institutional context and reuse guidance",
+          "status": "Available in preview"
+        },
+        {
+          "title": "Training development and faculty engagement",
+          "status": "Available in preview"
+        },
+        {
+          "title": "Knowledge and prompt libraries",
+          "status": "In development"
+        },
+        {
+          "title": "Canvas exports and cross-platform adaptation",
+          "status": "Planned"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-06",
+          "title": "Toolkit development preview registered",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "Site map and link audit registered",
+          "status": "Documented"
+        }
+      ],
+      "next_actions": [
+        "Walk through the adopt, adapt and create pathways with sample institutional contexts.",
+        "Prepare Canvas exports for the four core modules and guidance for other learning management systems.",
+        "Use feedback from the January AAC&U session to inform the spring rollout."
+      ],
+      "key_artifact_ids": [
+        "artifact-ai-fluency-toolkit-aacu-20261206",
+        "artifact-toolkit-institutional-context",
+        "artifact-toolkit-training-development",
+        "artifact-toolkit-framework",
+        "artifact-toolkit-knowledge-library",
+        "artifact-toolkit-prompt-library",
+        "artifact-toolkit-reuse-guide",
+        "artifact-ai-fluency-toolkit-sitemap-20261207"
+      ],
+      "snapshot_updated": "2026-12-11"
     },
     {
       "id": "quick-tips",
@@ -1110,8 +1168,8 @@
       "id": "2026-12-11-aacu-toolkit-sitemap-audit",
       "date": "2026-12-07",
       "journal_date": "2026-12-11",
-      "section": "AAC&U — AI Fluency Toolkit",
-      "project_id": "aac-u-presentation",
+      "section": "AI Fluency Toolkit — Site map and link audit",
+      "project_id": "ai-fluency-toolkit",
       "classification_status": "confirmed",
       "summary": "Audited the toolkit's 138 HTML pages, including Markdown-backed and catalog-generated navigation, and identified content-linked, development-only, orphaned and legacy pages. Created a searchable site map and CSV inventory with direct page links and incoming references.",
       "outcome": "Dated audit registered as a supporting toolkit artifact. Five orphaned worked-example pages identified for possible contextual integration. Live HTTP responses and browser behavior remain untested; no toolkit pages changed.",
@@ -1133,7 +1191,7 @@
       "journal_date": "2026-12-11",
       "date": "2026-12-08",
       "section": "Toolkit Knowledge Library — Learning design",
-      "project_id": "aac-u-presentation",
+      "project_id": "ai-fluency-toolkit",
       "classification_status": "confirmed",
       "summary": "The Toolkit documents how educational developers can preserve intellectual work, make sound teaching decisions and create accessible learning resources. Guides cover learner activities, Canvas course review, alternative text, curriculum mapping, H5P and question banks.",
       "artifact_ids": [
@@ -1153,7 +1211,7 @@
       "journal_date": "2026-12-11",
       "date": "2026-12-08",
       "section": "Toolkit Knowledge Library — Media and project development",
-      "project_id": "aac-u-presentation",
+      "project_id": "ai-fluency-toolkit",
       "classification_status": "confirmed",
       "summary": "Production guides cover media development with Gemini Notebook, NotebookLM and HeyGen, image editing with structured context, reusable project knowledge and project tracking.",
       "artifact_ids": [
@@ -1177,7 +1235,7 @@
       "journal_date": "2026-12-11",
       "date": "2026-12-08",
       "section": "Toolkit Knowledge Library — Platforms and publishing",
-      "project_id": "aac-u-presentation",
+      "project_id": "ai-fluency-toolkit",
       "classification_status": "confirmed",
       "summary": "Platform guides document GitHub and GitHub Pages, Canvas development tools, Google Workspace connectors, generative AI app integrations and retrieval-augmented generation in education.",
       "artifact_ids": [
@@ -1316,7 +1374,8 @@
       "year": "2026",
       "projects": [
         "aac-u-presentation",
-        "ai-fluency"
+        "ai-fluency",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/citl-work-journal/artifacts/ai-fluency-toolkit-sitemap-2026-12-07.html",
@@ -16052,7 +16111,8 @@
       "year": "2026",
       "projects": [
         "aac-u-presentation",
-        "ai-fluency"
+        "ai-fluency",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "url": "../artifacts/index.html#artifact-ai-fluency-toolkit-aacu-20261206",
@@ -16082,7 +16142,8 @@
       "year": "2026",
       "projects": [
         "aac-u-presentation",
-        "ai-fluency"
+        "ai-fluency",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "url": "../artifacts/index.html#artifact-drive-1sB-6idhZr3ozwRlxWe4kz2iynRwPddJOrE-CeoJ9SsA",
@@ -16105,7 +16166,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/starter-kit/index.html",
@@ -16132,7 +16194,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/development.html",
@@ -16159,7 +16222,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/framework/index.html",
@@ -16186,7 +16250,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/index.html",
@@ -16213,7 +16278,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/prompt-library/index.html",
@@ -16240,7 +16306,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/resources/reuse.html",
@@ -16267,7 +16334,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/tasks/asynchronous-training/DEVELOPMENT-CASE-STUDY.html",
@@ -16295,7 +16363,8 @@
       "year": "2026",
       "projects": [
         "aac-u-presentation",
-        "summer-ai-studio"
+        "summer-ai-studio",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/tasks/faculty-institute/activities/sprint-activity.html",
@@ -16323,7 +16392,8 @@
       "year": "2026",
       "projects": [
         "aac-u-presentation",
-        "summer-ai-studio"
+        "summer-ai-studio",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/tasks/faculty-institute/activities/lenses-activity.html",
@@ -16350,7 +16420,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/tasks/faculty-workshop/WORKED-WORKSHOP.html",
@@ -16377,7 +16448,8 @@
       "date": "2026-12-07",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/ai-apps-plugins.html",
@@ -16404,7 +16476,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/ai-projects.html",
@@ -16431,7 +16504,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/alt-text.html",
@@ -16458,7 +16532,8 @@
       "date": "2026-12-08",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/canvas-api-mcp.html",
@@ -16485,7 +16560,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/canvas-content-review.html",
@@ -16512,7 +16588,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/canvas-designplus.html",
@@ -16539,7 +16616,8 @@
       "date": "2026-12-07",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/chatgpt-github-editing.html",
@@ -16566,7 +16644,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/chatgpt-projects.html",
@@ -16593,7 +16672,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/critical-reader.html",
@@ -16620,7 +16700,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/curriculum-mapping.html",
@@ -16647,7 +16728,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/editing-images-with-json.html",
@@ -16674,7 +16756,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/educational-judgment.html",
@@ -16701,7 +16784,8 @@
       "date": "2026-12-08",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/gemini-notebook-slide-design.html",
@@ -16728,7 +16812,8 @@
       "date": "2026-12-07",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/gemini-notebook-video-transcripts.html",
@@ -16755,7 +16840,8 @@
       "date": "2026-12-07",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/generating-h5p-interactions.html",
@@ -16782,7 +16868,8 @@
       "date": "2026-12-07",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/getting-started-github.html",
@@ -16809,7 +16896,8 @@
       "date": "2026-12-07",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/github-pages.html",
@@ -16836,7 +16924,8 @@
       "date": "2026-12-08",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/google-workspace-connectors.html",
@@ -16863,7 +16952,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/heygen-video.html",
@@ -16890,7 +16980,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/image-reference-generation.html",
@@ -16917,7 +17008,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/institutional-technology-choices.html",
@@ -16944,7 +17036,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/instructions-context-prompts.html",
@@ -16971,7 +17064,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/iterative-collaboration.html",
@@ -16998,7 +17092,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/json-context.html",
@@ -17025,7 +17120,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/learning-and-intellectual-work.html",
@@ -17052,7 +17148,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/notebooklm-media.html",
@@ -17079,7 +17176,8 @@
       "date": "2026-12-07",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/project-dashboards.html",
@@ -17106,7 +17204,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/project-knowledge-reuse.html",
@@ -17133,7 +17232,8 @@
       "date": "2026-12-07",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/question-bank-lms-import.html",
@@ -17160,7 +17260,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/rag.html",
@@ -17187,7 +17288,8 @@
       "date": "2026-12-06",
       "year": "2026",
       "projects": [
-        "aac-u-presentation"
+        "aac-u-presentation",
+        "ai-fluency-toolkit"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/AI-Fluency-Toolkit/knowledge-library/topics/standalone-html-claude.html",

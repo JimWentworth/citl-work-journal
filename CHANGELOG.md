@@ -6,6 +6,10 @@ Completed the December 4–11 weekly entry, standalone Markdown and 2026 project
 
 Release validation against baseline `e020b71159b97259815c221b4f195eaa44ba54d7`: registry checks passed with 798 artifacts, 9 projects, 41 activities and 6 weeks. Both Python test suites, JavaScript syntax checks, a fresh staged build and browser parity passed. Homepage and weekly page checks verified keyboard-operated collapsible sections, 28 loaded previews on each route and parity with the Markdown links. The annual link, artifact search and two newly hosted interactive routes also passed in staging. Original creation years remain missing for 578 legacy records.
 
+### AI Fluency Toolkit project
+
+Added the AI Fluency Toolkit as the ninth strategic project, with 44 existing resources and four Toolkit development activities. The AAC&U Presentation remains a separate project, with its existing reference materials. Registry validation, the staged build, and browser checks for project navigation, artifact filtering, report selection and weekly Markdown link parity passed.
+
 ## 2026-12-05 — stabilization branch
 Baseline: 36cbed4cae610788cfa491ec4c3cc7c165f5dd04. Existing DEVELOPMENT.md retains earlier history. Registry observed: 723 artifacts, 8 project records (7 strategic, 1 collection), 23 activities, 5 weeks, 15 metrics. Added development handoff, schema and workflow documentation. No historical imports or changes to project evidence. The staged build, not legacy HTML, is the intended published view. Browser and deployment verification remain separate release gates.
 
