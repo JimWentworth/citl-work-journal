@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Match six AI concepts</title>
+<style>
+:root { color-scheme: light; font: 100%/1.55 system-ui, sans-serif; color: #17263a; background: #f3f2ed; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 72rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
+header { background: #162c43; color: white; padding: clamp(1.2rem, 4vw, 3rem); border-radius: 1rem; }
+h1 { font: 700 clamp(2rem, 6vw, 3.5rem)/1.12 Georgia, serif; margin: 0 0 .65rem; }
+h2 { font-size: 1.2rem; margin: 0 0 .65rem; }
+p { margin: .5rem 0; }
+header p { max-width: 73ch; }
+.instructions { margin: 1.5rem 0 1rem; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); gap: 1.25rem; align-items: start; }
+.panel, details { padding: 1rem; background: white; border: 1px solid #c8ced3; border-radius: .8rem; }
+ul, ol { padding-inline-start: 1.4rem; }
+.cards { list-style: none; padding: 0; margin: 0; display: grid; gap: .65rem; }
+button { font: inherit; color: inherit; border: 1px solid #617286; border-radius: .45rem; background: white; min-height: 44px; padding: .55rem .8rem; cursor: pointer; }
+button:hover { background: #edf4f7; }
+button:focus-visible, summary:focus-visible { outline: 3px solid #8e3d08; outline-offset: 3px; }
+.term, .target { width: 100%; text-align: left; overflow-wrap: anywhere; }
+.term { cursor: grab; }
+.term strong, .target strong, .assignment { display: block; }
+.term[aria-pressed="true"], .target.drop-ready { background: #dcedf0; box-shadow: inset 0 0 0 2px #265463; }
+.target { border-style: dashed; }
+.assignment { font-weight: 650; margin-top: .35rem; }
+.feedback { margin: .4rem .3rem .65rem; }
+.toolbar, .tools { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.toolbar { justify-content: space-between; margin-bottom: 1rem; }
+#status { flex: 1 1 19rem; min-width: 0; }
+#check { background: #162c43; color: white; }
+#check:hover { background: #264960; }
+details { margin-top: 1.25rem; }
+summary { cursor: pointer; font-weight: 700; }
+@media (max-width: 46rem) {
+  .layout { grid-template-columns: 1fr; }
+  #terms { grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Match six AI concepts</h1>
+  <p>Pair each concept with the description that best identifies it.</p>
+  <p>These concepts overlap. An LLM can use a transformer architecture and be refined with supervised learning and reinforcement learning. A diffusion model can also use a transformer. The descriptions highlight what defines each concept.</p>
+</header>
+<p class="instructions" id="instructions">Drag a concept onto a description, or select a concept and then activate a description. With a keyboard, use Tab to move and Enter or Space to activate. Press Escape anywhere in the activity or use Cancel selection. Place a concept again to move it. If the destination already has a concept, that concept returns to the bank.</p>
+<noscript>This activity requires JavaScript. Enable it and reload the page.</noscript>
+<div id="activity" aria-describedby="instructions" role="region" aria-label="Matching activity">
+  <div class="toolbar">
+    <div class="tools">
+      <button id="check" type="button">Check</button>
+      <button id="reset" type="button">Reset</button>
+      <button id="show" type="button">Show Answers</button>
+      <button id="cancel" type="button">Cancel selection</button>
+    </div>
+    <p id="status" role="status" aria-live="polite" aria-atomic="true">0 of 6 placed.</p>
+  </div>
+  <div class="layout">
+    <section class="panel" aria-labelledby="concept-heading">
+      <h2 id="concept-heading">Concept bank</h2>
+      <ul id="terms" class="cards" role="list"></ul>
+    </section>
+    <section class="panel" aria-labelledby="description-heading">
+      <h2 id="description-heading">Descriptions</h2>
+      <ol id="targets" class="cards" role="list"></ol>
+    </section>
+  </div>
+</div>
+<details>
+  <summary>Keyboard and screen-reader test checklist</summary>
+  <ul>
+    <li>Use Tab and Shift+Tab through the controls, concept bank and descriptions. Verify that focus is visible, follows the page order and never gets trapped. Repeat at 200% zoom and in a narrow viewport.</li>
+    <li>With NVDA and Firefox or VoiceOver and Safari, navigate by headings and buttons. Verify that each concept has a distinct name and a pressed state, each description reads its full text and current assignment, and the status updates are spoken without moving focus.</li>
+    <li>Select a concept with Space, tab to a description and press Escape. Confirm the cancellation is announced, focus stays on that description and no assignment changes. Repeat on an occupied description and with the Cancel selection button.</li>
+    <li>Select with Enter and place with Space. Verify the announcement names the concept and destination. Move a placed concept, then replace another concept and verify the displaced concept is reported as unplaced.</li>
+    <li>Check a mix of correct, incorrect and empty descriptions. Verify that the score and per-description feedback are announced, and that each explanation can also be read beside its description. Change a match and verify that prior results clear.</li>
+    <li>Activate Show Answers and verify that all six matches and explanations are available. Activate Reset and verify that all assignments, selections and feedback clear. Repeat a placement using touch and using mouse drag and drop.</li>
+  </ul>
+</details>
+</main>
+<script>
+"use strict";
+
+const concepts = [
+  {
+    name: "Large language models",
+    description: "Models trained at large scale on text or other tokenized sequences to model language. Many generate text by predicting the next token from the preceding context.",
+    explanation: "The clue is large-scale language modeling. A transformer is a common architecture for an LLM, while next-token prediction is a common training objective."
+  },
+  {
+    name: "Diffusion models",
+    description: "Generative models that learn to reverse a gradual noising process. To produce a new sample, they typically start with noise and refine it over multiple steps.",
+    explanation: "The defining clue is reversing the noising process. For example, an image diffusion model can repeatedly denoise a representation while using a text prompt to guide the result."
+  },
+  {
+    name: "Rule-based systems",
+    description: "Systems that apply explicitly specified rules to facts or inputs to reach conclusions or choose actions.",
+    explanation: "The clue is explicit rules, such as an if–then rule that sends a request for review when a threshold is exceeded. A larger system can combine these rules with a learned model."
+  },
+  {
+    name: "Supervised machine learning",
+    description: "A training approach that learns from examples paired with known target outputs, such as class labels or numerical values, so it can predict outputs for new inputs.",
+    explanation: "The clue is a target for each training example. A spam classifier, for example, can learn from messages already labeled spam or legitimate."
+  },
+  {
+    name: "Reinforcement learning",
+    description: "A training approach in which an agent learns how to act in an environment to maximize expected cumulative reward, including rewards that may arrive after a sequence of actions.",
+    explanation: "The clue is reward over a sequence of actions. In a game, a move can be valuable because it helps the agent win several turns later."
+  },
+  {
+    name: "Transformers",
+    description: "A neural network architecture that uses attention to combine information across positions in a sequence or other input representation.",
+    explanation: "The clue is attention as a core architectural component. Transformers can be used for language, images and other data, and can be trained with different objectives."
+  }
+];
+
+const order = [3, 5, 1, 4, 0, 2];
+const matches = new Map();
+let selected = null;
+let dragged = null;
+let announcement = 0;
+const status = document.querySelector("#status");
+
+function announce(message) {
+  const current = ++announcement;
+  status.textContent = "";
+  // Separate repeated messages into distinct live-region updates.
+  setTimeout(() => {
+    if (current === announcement) status.textContent = message;
+  }, 50);
+}
+
+function progress() {
+  return `${matches.size} of 6 placed.`;
+}
+
+const terms = concepts.map(({ name }, index) => {
+  const row = document.createElement("li");
+  row.innerHTML = `<button type="button" class="term" draggable="true" aria-labelledby="term-${index}" aria-describedby="location-${index}"><strong id="term-${index}">${name}</strong><span id="location-${index}"></span></button>`;
+  document.querySelector("#terms").append(row);
+  const button = row.firstElementChild;
+  button.addEventListener("click", () => {
+    if (selected === index) {
+      cancel();
+      return;
+    }
+    selected = index;
+    render();
+    announce(`Selected ${name}. Activate a description to place it, or press Escape to cancel.`);
+  });
+  button.addEventListener("dragstart", event => {
+    dragged = index;
+    event.dataTransfer.effectAllowed = "move";
+    event.dataTransfer.setData("text/plain", name);
+  });
+  button.addEventListener("dragend", clearDrag);
+  return button;
+});
+
+const targets = order.map((answer, index) => {
+  const letter = String.fromCharCode(65 + index);
+  const row = document.createElement("li");
+  row.innerHTML = `<button type="button" class="target"><strong>Description ${letter}</strong><span>${concepts[answer].description}</span><span class="assignment"></span></button><p id="feedback-${letter}" class="feedback" hidden></p>`;
+  document.querySelector("#targets").append(row);
+  const [button, feedback] = row.children;
+  button.addEventListener("click", () => {
+    if (selected === null) {
+      announce("Select a concept from the bank first.");
+      return;
+    }
+    place(selected, index);
+  });
+  button.addEventListener("dragover", event => {
+    if (dragged === null) return;
+    event.preventDefault();
+    event.dataTransfer.dropEffect = "move";
+    button.classList.add("drop-ready");
+  });
+  button.addEventListener("dragleave", event => {
+    if (!button.contains(event.relatedTarget)) button.classList.remove("drop-ready");
+  });
+  button.addEventListener("drop", event => {
+    if (dragged === null) return;
+    event.preventDefault();
+    const concept = dragged;
+    clearDrag();
+    place(concept, index);
+  });
+  return { button, feedback, letter, answer };
+});
+
+function clearDrag() {
+  dragged = null;
+  targets.forEach(({ button }) => button.classList.remove("drop-ready"));
+}
+
+function render() {
+  terms.forEach((button, concept) => {
+    const placement = [...matches].find(([, value]) => value === concept);
+    button.setAttribute("aria-pressed", String(selected === concept));
+    const location = placement ? `Placed at description ${targets[placement[0]].letter}` : "Unplaced";
+    button.lastElementChild.textContent = selected === concept ? `Selected · ${location}` : location;
+  });
+  targets.forEach(({ button }, index) => {
+    const concept = matches.get(index);
+    button.querySelector(".assignment").textContent =
+      concept === undefined ? "Empty" : `${concepts[concept].name} placed here`;
+  });
+}
+
+function clearFeedback() {
+  targets.forEach(({ button, feedback }) => {
+    feedback.hidden = true;
+    feedback.textContent = "";
+    button.removeAttribute("aria-describedby");
+  });
+}
+
+function place(concept, index) {
+  const previous = [...matches].find(([, value]) => value === concept);
+  const displaced = matches.get(index);
+  if (previous) matches.delete(previous[0]);
+  matches.set(index, concept);
+  selected = null;
+  clearFeedback();
+  render();
+  const returned = displaced !== undefined && displaced !== concept
+    ? ` ${concepts[displaced].name} returned to the bank.` : "";
+  announce(`${concepts[concept].name} placed at description ${targets[index].letter}.${returned} ${progress()}`);
+}
+
+function cancel() {
+  selected = null;
+  clearDrag();
+  render();
+  announce(`Selection cleared. ${progress()}`);
+}
+
+function review(reveal) {
+  let correct = 0;
+  const outcomes = targets.map(({ button, feedback, letter, answer }, index) => {
+    const placed = matches.get(index);
+    const isCorrect = placed === answer;
+    if (isCorrect) correct++;
+    const result = reveal ? "Answer shown" : isCorrect ? "Correct" : placed === undefined ? "Unmatched" : "Incorrect";
+    feedback.textContent = reveal || isCorrect
+      ? `${result}. ${concepts[answer].name}. ${concepts[answer].explanation}`
+      : `${result}. ${concepts[answer].explanation}`;
+    feedback.hidden = false;
+    button.setAttribute("aria-describedby", feedback.id);
+    return `Description ${letter}, ${reveal ? concepts[answer].name : result}.`;
+  });
+  const summary = reveal ? "All six answers shown." : `${correct} of 6 correct. ${progress()}`;
+  announce(`${summary} ${outcomes.join(" ")} Explanations are available with each description.`);
+}
+
+document.querySelector("#cancel").addEventListener("click", cancel);
+document.addEventListener("keydown", event => {
+  if (event.key !== "Escape" || (selected === null && dragged === null)) return;
+  event.preventDefault();
+  cancel();
+});
+document.querySelector("#check").addEventListener("click", () => review(false));
+document.querySelector("#reset").addEventListener("click", () => {
+  matches.clear();
+  clearFeedback();
+  selected = null;
+  clearDrag();
+  render();
+  announce("Activity reset. 0 of 6 placed.");
+});
+document.querySelector("#show").addEventListener("click", () => {
+  order.forEach((answer, index) => matches.set(index, answer));
+  selected = null;
+  clearDrag();
+  render();
+  review(true);
+});
+render();
+</script>
+</body>
+</html>

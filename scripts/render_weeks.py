@@ -30,7 +30,8 @@ def render_weeks(dest):
                 item=artifacts[ident]
                 if item['display'] not in ('hidden','archived'):
                     href=f'{prefix}artifacts/index.html#{ident}'
-                    links.append(f'<a href="{esc(href)}">{esc(item["title"])}</a>')
+                    destination = item['destination'] if item.get('access_status') == 'Approved public-safe link' else href
+                    links.append(f'<a href="{esc(destination)}">{esc(item["title"])}</a>')
                     src=preview_src(item.get('thumbnail'),'artifacts',prefix)
                     if src and ident not in shown and len(thumbs)<3:
                         thumbs.append(preview(src,href,item['title']))

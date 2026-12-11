@@ -1,5 +1,11 @@
 # Change log
 
+## 2026-12-11 — weekly publication
+
+Completed the December 4–11 weekly entry, standalone Markdown and 2026 project archive. Registered 52 individual artifacts with verified or staged destinations, project associations and registration timestamps. Reused existing records for the institutional-context example and faculty baseline dashboard. Added 54 source previews and covers, including previews for the previously registered AI in Practice and AI Fluency Toolkit landing pages.
+
+Release validation against baseline `e020b71159b97259815c221b4f195eaa44ba54d7`: registry checks passed with 798 artifacts, 9 projects, 41 activities and 6 weeks. Both Python test suites, JavaScript syntax checks, a fresh staged build and browser parity passed. Homepage and weekly page checks verified keyboard-operated collapsible sections, 28 loaded previews on each route and parity with the Markdown links. The annual link, artifact search and two newly hosted interactive routes also passed in staging. Original creation years remain missing for 578 legacy records.
+
 ## 2026-12-05 — stabilization branch
 Baseline: 36cbed4cae610788cfa491ec4c3cc7c165f5dd04. Existing DEVELOPMENT.md retains earlier history. Registry observed: 723 artifacts, 8 project records (7 strategic, 1 collection), 23 activities, 5 weeks, 15 metrics. Added development handoff, schema and workflow documentation. No historical imports or changes to project evidence. The staged build, not legacy HTML, is the intended published view. Browser and deployment verification remain separate release gates.
 
