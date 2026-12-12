@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-12 — OLLI project thumbnail
+
+Added the supplied Making Sense of AI slide montage to the OLLI project card. Registry validation, staged build, and browser checks for the OLLI thumbnail and AI in Practice listing passed.
+
 ## 2026-12-12 — AI in Practice project
 
 Added AI in Practice as the twelfth strategic project. Reused the existing site preview and linked eight registered artifacts, preserving their AI Fluency Certificate associations. Reclassified the December 11 blog activity to the new project. Editorial milestones distinguish four issues listed as published from three prepared upcoming issues in the source site. Registry parsed and verified on main; build, browser and live deployment verification remain outstanding.
