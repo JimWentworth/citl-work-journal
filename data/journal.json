@@ -829,6 +829,103 @@
       "snapshot_updated": "2026-12-11"
     },
     {
+      "id": "olli-spring-2027",
+      "name": "OLLI — Making Sense of AI",
+      "category": "AI fluency and literacy",
+      "status": "planning",
+      "objective": "Develop and deliver an eight-session lifelong learning course that helps participants understand generative AI, evaluate its limitations and societal implications, and use it effectively while retaining independent judgment.",
+      "progress": "The OLLI Curriculum Committee accepted the Spring 2027 course proposal. The eight in-person Thursday sessions are tentatively scheduled for February 25 through April 15, 2027, 9:30–11:00 a.m. Course development is beginning.",
+      "next_steps": "Confirm the course schedule and approved description; map eight sessions to learning outcomes; select and adapt existing AI literacy resources and create audience-appropriate exercises.",
+      "display": "standard",
+      "dashboard_type": "visual",
+      "workstreams": [
+        {
+          "title": "Course outcomes and eight-session curriculum",
+          "status": "Planning"
+        },
+        {
+          "title": "Critical perspectives and practical AI literacy",
+          "status": "Planning"
+        },
+        {
+          "title": "Activities, examples and participant resources",
+          "status": "Planned"
+        },
+        {
+          "title": "Delivery and participant feedback",
+          "status": "Planned"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-12",
+          "title": "Course proposal acceptance recorded",
+          "status": "Documented"
+        },
+        {
+          "date": "2027-02-25",
+          "title": "Tentative first class",
+          "status": "Tentative"
+        },
+        {
+          "date": "2027-04-15",
+          "title": "Tentative final class",
+          "status": "Tentative"
+        }
+      ],
+      "next_actions": [
+        "Confirm the course title, description and schedule with OLLI.",
+        "Develop an eight-session curriculum map for the 12 instructional hours.",
+        "Review existing AI literacy materials for adaptation to a lifelong-learning audience."
+      ],
+      "key_artifact_ids": [],
+      "snapshot_updated": "2026-12-12"
+    },
+    {
+      "id": "student-ai-guidebook",
+      "name": "Student AI Guidebook",
+      "category": "AI fluency and literacy",
+      "status": "planning",
+      "objective": "Develop a practical AI guidebook for high school students preparing for postsecondary education, with resources counselors can use to help students make informed, responsible decisions about AI while preserving their own thinking, judgment and agency.",
+      "progress": "Initial planning for an Illinois Association for College Admission Counseling district seminar has identified a student-facing AI guidebook as the central resource. The intended emphasis is effective and responsible AI use without cognitive surrender; detailed learning outcomes and content are still being developed.",
+      "next_steps": "Define guidebook learning outcomes, identify representative student transition scenarios, develop examples and counselor facilitation guidance, and prepare a seminar-aligned prototype.",
+      "display": "standard",
+      "dashboard_type": "visual",
+      "workstreams": [
+        {
+          "title": "Student audience and learning outcomes",
+          "status": "Planning"
+        },
+        {
+          "title": "Responsible AI use and independent judgment",
+          "status": "Planning"
+        },
+        {
+          "title": "College exploration, admissions and transition scenarios",
+          "status": "Planned"
+        },
+        {
+          "title": "Counselor facilitation and seminar materials",
+          "status": "Planned"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-12",
+          "title": "Guidebook concept and intended audience identified",
+          "status": "Documented"
+        }
+      ],
+      "next_actions": [
+        "Define measurable guidebook outcomes for students preparing for higher education.",
+        "Select scenarios that distinguish productive AI assistance from outsourcing judgment or authorship.",
+        "Develop a student-facing prototype and a companion counselor implementation resource.",
+        "Align the guidebook with the planned IACAC seminar; confirm delivery date separately."
+      ],
+      "key_artifact_ids": [],
+      "snapshot_updated": "2026-12-12"
+    },
+    {
       "id": "quick-tips",
       "name": "Generative AI Quick Tips",
       "category": "Faculty development",
