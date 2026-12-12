@@ -924,7 +924,8 @@
         "Align the guidebook with the planned IACAC seminar; confirm delivery date separately."
       ],
       "key_artifact_ids": [],
-      "snapshot_updated": "2026-12-12"
+      "snapshot_updated": "2026-12-12",
+      "thumbnail": "../thumbnails/student-ai-guidebook-maze.webp"
     },
     {
       "id": "ai-in-practice",

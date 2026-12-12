@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-12 — Student AI Guidebook thumbnail
+
+Added the supplied maze cover to the Student AI Guidebook project card. Registry validation, the staged build, and browser image loading passed.
+
 ## 2026-12-12 — OLLI project thumbnail
 
 Added the supplied Making Sense of AI slide montage to the OLLI project card. Registry validation, staged build, and browser checks for the OLLI thumbnail and AI in Practice listing passed.
