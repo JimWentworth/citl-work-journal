@@ -926,6 +926,91 @@
       "snapshot_updated": "2026-12-12"
     },
     {
+      "id": "ai-in-practice",
+      "name": "AI in Practice",
+      "category": "AI fluency and literacy",
+      "status": "ongoing",
+      "objective": "Maintain an independent weekly field guide to AI in education that helps educators explore experimental teaching resources, understand how they were built, and adapt them for their own practice.",
+      "progress": "The blog has a public home, archive and editorial schedule. Four issues dated November 19 through December 10, 2026, are published in the source site schedule, and three upcoming issues are prepared for December 17, 24 and 31. Recent work refined explanations, thumbnails, visual identity and conventions for linking to interactive examples.",
+      "next_steps": "Maintain the Thursday editorial cadence, develop future issues and accompanying interactive artifacts, test accessibility and links, and explore privacy-conscious readership analytics.",
+      "display": "standard",
+      "dashboard_type": "visual",
+      "thumbnail": "../thumbnails/dec11-practice-home.jpg",
+      "workstreams": [
+        {
+          "title": "Editorial planning and weekly publication",
+          "status": "Ongoing"
+        },
+        {
+          "title": "Experimental teaching resources and worked examples",
+          "status": "Ongoing"
+        },
+        {
+          "title": "Visual identity, thumbnails and site maintenance",
+          "status": "Ongoing"
+        },
+        {
+          "title": "Accessibility, quality review and readership analytics",
+          "status": "Development"
+        }
+      ],
+      "milestones": [
+        {
+          "date": "2026-11-19",
+          "title": "First issue listed in blog archive",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Giving AI the right knowledge issue",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Blog and seven issue artifacts registered in work journal",
+          "status": "Documented"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "Making interactive learning accessible",
+          "status": "Prepared — upcoming"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Building AI fluency, one concept at a time",
+          "status": "Prepared — upcoming"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "The Reflective Brain: Knowing What You Know",
+          "status": "Prepared — upcoming"
+        }
+      ],
+      "next_actions": [
+        "Prepare January issues and maintain a short editorial pipeline.",
+        "Check examples, links, accessibility and thumbnail distinctiveness before publication.",
+        "Document how each teaching artifact was built and how educators can adapt it.",
+        "Evaluate privacy-conscious readership analytics without implying demonstrated impact."
+      ],
+      "key_artifact_ids": [
+        "artifact-ai-in-practice-20261211",
+        "artifact-practice-giving-ai-knowledge",
+        "artifact-practice-conceptual-atlas",
+        "artifact-practice-prompt-patterns",
+        "artifact-practice-problem-solving",
+        "artifact-practice-model-matching",
+        "artifact-practice-ai-concepts-for-faculty",
+        "artifact-practice-reflective-brain"
+      ],
+      "snapshot_updated": "2026-12-12",
+      "metric_targets": [
+        "Published issues",
+        "Prepared upcoming issues",
+        "Verified interactive resource links",
+        "Readership metrics if available"
+      ]
+    },
+    {
       "id": "quick-tips",
       "name": "Generative AI Quick Tips",
       "category": "Faculty development",
@@ -1375,7 +1460,7 @@
       "date": "2026-12-11",
       "journal_date": "2026-12-11",
       "section": "AI in Practice",
-      "project_id": "ai-fluency",
+      "project_id": "ai-in-practice",
       "classification_status": "confirmed",
       "summary": "Refined the explanation of retrieval-augmented generation, visual identity of upcoming issues, thumbnail system and conventions for linking to interactive examples.",
       "artifact_ids": [
@@ -1438,7 +1523,8 @@
       "date": "2026-12-11",
       "year": "2026",
       "projects": [
-        "ai-fluency"
+        "ai-fluency",
+        "ai-in-practice"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/ai-in-practice/index.html",
@@ -17413,7 +17499,8 @@
       "date": "2026-12-10",
       "year": "2026",
       "projects": [
-        "ai-fluency"
+        "ai-fluency",
+        "ai-in-practice"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/ai-in-practice/posts/giving-ai-knowledge.html",
@@ -17440,7 +17527,8 @@
       "date": "2026-12-10",
       "year": "2026",
       "projects": [
-        "ai-fluency"
+        "ai-fluency",
+        "ai-in-practice"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/ai-in-practice/posts/conceptual-atlas.html",
@@ -17467,7 +17555,8 @@
       "date": "2026-12-10",
       "year": "2026",
       "projects": [
-        "ai-fluency"
+        "ai-fluency",
+        "ai-in-practice"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/ai-in-practice/posts/prompt-patterns.html",
@@ -17494,7 +17583,8 @@
       "date": "2026-12-10",
       "year": "2026",
       "projects": [
-        "ai-fluency"
+        "ai-fluency",
+        "ai-in-practice"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/ai-in-practice/posts/problem-solving.html",
@@ -17521,7 +17611,8 @@
       "date": "2026-12-10",
       "year": "2026",
       "projects": [
-        "ai-fluency"
+        "ai-fluency",
+        "ai-in-practice"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/ai-in-practice/posts/model-matching.html",
@@ -17548,7 +17639,8 @@
       "date": "2026-12-10",
       "year": "2026",
       "projects": [
-        "ai-fluency"
+        "ai-fluency",
+        "ai-in-practice"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/ai-in-practice/posts/ai-concepts-for-faculty.html",
@@ -17575,7 +17667,8 @@
       "date": "2026-12-10",
       "year": "2026",
       "projects": [
-        "ai-fluency"
+        "ai-fluency",
+        "ai-in-practice"
       ],
       "collection": "Faculty development",
       "destination": "https://jimwentworth.github.io/ai-in-practice/posts/reflective-brain.html",
