@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-12 — new strategic projects
+
+Registered OLLI — Making Sense of AI and Student AI Guidebook as separate planning-stage strategic projects, with objectives, workstreams, milestones and next actions. OLLI dates remain tentative; the guidebook seminar date is not yet recorded. Canonical registry JSON parsed successfully, both new IDs were verified on main, and existing artifact and activity records were preserved. No new artifact associations or project-specific thumbnails were created. Full build, browser and live deployment verification remain outstanding.
+
 ## 2026-12-11 — weekly publication
 
 Completed the December 4–11 weekly entry, standalone Markdown and 2026 project archive. Registered 52 individual artifacts with verified or staged destinations, project associations and registration timestamps. Reused existing records for the institutional-context example and faculty baseline dashboard. Added 54 source previews and covers, including previews for the previously registered AI in Practice and AI Fluency Toolkit landing pages.
