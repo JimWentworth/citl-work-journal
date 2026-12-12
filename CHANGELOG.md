@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-12 — AI in Practice project
+
+Added AI in Practice as the twelfth strategic project. Reused the existing site preview and linked eight registered artifacts, preserving their AI Fluency Certificate associations. Reclassified the December 11 blog activity to the new project. Editorial milestones distinguish four issues listed as published from three prepared upcoming issues in the source site. Registry parsed and verified on main; build, browser and live deployment verification remain outstanding.
+
 ## 2026-12-12 — new strategic projects
 
 Registered OLLI — Making Sense of AI and Student AI Guidebook as separate planning-stage strategic projects, with objectives, workstreams, milestones and next actions. OLLI dates remain tentative; the guidebook seminar date is not yet recorded. Canonical registry JSON parsed successfully, both new IDs were verified on main, and existing artifact and activity records were preserved. No new artifact associations or project-specific thumbnails were created. Full build, browser and live deployment verification remain outstanding.
