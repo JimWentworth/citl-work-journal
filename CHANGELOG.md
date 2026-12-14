@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-13 — Weekend journal and media artifacts
+
+Published the December 13 daily entry and added the AI Alignment debate to December 12. Registered seven artifacts with source previews, including the video comparison and the Classic Shockwave Archive with its four individual works. Verified registry integrity, both Python test suites, the staged build, browser navigation and Markdown link parity, and archive search and thumbnails. The Shockwave pages passed browser load checks. Full interaction testing remains open.
+
 ## 2026-12-12 — Daily journal pilot
 
 Published a standalone December 12 entry and indexed the interactive Student AI Guidebook and its source document with thumbnails. Updated the annual entry list and guidebook dashboard. Daily entries preserve the Friday boundary for weekly publication. Registry validation, both Python test suites, staged build, and browser checks for the homepage, archive, previews, project filter, and Markdown link parity passed.
