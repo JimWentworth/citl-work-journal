@@ -1,0 +1,58 @@
+.thumbnail-gallery {
+  max-width: 1400px;
+}
+
+.gallery-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.gallery-period {
+  margin: 1.75rem 0 0;
+  scroll-margin-top: 1rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr));
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.gallery-card {
+  overflow-wrap: anywhere;
+}
+
+.gallery-card a {
+  display: block;
+  height: 100%;
+  border: 1px solid #dce2e9;
+  border-radius: .55rem;
+  background: white;
+}
+
+.gallery-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  border-radius: .5rem .5rem 0 0;
+  background: #edf1f6;
+}
+
+.gallery-card span {
+  display: block;
+  padding: .55rem .65rem .05rem;
+  line-height: 1.35;
+}
+
+.gallery-card small {
+  display: block;
+  padding: .05rem .65rem .55rem;
+  color: #526276;
+  text-decoration: none;
+}

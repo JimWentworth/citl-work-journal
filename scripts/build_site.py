@@ -11,6 +11,8 @@ if os.environ.get('CAPTURE_PUBLIC_PREVIEWS') == '1':
     subprocess.run(['node', str(root/'scripts/capture_website_previews.mjs'), str(dest)], check=True)
 from render_records import render
 render(dest)
+from render_gallery import render_gallery
+render_gallery(dest)
 from render_projects import render_projects
 render_projects(dest)
 from render_weeks import render_weeks
