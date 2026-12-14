@@ -4,6 +4,10 @@
 
 Added a footer-linked gallery generated from the public artifact registry. It groups creation dates newest first and separates other documented dates, year-only records, and unknown creation dates. Each preview opens its original destination. Registry checks, Python tests, the staged build, and browser checks for 615 preview links, grouping, keyboard focus, and mobile layout passed.
 
+### Thumbnail gallery ordering
+
+Switched the gallery to registration dates and grouped undated previews at the end. Registry validation, the staged build, and browser checks verified 94 dated and 521 undated previews, original destinations, and newest-first ordering.
+
 ## 2026-12-13 — Weekend journal and media artifacts
 
 Published the December 13 daily entry and added the AI Alignment debate to December 12. Registered seven artifacts with source previews, including the video comparison and the Classic Shockwave Archive with its four individual works. Verified registry integrity, both Python test suites, the staged build, browser navigation and Markdown link parity, and archive search and thumbnails. The Shockwave pages passed browser load checks. Full interaction testing remains open.

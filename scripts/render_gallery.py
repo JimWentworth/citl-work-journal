@@ -25,23 +25,17 @@ def thumbnail_url(value, directory, root):
 
 
 def date_group(artifact):
-    raw = artifact.get('date')
-    try:
-        day = date.fromisoformat(raw) if raw else None
-    except ValueError:
-        day = None
-    if day:
-        basis = (artifact.get('date_basis') or '').casefold()
-        # The legacy date field represents creation unless a different basis is documented.
-        creation = not basis or basis.startswith('created ') or any(
-            term in basis for term in ('production', 'final video export')
-        )
-        kind = 0 if creation else 1
-        return (kind, day.strftime('%Y-%m')), day.toordinal(), day.strftime('%b %d, %Y').replace(' 0', ' ')
-    year = str(artifact.get('year') or '')
-    if len(year) == 4 and year.isdecimal():
-        return (2, year), 0, year
-    return (3, ''), 0, 'Creation date unknown'
+    registered_at = artifact.get('registered_at') or ''
+    for value in (registered_at[:10], artifact.get('registered_date')):
+        if not value:
+            continue
+        try:
+            day = date.fromisoformat(value)
+        except ValueError:
+            continue
+        label = day.strftime('Added %b %d, %Y').replace(' 0', ' ')
+        return day.strftime('%Y-%m'), registered_at or day.isoformat(), label
+    return '', '', 'Date added not recorded'
 
 
 def render_gallery(root):
@@ -58,19 +52,14 @@ def render_gallery(root):
 
     jumps = []
     sections = []
-    keys = sorted(groups, key=lambda group: (group[0], -int(group[1].replace('-', '') or 0)))
-    for kind, period in keys:
-        if kind in (0, 1):
-            month = date.fromisoformat(period + '-01').strftime('%B %Y')
-            heading = month if kind == 0 else f'{month} — Other documented dates'
-        elif kind == 2:
-            heading = f'{period} — Year only'
-        else:
-            heading = 'Creation date unknown'
-        section_id = f'gallery-{kind}-{period}' if period else 'gallery-undated'
+    for period in sorted(groups, reverse=True):
+        heading = date.fromisoformat(period + '-01').strftime('%B %Y') if period else 'Date added not recorded'
+        section_id = f'gallery-{period}' if period else 'gallery-undated'
         jumps.append(f'<li><a href="#{section_id}">{esc(heading)}</a></li>')
         cards = []
-        for _, _, _, artifact, src, label in sorted(groups[kind, period], key=lambda item: (-item[0], item[1], item[2])):
+        records = sorted(groups[period], key=lambda item: (item[1], item[2]))
+        records.sort(key=lambda item: item[0], reverse=True)
+        for _, _, _, artifact, src, label in records:
             cards.append(
                 f'<li class="gallery-card" id="{esc(artifact["id"])}">'
                 f'<a href="{esc(artifact["destination"])}" target="_blank" rel="noopener noreferrer">'
