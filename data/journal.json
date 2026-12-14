@@ -5,7 +5,7 @@
       "date": "2026-12-13",
       "entry_kind": "daily",
       "title": "December 13, 2026 — AI video comparison and interactive media",
-      "overview": "Published a comparison of two AI-generated animations and brought four earlier Shockwave works back to the web as HTML5 recreations.",
+      "overview": "Compared two AI-generated animations, revised a video essay, produced a simulated campus flythrough, and brought four earlier Shockwave works back to the web as HTML5 recreations.",
       "next_steps": "Review how the two animations differ in pacing and visual explanation, and test the recreated interactions on more devices.",
       "render_mode": "canonical"
     },
@@ -321,7 +321,7 @@
       "status": "exploration",
       "display": "standard",
       "objective": "Explore secure and scalable institutional support for responsible AI experimentation and deployment.",
-      "progress": "November 30 exploratory meeting considered shared foundations for managed AI model access and agentic tool integration. December 4 journal records cross-campus discussion; an executive briefing draft documents implications for CITL. Proposed architecture, approvals and deployment decisions remain unresolved.",
+      "progress": "November 30 exploratory meeting considered shared foundations for managed AI model access and agentic tool integration. December 4 journal records cross-campus discussion; an executive briefing draft documents implications for CITL. Proposed architecture, approvals and deployment decisions remain unresolved. Drafted a faculty reference on Google AI and Workspace workflows for source and policy review.",
       "next_steps": "Continue cross-campus collaboration and document decisions, approved infrastructure and implementation milestones.",
       "workstreams": [
         {
@@ -367,7 +367,7 @@
           "status": "Documented"
         }
       ],
-      "snapshot_updated": "2026-12-05",
+      "snapshot_updated": "2026-12-13",
       "dashboard_type": "visual",
       "metric_targets": [
         "Approved infrastructure services",
@@ -1612,6 +1612,29 @@
       "artifact_ids": [
         "artifact-ai-alignment-debate"
       ]
+    },
+    {
+      "id": "2026-12-13-video-production",
+      "date": "2026-12-13",
+      "journal_date": "2026-12-13",
+      "section": "Video production",
+      "project_id": null,
+      "classification_status": "unclassified",
+      "summary": "Revised The Three Revolutions of Human Obsolescence for a more consistent visual style, including a common treatment for photographs. The final cut is available to watch. Also produced a simulated flythrough of the University of Illinois campus ending at the Beckman Institute.",
+      "artifact_ids": [
+        "artifact-three-revolutions-final",
+        "artifact-illinois-campus-flythrough"
+      ]
+    },
+    {
+      "id": "2026-12-13-google-workflows",
+      "date": "2026-12-13",
+      "journal_date": "2026-12-13",
+      "section": "Google AI and Workspace workflows",
+      "project_id": "campus-ai-infrastructure",
+      "classification_status": "confirmed",
+      "summary": "Developed a faculty reference on Google AI and Workspace workflows, including an illustrated workflow and tool comparison. Its institutional data-handling guidance is pending review.",
+      "artifact_ids": []
     }
   ],
   "artifacts": [
@@ -18175,6 +18198,56 @@
       "attribution_status": "verified",
       "attribution_evidence": "User-owned repository and live deliverable matched to the December 13 development record.",
       "contribution": "Production and publication of the digital artifact",
+      "access_status": "Approved public-safe link"
+    },
+    {
+      "id": "artifact-three-revolutions-final",
+      "title": "The Three Revolutions of Human Obsolescence — Final Cut",
+      "description": "Revised final cut of an experimental video exploring three technological revolutions, with selected scenes reworked for visual consistency.",
+      "type": "Video",
+      "date": "2026-12-13",
+      "year": "2026",
+      "date_basis": "Final video export dated December 13, 2026 Central time.",
+      "projects": [],
+      "collection": "Experimental and prototype resources",
+      "destination": "https://drive.google.com/file/d/1IqrZDlbEB1vZKjc_tLho3ZwwHLlaf7Vj/view",
+      "url": "../artifacts/index.html#artifact-three-revolutions-final",
+      "search_text": "The Three Revolutions of Human Obsolescence — Final Cut · Revised final cut of an experimental video exploring three technological revolutions, with selected scenes reworked for visual consistency.",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/three-revolutions-final.jpg",
+      "thumbnail_status": "Still from final video",
+      "source_platform": "Google Drive",
+      "registered_at": "2026-12-14T01:00:13Z",
+      "registered_date": "2026-12-14",
+      "attribution_status": "verified",
+      "attribution_evidence": "User-produced final edit with a verified public Drive viewing link.",
+      "contribution": "Video development, editing and publication",
+      "access_status": "Approved public-safe link"
+    },
+    {
+      "id": "artifact-illinois-campus-flythrough",
+      "title": "Illinois Campus Flythrough",
+      "description": "AI-generated simulation of a drone flight across the University of Illinois campus, ending at the Beckman Institute.",
+      "type": "Video",
+      "date": "2026-12-13",
+      "year": "2026",
+      "date_basis": "December 13 video production documented in the daily scan.",
+      "projects": [],
+      "collection": "Experimental and prototype resources",
+      "destination": "https://drive.google.com/file/d/1lY4b_H66H7uB81mSdal3Jjr79Nxi12k0/view",
+      "url": "../artifacts/index.html#artifact-illinois-campus-flythrough",
+      "search_text": "Illinois Campus Flythrough · AI-generated simulation of a drone flight across the University of Illinois campus, ending at the Beckman Institute.",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/illinois-campus-flythrough.jpg",
+      "thumbnail_status": "Still from final video",
+      "source_platform": "Google Drive",
+      "registered_at": "2026-12-14T01:00:13Z",
+      "registered_date": "2026-12-14",
+      "attribution_status": "verified",
+      "attribution_evidence": "User-created video matched to its public Drive file.",
+      "contribution": "Video development, editing and publication",
       "access_status": "Approved public-safe link"
     }
   ],
