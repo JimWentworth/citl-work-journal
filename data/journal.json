@@ -1634,7 +1634,9 @@
       "project_id": "campus-ai-infrastructure",
       "classification_status": "confirmed",
       "summary": "Developed a faculty reference on Google AI and Workspace workflows, including an illustrated workflow and tool comparison. Its institutional data-handling guidance is pending review.",
-      "artifact_ids": []
+      "artifact_ids": [
+        "artifact-google-ai-workflows-guide"
+      ]
     }
   ],
   "artifacts": [
@@ -18248,6 +18250,33 @@
       "attribution_status": "verified",
       "attribution_evidence": "User-created video matched to its public Drive file.",
       "contribution": "Video development, editing and publication",
+      "access_status": "Approved public-safe link"
+    },
+    {
+      "id": "artifact-google-ai-workflows-guide",
+      "title": "Google AI and Workspace Workflows",
+      "description": "Working faculty reference that maps Google AI and Workspace tools to example workflows. Consult current university guidance before applying any data-handling recommendations in this draft.",
+      "type": "HTML",
+      "date": "2026-12-13",
+      "year": "2026",
+      "date_basis": "December 13 web guide publication documented in the source repository.",
+      "projects": [
+        "campus-ai-infrastructure"
+      ],
+      "collection": "Faculty development",
+      "destination": "https://jimwentworth.github.io/CITL/Google-workflows.html",
+      "url": "../artifacts/index.html#artifact-google-ai-workflows-guide",
+      "search_text": "Google AI and Workspace Workflows · Working faculty reference that maps Google AI and Workspace tools to example workflows. Consult current university guidance before applying any data-handling recommendations in this draft.",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/google-ai-workflows-guide.jpg",
+      "thumbnail_status": "Source preview",
+      "source_platform": "GitHub Pages",
+      "registered_at": "2026-12-14T01:03:18Z",
+      "registered_date": "2026-12-14",
+      "attribution_status": "verified",
+      "attribution_evidence": "User-owned public site and matching December 13 repository history.",
+      "contribution": "Faculty workflow resource design",
       "access_status": "Approved public-safe link"
     }
   ],

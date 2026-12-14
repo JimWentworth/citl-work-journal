@@ -8,6 +8,10 @@ Published the December 13 daily entry and added the AI Alignment debate to Decem
 
 Registered the public Three Revolutions final cut and Illinois campus flythrough with stills from the videos. Updated the daily entry and recorded Google workflow guide development for the campus AI infrastructure project. Registry validation, both Python test suites, staged build, and browser checks for journal link parity, artifact search and thumbnails passed.
 
+### Google AI and Workspace workflows
+
+Indexed the public working guide with its thumbnail and linked it from the December 13 entry and Campus AI infrastructure project. Registry validation and staged build passed.
+
 ## 2026-12-12 — Daily journal pilot
 
 Published a standalone December 12 entry and indexed the interactive Student AI Guidebook and its source document with thumbnails. Updated the annual entry list and guidebook dashboard. Daily entries preserve the Friday boundary for weekly publication. Registry validation, both Python test suites, staged build, and browser checks for the homepage, archive, previews, project filter, and Markdown link parity passed.
