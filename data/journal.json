@@ -2,6 +2,14 @@
   "schema_version": 1,
   "weeks": [
     {
+      "date": "2026-12-12",
+      "entry_kind": "daily",
+      "title": "December 12, 2026 — Student AI Guidebook and OLLI",
+      "overview": "Saturday’s work focused on turning the Student AI Guidebook into an interactive resource and building a reusable slide deck for the spring OLLI course.",
+      "next_steps": "Review the guidebook with counselors, prepare the seminar walkthrough and develop the OLLI sessions once the schedule is confirmed.",
+      "render_mode": "canonical"
+    },
+    {
       "date": "2026-12-11",
       "title": "December 4 – December 11, 2026",
       "overview": "This week's work centered on translating the AI fluency and faculty development initiatives into reusable institutional resources, preparing spring programming, and developing new approaches to AI-assisted instructional production.",
@@ -886,20 +894,20 @@
       "id": "student-ai-guidebook",
       "name": "Student AI Guidebook",
       "category": "AI fluency and literacy",
-      "status": "planning",
+      "status": "published prototype",
       "objective": "Develop a practical AI guidebook for high school students preparing for postsecondary education, with resources counselors can use to help students make informed, responsible decisions about AI while preserving their own thinking, judgment and agency.",
-      "progress": "Initial planning for an Illinois Association for College Admission Counseling district seminar has identified a student-facing AI guidebook as the central resource. The intended emphasis is effective and responsible AI use without cognitive surrender; detailed learning outcomes and content are still being developed.",
-      "next_steps": "Define guidebook learning outcomes, identify representative student transition scenarios, develop examples and counselor facilitation guidance, and prepare a seminar-aligned prototype.",
+      "progress": "The nine-page interactive guidebook is live with a short video, captions and transcript on each page. The source document includes all nine transcripts.",
+      "next_steps": "Review the guidebook with counselors and prepare the IACAC seminar walkthrough.",
       "display": "standard",
       "dashboard_type": "visual",
       "workstreams": [
         {
           "title": "Student audience and learning outcomes",
-          "status": "Planning"
+          "status": "Published prototype"
         },
         {
           "title": "Responsible AI use and independent judgment",
-          "status": "Planning"
+          "status": "Published prototype"
         },
         {
           "title": "College exploration, admissions and transition scenarios",
@@ -915,15 +923,22 @@
           "date": "2026-12-12",
           "title": "Guidebook concept and intended audience identified",
           "status": "Documented"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "Nine-page interactive guidebook published",
+          "status": "Published"
         }
       ],
       "next_actions": [
-        "Define measurable guidebook outcomes for students preparing for higher education.",
-        "Select scenarios that distinguish productive AI assistance from outsourcing judgment or authorship.",
-        "Develop a student-facing prototype and a companion counselor implementation resource.",
-        "Align the guidebook with the planned IACAC seminar; confirm delivery date separately."
+        "Ask counselors to review the examples for relevance to students preparing for life after high school.",
+        "Test the guidebook navigation and video captions with representative users.",
+        "Plan the IACAC seminar walkthrough and confirm delivery details."
       ],
-      "key_artifact_ids": [],
+      "key_artifact_ids": [
+        "artifact-student-ai-guidebook-interactive",
+        "artifact-student-ai-guidebook-source"
+      ],
       "snapshot_updated": "2026-12-12",
       "thumbnail": "../thumbnails/student-ai-guidebook-maze.webp"
     },
@@ -1514,6 +1529,41 @@
         "artifact-future-we-bargain-for"
       ],
       "outcome": "An interactive literary map now connects the works through shared questions about technological dependence, automation and human agency."
+    },
+    {
+      "id": "2026-12-12-guidebook",
+      "date": "2026-12-12",
+      "journal_date": "2026-12-12",
+      "section": "Student AI Guidebook",
+      "project_id": "student-ai-guidebook",
+      "classification_status": "confirmed",
+      "summary": "Published an interactive guidebook for high school students planning what comes after graduation. The nine pages pair short captioned videos and expandable transcripts with practical examples for asking better questions, checking answers, protecting personal information and keeping ownership of decisions and writing. The source document now includes all nine transcripts.",
+      "artifact_ids": [
+        "artifact-student-ai-guidebook-interactive",
+        "artifact-student-ai-guidebook-source"
+      ]
+    },
+    {
+      "id": "2026-12-12-olli",
+      "date": "2026-12-12",
+      "journal_date": "2026-12-12",
+      "section": "OLLI — Making Sense of AI",
+      "project_id": "olli-spring-2027",
+      "classification_status": "confirmed",
+      "summary": "Developed a 23-slide editable master for the spring course, with an eight-session roadmap, session openers and reusable layouts for discussion, examples and guided experiments. The curriculum committee accepted the proposal. The class schedule and session plan are tentative.",
+      "artifact_ids": []
+    },
+    {
+      "id": "2026-12-12-blog",
+      "date": "2026-12-12",
+      "journal_date": "2026-12-12",
+      "section": "AI in Practice",
+      "project_id": "ai-in-practice",
+      "classification_status": "confirmed",
+      "summary": "Added a standalone project page for the AI in Practice blog. The project brings the blog, its issues and supporting examples into one place in the journal.",
+      "artifact_ids": [
+        "artifact-ai-in-practice-20261211"
+      ]
     }
   ],
   "artifacts": [
@@ -17848,6 +17898,60 @@
       "attribution_status": "verified",
       "attribution_evidence": "User-directed proposal drafted in collaboration and verified against the approved public Google Doc.",
       "contribution": "Faculty development program design and proposal",
+      "access_status": "Approved public-safe link"
+    },
+    {
+      "id": "artifact-student-ai-guidebook-interactive",
+      "title": "The Student AI Guidebook",
+      "description": "Nine interactive pages with short captioned videos, transcripts and activities for students exploring their next steps after high school.",
+      "type": "Website",
+      "date": "2026-12-12",
+      "year": "2026",
+      "date_basis": "December 12 guidebook release and source document update.",
+      "projects": [
+        "student-ai-guidebook"
+      ],
+      "collection": "AI instructional resources",
+      "destination": "https://student-ai-guidebook-jw.jimwentworth.chatgpt.site/",
+      "url": "../artifacts/index.html#artifact-student-ai-guidebook-interactive",
+      "search_text": "The Student AI Guidebook · Nine interactive pages with short captioned videos, transcripts and activities for students exploring their next steps after high school.",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/student-ai-guidebook-maze.webp",
+      "thumbnail_status": "Verified preview",
+      "source_platform": "ChatGPT Sites",
+      "registered_at": "2026-12-14T00:23:25Z",
+      "registered_date": "2026-12-14",
+      "attribution_status": "verified",
+      "attribution_evidence": "User-led Student AI Guidebook project with published site and signed-out document access verified.",
+      "contribution": "Guidebook development, instructional design, and media production",
+      "access_status": "Approved public-safe link"
+    },
+    {
+      "id": "artifact-student-ai-guidebook-source",
+      "title": "The Student AI Guidebook — Source Document",
+      "description": "Text edition of the Student AI Guidebook, including the nine video transcripts.",
+      "type": "Document",
+      "date": "2026-12-12",
+      "year": "2026",
+      "date_basis": "December 12 guidebook release and source document update.",
+      "projects": [
+        "student-ai-guidebook"
+      ],
+      "collection": "AI instructional resources",
+      "destination": "https://docs.google.com/document/d/18ASTI62c1ncrqlHR8fi2vg7O6MiB0DKs/edit",
+      "url": "../artifacts/index.html#artifact-student-ai-guidebook-source",
+      "search_text": "The Student AI Guidebook — Source Document · Text edition of the Student AI Guidebook, including the nine video transcripts.",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/student-ai-guidebook-source.jpg",
+      "thumbnail_status": "Verified preview",
+      "source_platform": "Google Drive",
+      "registered_at": "2026-12-14T00:23:25Z",
+      "registered_date": "2026-12-14",
+      "attribution_status": "verified",
+      "attribution_evidence": "User-led Student AI Guidebook project with published site and signed-out document access verified.",
+      "contribution": "Guidebook development, instructional design, and media production",
       "access_status": "Approved public-safe link"
     }
   ],

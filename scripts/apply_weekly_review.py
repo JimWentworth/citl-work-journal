@@ -27,7 +27,7 @@ def apply(registry,package,approved=False):
     week=package['week']
     require(set(week)<= {'date','title','overview','next_steps'},'Unsupported week fields')
     end=date(week['date'])
-    prior=max(date(w['date']) for w in out['weeks'])
+    prior=max(date(w['date']) for w in out['weeks'] if w.get('entry_kind') != 'daily')
     require(end==prior+dt.timedelta(days=7) and end.weekday()==4,'Week must follow latest recorded Friday')
     for key in ('title','overview','next_steps'): plain(week.get(key),key)
     projects={p['id']:p for p in out['projects']}

@@ -6,7 +6,7 @@ ROOT=pathlib.Path(__file__).resolve().parents[1]
 class WeeklyReview(unittest.TestCase):
     def setUp(self):
         self.base=json.loads((ROOT/'data/journal.json').read_text())
-        prior=max(dt.date.fromisoformat(w['date']) for w in self.base['weeks'])
+        prior=max(dt.date.fromisoformat(w['date']) for w in self.base['weeks'] if w.get('entry_kind') != 'daily')
         end=(prior+dt.timedelta(days=7)).isoformat()
         self.pid=self.base['projects'][0]['id']
         self.pkg={'schema':'citl-weekly-approved-v1','base_digest':digest(self.base),'week':{'date':end,'title':'Synthetic test week','overview':'Synthetic & <test>','next_steps':'Synthetic next steps'},'activities':[{'id':'test-week-activity','date':end,'section':'Test activity','project_id':self.pid,'summary':'Synthetic activity','artifact_ids':['artifact-test-week']}],'artifacts':[{'id':'artifact-test-week','title':'Synthetic resource','description':'Synthetic description','type':'Google Docs','date':None,'projects':[self.pid],'collection':'Test','destination':'https://example.invalid/test-week','source_platform':'Test','registered_at':end+'T14:00:00Z','registered_date':end,'attribution_status':'verified','attribution_evidence':'Synthetic confirmation','contribution':'Synthetic author','access_status':'Approved public-safe link'}],'project_updates':[]}

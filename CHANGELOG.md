@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-12 — Daily journal pilot
+
+Published a standalone December 12 entry and indexed the interactive Student AI Guidebook and its source document with thumbnails. Updated the annual entry list and guidebook dashboard. Daily entries preserve the Friday boundary for weekly publication. Registry validation, both Python test suites, staged build, and browser checks for the homepage, archive, previews, project filter, and Markdown link parity passed.
+
 ## 2026-12-12 — Student AI Guidebook thumbnail
 
 Added the supplied maze cover to the Student AI Guidebook project card. Registry validation, the staged build, and browser image loading passed.

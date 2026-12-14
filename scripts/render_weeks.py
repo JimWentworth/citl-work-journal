@@ -63,7 +63,8 @@ def render_weeks(dest):
         path=dest/'index.html';s=path.read_text()
         start=s.index('<section id="',s.index('<span id="journal"></span>'))
         finish=s.index('<section class="featured-projects">',start)
-        block=f'<section id="{latest["date"]}" class="latest"><p class="eyebrow">LATEST WEEK · {latest["date"]}</p><h2><a href="journal/{latest["date"]}.html">{esc(latest["title"])}</a></h2>{content(latest,"")}</section>'
+        label = "LATEST ENTRY" if latest.get("entry_kind") == "daily" else "LATEST WEEK"
+        block=f'<section id="{latest["date"]}" class="latest"><p class="eyebrow">{label} · {latest["date"]}</p><h2><a href="journal/{latest["date"]}.html">{esc(latest["title"])}</a></h2>{content(latest,"")}</section>'
         s=s[:start]+block+s[finish:]
         earlier=''.join(f'<p id="{w["date"]}"><a href="journal/{w["date"]}.html">{esc(w["title"])}</a></p>' for w in weeks[1:])
         s,n=re.subn(r'(<h2>Earlier entries</h2>)[\s\S]*?(<p><a href="archive/index.html">Browse all years</a></p>)',lambda m:m[1]+earlier+m[2],s,count=1)
@@ -74,10 +75,10 @@ def render_weeks(dest):
         links=''.join(f'<p><a href="../journal/{w["date"]}.html">{esc(w["title"])}</a></p>' for w in weeks if w['date'].startswith(year))
         if path.exists():
             s=path.read_text()
-            s,n=re.subn(r'(<h2>Weekly entries</h2>)[\s\S]*?(?=<h2>|</main>)',lambda m:m[1]+links,s,count=1)
+            s,n=re.subn(r'(<h2>(?:Weekly|Journal) entries</h2>)[\s\S]*?(?=<h2>|</main>)',lambda _: "<h2>Journal entries</h2>"+links,s,count=1)
             if n!=1:raise ValueError('Missing annual weekly section')
         else:
-            s=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{year} archive | Weekly Journal</title><link rel="stylesheet" href="../site.css"></head><body><header><nav aria-label="Main navigation"></nav></header><main class="shell"><h1>{year} archive</h1><h2>Weekly entries</h2>{links}</main><footer></footer></body></html>'
+            s=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{year} archive | Weekly Journal</title><link rel="stylesheet" href="../site.css"></head><body><header><nav aria-label="Main navigation"></nav></header><main class="shell"><h1>{year} archive</h1><h2>Journal entries</h2>{links}</main><footer></footer></body></html>'
             index=dest/'archive/index.html';old=index.read_text();index.write_text(old.replace('</main>',f'<p><a href="{year}.html">{year}</a></p></main>',1),encoding='utf-8')
         path.write_text(s,encoding='utf-8')
     print(f'Rendered {len(generated)} approved canonical weekly pages.')
