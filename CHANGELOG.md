@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-14 — Daily journal and MUME restoration
+
+Added the December 14 entry, two project updates, and a restored multimedia program artifact with a source preview. Registry validation, Python tests, staged build, and browser checks for navigation, links, search, and the gallery passed.
+
 ## 2026-12-13 — Thumbnail gallery
 
 Added a footer-linked gallery generated from the public artifact registry. It groups creation dates newest first and separates other documented dates, year-only records, and unknown creation dates. Each preview opens its original destination. Registry checks, Python tests, the staged build, and browser checks for 615 preview links, grouping, keyboard focus, and mobile layout passed.

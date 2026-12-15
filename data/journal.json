@@ -2,6 +2,14 @@
   "schema_version": 1,
   "weeks": [
     {
+      "date": "2026-12-14",
+      "entry_kind": "daily",
+      "title": "December 14, 2026 — Media preservation and AI fluency planning",
+      "overview": "Restored an early multimedia program website, developed a career timeline, continued producing AI debate videos, and planned work to sustain the AI Fluency Certificate and evaluate Summer AI Studio.",
+      "next_steps": "Continue testing the restored site, review the survey items against the Studio’s evaluation goals, and prepare the next round of certificate module feedback.",
+      "render_mode": "canonical"
+    },
+    {
       "date": "2026-12-13",
       "entry_kind": "daily",
       "title": "December 13, 2026 — AI video comparison and interactive media",
@@ -383,7 +391,7 @@
       "status": "ongoing",
       "display": "featured",
       "objective": "Support faculty in designing, developing and implementing purposeful AI integration in courses and assessment, and translate their experience into reusable campus resources.",
-      "progress": "The 2026 cohort produced a documented collection of 34 faculty-developed projects. The baseline survey dashboard reports 34 faculty responses, and the end-of-Studio survey reports 33 of 34 participants responded. The November 9 assessment workshop connected the project library to practical faculty development; implementation and learning-outcome evidence remain to be consolidated.",
+      "progress": "The 2026 cohort produced a documented collection of 34 faculty-developed projects. The baseline survey dashboard reports 34 faculty responses, and the end-of-Studio survey reports 33 of 34 participants responded. The November 9 assessment workshop connected the project library to practical faculty development; implementation and learning-outcome evidence remain to be consolidated. Reviewed the faculty post-integration survey against the program evaluation goals.",
       "next_steps": "Prioritize evaluation, dissemination and reuse of documented cohort work. Proposed actions require review; no new deadlines or implementation commitments are implied.",
       "workstreams": [
         {
@@ -445,7 +453,7 @@
           "status": "Completed"
         }
       ],
-      "snapshot_updated": "2026-12-05",
+      "snapshot_updated": "2026-12-14",
       "dashboard_type": "visual",
       "metric_targets": [
         "Course implementations",
@@ -469,7 +477,7 @@
       "status": "ongoing",
       "display": "featured",
       "objective": "Develop practical, responsible generative AI fluency for campus audiences through modular learning and applied activities.",
-      "progress": "The certificate has moved through pilot development and feedback review into continued module and badge development. Registered resources include Canvas learning materials, presentations, instructional documents and a participant-feedback analysis. November journal entries document framework-alignment preparation, assessment design and a coordinated module visual identity.",
+      "progress": "The certificate has moved through pilot development and feedback review into continued module and badge development. Registered resources include Canvas learning materials, presentations, instructional documents and a participant-feedback analysis. November journal entries document framework-alignment preparation, assessment design and a coordinated module visual identity. Prepared a structured module review plan covering content, Canvas navigation, learning journals and ongoing maintenance.",
       "next_steps": "Continue refinement of the learning experience and establish an evidence base for participation, completion and application. Proposed actions are not assigned deadlines.",
       "workstreams": [
         {
@@ -524,7 +532,7 @@
           "status": "Documented"
         }
       ],
-      "snapshot_updated": "2026-12-05",
+      "snapshot_updated": "2026-12-14",
       "dashboard_type": "visual",
       "metric_targets": [
         "Enrollment",
@@ -1637,6 +1645,58 @@
       "artifact_ids": [
         "artifact-google-ai-workflows-guide"
       ]
+    },
+    {
+      "id": "2026-12-14-mume",
+      "date": "2026-12-14",
+      "journal_date": "2026-12-14",
+      "section": "Restoring the CU Denver multimedia program website",
+      "project_id": null,
+      "classification_status": "unclassified",
+      "summary": "Reconstructed an early-2000s Multimedia Studies Program page and recovered eight of nine missing images from the web archive. Created an updated landing page and published the restored edition in the portfolio. One original image remains missing.",
+      "artifact_ids": [
+        "artifact-mume-2003-restored"
+      ]
+    },
+    {
+      "id": "2026-12-14-timeline",
+      "date": "2026-12-14",
+      "journal_date": "2026-12-14",
+      "section": "A Life in Media",
+      "project_id": null,
+      "classification_status": "unclassified",
+      "summary": "Built a spreadsheet-backed timeline of work in photography, multimedia education and educational technology. Refined the cover, visual style and supporting images, and split several early entries so each can carry its own context and image. The working timeline remains in development.",
+      "artifact_ids": []
+    },
+    {
+      "id": "2026-12-14-debates",
+      "date": "2026-12-14",
+      "journal_date": "2026-12-14",
+      "section": "AI debate videos",
+      "project_id": null,
+      "classification_status": "unclassified",
+      "summary": "Completed a full Learning with AI debate video after revising the audio and layout. Moved the speaking waveform to the bottom, used space above the book for key phrases, and added a five-round progress indicator. Began a separate debate on AI companions.",
+      "artifact_ids": []
+    },
+    {
+      "id": "2026-12-14-certificate",
+      "date": "2026-12-14",
+      "journal_date": "2026-12-14",
+      "section": "AI Fluency Certificate",
+      "project_id": "ai-fluency",
+      "classification_status": "confirmed",
+      "summary": "Drafted a plan for reviewing the certificate modules in sequence, collecting feedback on each module, and identifying improvements to Canvas navigation and the learning journal. The plan also covers documenting ownership, grading and maintenance so the program is sustainable.",
+      "artifact_ids": []
+    },
+    {
+      "id": "2026-12-14-survey",
+      "date": "2026-12-14",
+      "journal_date": "2026-12-14",
+      "section": "Summer AI Studio evaluation",
+      "project_id": "summer-ai-studio",
+      "classification_status": "confirmed",
+      "summary": "Reviewed the fit of a faculty post-integration survey for the end-of-summer evaluation. The review focused on whether the questions would capture what faculty implemented, what supported or hindered their work, and what they would change next time.",
+      "artifact_ids": []
     }
   ],
   "artifacts": [
@@ -18277,6 +18337,31 @@
       "attribution_status": "verified",
       "attribution_evidence": "User-owned public site and matching December 13 repository history.",
       "contribution": "Faculty workflow resource design",
+      "access_status": "Approved public-safe link"
+    },
+    {
+      "id": "artifact-mume-2003-restored",
+      "title": "CU Denver Multimedia Studies Program — Restored Website",
+      "description": "Restored web edition of the early-2000s CU Denver Multimedia Studies Program site, with recovered images and updated page links.",
+      "type": "Website",
+      "date": "2026-12-14",
+      "year": "2026",
+      "date_basis": "Date of the restored web edition. The original program pages date to the early 2000s.",
+      "projects": [],
+      "collection": "Visual Communication",
+      "destination": "https://jimwentworth.github.io/portfolio/MUME-source/index.html",
+      "url": "../artifacts/index.html#artifact-mume-2003-restored",
+      "search_text": "CU Denver Multimedia Studies Program — Restored Website · Restored web edition of the early-2000s CU Denver Multimedia Studies Program site, with recovered images and updated page links. · MUME",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/mume-2003-restored.jpg",
+      "thumbnail_status": "Source preview",
+      "source_platform": "GitHub Pages",
+      "registered_at": "2026-12-15T15:04:53Z",
+      "registered_date": "2026-12-15",
+      "attribution_status": "verified",
+      "attribution_evidence": "Restoration documented in the user conversation and portfolio commit 2f608f5. This record credits the restoration.",
+      "contribution": "Archival recovery and web reconstruction",
       "access_status": "Approved public-safe link"
     }
   ],
