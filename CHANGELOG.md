@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-15 — Jetson 3030 and Learning with AI
+
+Added the December 15 entry, two public artifact records and previews, and the Weekly Journal project update. Registry validation, Python tests, staged build, and browser checks for journal links, archive and gallery passed.
+
 ## 2026-12-14 — Daily journal and MUME restoration
 
 Added the December 14 entry, two project updates, and a restored multimedia program artifact with a source preview. Registry validation, Python tests, staged build, and browser checks for navigation, links, search, and the gallery passed.

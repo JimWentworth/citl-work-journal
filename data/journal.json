@@ -2,6 +2,14 @@
   "schema_version": 1,
   "weeks": [
     {
+      "date": "2026-12-15",
+      "entry_kind": "daily",
+      "title": "December 15, 2026 — Jetson 3030 and Learning with AI",
+      "overview": "Built a themed dashboard for exploring the journal and prepared a December 15 briefing. The Learning with AI debate is now available in the artifact archive.",
+      "next_steps": "Test the themed dashboard’s navigation and month indicators, and continue preparing the next project briefing.",
+      "render_mode": "canonical"
+    },
+    {
       "date": "2026-12-14",
       "entry_kind": "daily",
       "title": "December 14, 2026 — Media preservation and AI fluency planning",
@@ -549,7 +557,7 @@
       "status": "development",
       "display": "standard",
       "objective": "Maintain a searchable, evidence-grounded professional record that captures weekly work, preserves reusable artifacts, tracks project development and supports contextual reporting for leadership.",
-      "progress": "Canonical registry, searchable artifact library, project dashboards, metadata editing and reviewed weekly publication processor are established. Publication processor deployment and automated validation passed. A partial-week discovery rehearsal has identified the need for incremental updates to existing weeks.",
+      "progress": "Canonical registry, searchable artifact library, project dashboards, metadata editing and reviewed weekly publication processor are established. Publication processor deployment and automated validation passed. A partial-week discovery rehearsal has identified the need for incremental updates to existing weeks. Published Jetson 3030 as a themed dashboard for exploring journal highlights, project updates and artifact previews.",
       "next_steps": "Complete the December 11 routine weekly discovery and approved publication test; continue attribution review and implement controlled existing-week update support.",
       "workstreams": [
         {
@@ -581,7 +589,9 @@
         "Resolve authenticated publishing dependencies before enabling direct writes",
         "Backfill historical work after the operational workflow is stable"
       ],
-      "key_artifact_ids": [],
+      "key_artifact_ids": [
+        "artifact-jetson-3030"
+      ],
       "milestones": [
         {
           "date": "2026-12-04",
@@ -614,7 +624,7 @@
           "status": "Planned"
         }
       ],
-      "snapshot_updated": "2026-12-07",
+      "snapshot_updated": "2026-12-15",
       "dashboard_type": "visual",
       "registry_monitor": true,
       "metric_targets": [
@@ -1697,6 +1707,30 @@
       "classification_status": "confirmed",
       "summary": "Reviewed the fit of a faculty post-integration survey for the end-of-summer evaluation. The review focused on whether the questions would capture what faculty implemented, what supported or hindered their work, and what they would change next time.",
       "artifact_ids": []
+    },
+    {
+      "id": "2026-12-15-jetson",
+      "date": "2026-12-15",
+      "journal_date": "2026-12-15",
+      "section": "Jetson 3030 journal dashboard",
+      "project_id": "professional-journal",
+      "classification_status": "confirmed",
+      "summary": "Built an interactive journal dashboard that uses themed flight views to explore project updates and artifact previews. Developed retro-future, prehistoric, spaceflight, undersea and jungle views. Configured Hyperspeed to start with the 2026 highlights at four times normal speed, with the full visual gallery available. The December 15 briefing covered the Student AI Guidebook, the debate video and the OLLI course acceptance.",
+      "artifact_ids": [
+        "artifact-jetson-3030"
+      ]
+    },
+    {
+      "id": "2026-12-15-learning-debate-public",
+      "date": "2026-12-15",
+      "journal_date": "2026-12-15",
+      "section": "Learning with AI debate",
+      "project_id": null,
+      "classification_status": "unclassified",
+      "summary": "Added a public viewing link for the debate video completed December 14. The five rounds explore when AI assistance can support learning, when it may reduce productive struggle, and how tutoring design can change the outcome.",
+      "artifact_ids": [
+        "artifact-learning-with-ai-debate"
+      ]
     }
   ],
   "artifacts": [
@@ -18362,6 +18396,58 @@
       "attribution_status": "verified",
       "attribution_evidence": "Restoration documented in the user conversation and portfolio commit 2f608f5. This record credits the restoration.",
       "contribution": "Archival recovery and web reconstruction",
+      "access_status": "Approved public-safe link"
+    },
+    {
+      "id": "artifact-jetson-3030",
+      "title": "Jetson 3030 Dashboard",
+      "description": "An interactive flight-themed view of the journal with themed dashboards, artifact browsing and a guided highlights route.",
+      "type": "Website",
+      "source_platform": "ChatGPT Sites",
+      "destination": "https://jetson-3030-jw26.jimwentworth.chatgpt.site/",
+      "url": "../artifacts/index.html#artifact-jetson-3030",
+      "date": "2026-12-15",
+      "year": "2026",
+      "date_basis": "Public dashboard documented December 15 Central time.",
+      "registered_at": "2026-12-16T13:11:59Z",
+      "registered_date": "2026-12-16",
+      "projects": [
+        "professional-journal"
+      ],
+      "collection": "Experimental and prototype resources",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/jetson-3030-dashboard.jpg",
+      "thumbnail_status": "Source preview",
+      "search_text": "Jetson 3030 Dashboard · An interactive flight-themed view of the journal with themed dashboards, artifact browsing and a guided highlights route.",
+      "attribution_status": "verified",
+      "attribution_evidence": "User-led production with independently verified public destination.",
+      "contribution": "Design, production and publication",
+      "access_status": "Approved public-safe link"
+    },
+    {
+      "id": "artifact-learning-with-ai-debate",
+      "title": "Learning with AI Debate",
+      "description": "Five-round debate video about how AI assistance can shape learning, independent reasoning, and the role of tutoring.",
+      "type": "Video",
+      "source_platform": "Google Drive",
+      "destination": "https://drive.google.com/file/d/174v1-Ernn1G-07F6EPqbzhdwf7dSs4nm/view",
+      "url": "../artifacts/index.html#artifact-learning-with-ai-debate",
+      "date": "2026-12-14",
+      "year": "2026",
+      "date_basis": "December 14 final video production. Public link supplied for the December 15 journal update.",
+      "registered_at": "2026-12-16T13:11:59Z",
+      "registered_date": "2026-12-16",
+      "projects": [],
+      "collection": "Experimental and prototype resources",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/learning-with-ai-debate.jpg",
+      "thumbnail_status": "Source preview",
+      "search_text": "Learning with AI Debate · Five-round debate video about how AI assistance can shape learning, independent reasoning, and the role of tutoring.",
+      "attribution_status": "verified",
+      "attribution_evidence": "User-led production with independently verified public destination.",
+      "contribution": "Design, production and publication",
       "access_status": "Approved public-safe link"
     }
   ],
