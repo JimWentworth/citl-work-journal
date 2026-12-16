@@ -1675,8 +1675,10 @@
       "section": "A Life in Media",
       "project_id": null,
       "classification_status": "unclassified",
-      "summary": "Built a spreadsheet-backed timeline of work in photography, multimedia education and educational technology. Refined the cover, visual style and supporting images, and split several early entries so each can carry its own context and image. The working timeline remains in development.",
-      "artifact_ids": []
+      "summary": "Built a spreadsheet-backed timeline of work in photography, multimedia education and educational technology. Refined the cover, visual style and supporting images, and split several early entries so each can carry its own context and image. The interactive timeline is available to explore.",
+      "artifact_ids": [
+        "artifact-a-life-in-media-timeline"
+      ]
     },
     {
       "id": "2026-12-14-debates",
@@ -18448,6 +18450,31 @@
       "attribution_status": "verified",
       "attribution_evidence": "User-led production with independently verified public destination.",
       "contribution": "Design, production and publication",
+      "access_status": "Approved public-safe link"
+    },
+    {
+      "id": "artifact-a-life-in-media-timeline",
+      "title": "A Life in Media",
+      "description": "An interactive TimelineJS career timeline spanning photography, multimedia education, and educational technology.",
+      "type": "Website",
+      "source_platform": "TimelineJS",
+      "destination": "https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=v2:2PACX-1vSVKbqXGYm6YSFGIsYjH6-HvfcAfNOQTOpuJGvynMcu6OkwWetGG85Y2pnSGD-6DHX6-fDuc1gWTfCc&lang=en&initial_zoom=2",
+      "url": "../artifacts/index.html#artifact-a-life-in-media-timeline",
+      "date": "2026-12-14",
+      "year": "2026",
+      "date_basis": "December 14 timeline development recorded in the journal.",
+      "registered_at": "2026-12-16T13:25:42Z",
+      "registered_date": "2026-12-16",
+      "projects": [],
+      "collection": "Visual Communication",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/a-life-in-media-timeline.jpg",
+      "thumbnail_status": "Source preview",
+      "search_text": "A Life in Media · An interactive TimelineJS career timeline spanning photography, multimedia education, and educational technology.",
+      "attribution_status": "verified",
+      "attribution_evidence": "User-created career timeline and user-provided public embed.",
+      "contribution": "Timeline design, authoring and publication",
       "access_status": "Approved public-safe link"
     }
   ],

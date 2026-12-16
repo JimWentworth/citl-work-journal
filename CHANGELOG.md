@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-16 — A Life in Media timeline
+
+Linked the published timeline from the December 14 entry and added an artifact card with a capture of the live cover. Registry validation, weekly review tests, staged build, and browser checks for journal links, search and gallery passed.
+
 ## 2026-12-15 — Jetson 3030 and Learning with AI
 
 Added the December 15 entry, two public artifact records and previews, and the Weekly Journal project update. Registry validation, Python tests, staged build, and browser checks for journal links, archive and gallery passed.
