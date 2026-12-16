@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-16 — Google Sites Gemini guide
+
+Registered the separate Google AI Ecosystem and FERPA guide with a title-card thumbnail and a link in the December 13 entry. Registry validation, staged build, and browser checks for the two distinct destinations and the new preview passed.
+
 ## 2026-12-16 — A Life in Media timeline
 
 Linked the published timeline from the December 14 entry and added an artifact card with a capture of the live cover. Registry validation, weekly review tests, staged build, and browser checks for journal links, search and gallery passed.

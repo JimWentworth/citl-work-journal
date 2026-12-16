@@ -1651,9 +1651,10 @@
       "section": "Google AI and Workspace workflows",
       "project_id": "campus-ai-infrastructure",
       "classification_status": "confirmed",
-      "summary": "Developed a faculty reference on Google AI and Workspace workflows, including an illustrated workflow and tool comparison. Its institutional data-handling guidance is pending review.",
+      "summary": "Developed a faculty reference on Google AI and Workspace workflows, including an illustrated workflow and tool comparison. Its institutional data-handling guidance is pending review. A separate Google Sites guide surveys the broader Google AI ecosystem and related campus data-handling questions.",
       "artifact_ids": [
-        "artifact-google-ai-workflows-guide"
+        "artifact-google-ai-workflows-guide",
+        "artifact-uiuc-gemini-guide"
       ]
     },
     {
@@ -18475,6 +18476,33 @@
       "attribution_status": "verified",
       "attribution_evidence": "User-created career timeline and user-provided public embed.",
       "contribution": "Timeline design, authoring and publication",
+      "access_status": "Approved public-safe link"
+    },
+    {
+      "id": "artifact-uiuc-gemini-guide",
+      "title": "University of Illinois Guide to the Google AI Ecosystem & FERPA",
+      "description": "Google Sites guide exploring the Google AI ecosystem in a university context. A working reference for comparing tools and identifying questions to verify against current university guidance.",
+      "type": "Website",
+      "source_platform": "Google Sites",
+      "destination": "https://sites.google.com/view/uiuc-gemini-guide",
+      "url": "../artifacts/index.html#artifact-uiuc-gemini-guide",
+      "date": null,
+      "year": null,
+      "date_basis": "Original creation date unverified.",
+      "registered_at": "2026-12-16T14:01:34Z",
+      "registered_date": "2026-12-16",
+      "projects": [
+        "campus-ai-infrastructure"
+      ],
+      "collection": "Faculty development",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/uiuc-gemini-guide.jpg",
+      "thumbnail_status": "Custom title card",
+      "search_text": "University of Illinois Guide to the Google AI Ecosystem & FERPA · Google Sites guide exploring the Google AI ecosystem in a university context. A working reference for comparing tools and identifying questions to verify against current university guidance.",
+      "attribution_status": "verified",
+      "attribution_evidence": "User identified this public Google Sites guide as a separate work and approved its registration.",
+      "contribution": "Guide design and development",
       "access_status": "Approved public-safe link"
     }
   ],
