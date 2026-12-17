@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-17 — Jetson 3030 dashboard updates
+
+Added the December 17 entry and annual archive link, and updated the Weekly Journal project with the Projection Room and Curiosity Cabinet. The entry links to the existing dashboard artifact. Registry validation, Python tests, staged build, and browser checks for the journal entry, homepage, archive and project passed. Full playlist playback remains to be checked. Rollback baseline is commit `23785e31`.
+
 ## 2026-12-16 — Google Sites Gemini guide
 
 Registered the separate Google AI Ecosystem and FERPA guide with a title-card thumbnail and a link in the December 13 entry. Registry validation, staged build, and browser checks for the two distinct destinations and the new preview passed.

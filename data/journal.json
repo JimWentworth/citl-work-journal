@@ -2,6 +2,14 @@
   "schema_version": 1,
   "weeks": [
     {
+      "date": "2026-12-17",
+      "entry_kind": "daily",
+      "title": "December 17, 2026 — Projection Room and Curiosity Cabinet",
+      "overview": "Expanded Jetson 3030 with a theater for browsing The Learning Brain videos and an interactive cabinet for discovering journal artifacts.",
+      "next_steps": "Check video playback across the Projection Room playlist and explore the Blueprint Room concept.",
+      "render_mode": "canonical"
+    },
+    {
       "date": "2026-12-15",
       "entry_kind": "daily",
       "title": "December 15, 2026 — Jetson 3030 and Learning with AI",
@@ -557,7 +565,7 @@
       "status": "development",
       "display": "standard",
       "objective": "Maintain a searchable, evidence-grounded professional record that captures weekly work, preserves reusable artifacts, tracks project development and supports contextual reporting for leadership.",
-      "progress": "Canonical registry, searchable artifact library, project dashboards, metadata editing and reviewed weekly publication processor are established. Publication processor deployment and automated validation passed. A partial-week discovery rehearsal has identified the need for incremental updates to existing weeks. Published Jetson 3030 as a themed dashboard for exploring journal highlights, project updates and artifact previews.",
+      "progress": "Canonical registry, searchable artifact library, project dashboards, metadata editing and reviewed weekly publication processor are established. Publication processor deployment and automated validation passed. A partial-week discovery rehearsal has identified the need for incremental updates to existing weeks. Published Jetson 3030 as a themed dashboard for exploring journal highlights, project updates and artifact previews. Expanded Jetson 3030 with a Projection Room for The Learning Brain and a twelve-drawer Curiosity Cabinet for artifact discovery.",
       "next_steps": "Complete the December 11 routine weekly discovery and approved publication test; continue attribution review and implement controlled existing-week update support.",
       "workstreams": [
         {
@@ -624,7 +632,7 @@
           "status": "Planned"
         }
       ],
-      "snapshot_updated": "2026-12-15",
+      "snapshot_updated": "2026-12-17",
       "dashboard_type": "visual",
       "registry_monitor": true,
       "metric_targets": [
@@ -1733,6 +1741,30 @@
       "summary": "Added a public viewing link for the debate video completed December 14. The five rounds explore when AI assistance can support learning, when it may reduce productive struggle, and how tutoring design can change the outcome.",
       "artifact_ids": [
         "artifact-learning-with-ai-debate"
+      ]
+    },
+    {
+      "id": "2026-12-17-projection-room",
+      "date": "2026-12-17",
+      "journal_date": "2026-12-17",
+      "section": "Projection Room",
+      "project_id": "professional-journal",
+      "classification_status": "confirmed",
+      "summary": "Added a darkened theater for The Learning Brain series, with low aisle lighting and a video playlist. The projector opens from the Cutting Room and from the Artifact Radar beside the microscope.",
+      "artifact_ids": [
+        "artifact-jetson-3030"
+      ]
+    },
+    {
+      "id": "2026-12-17-curiosity-cabinet",
+      "date": "2026-12-17",
+      "journal_date": "2026-12-17",
+      "section": "Curiosity Cabinet",
+      "project_id": "professional-journal",
+      "classification_status": "confirmed",
+      "summary": "Published an interactive cabinet with twelve drawers. Each drawer poses a question and connects it to an artifact through a preview and a link. Discovery checkmarks show which drawers have been explored.",
+      "artifact_ids": [
+        "artifact-jetson-3030"
       ]
     }
   ],
