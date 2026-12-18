@@ -21,6 +21,11 @@ for t in tables:
 def ref(value, table, label):
     if value not in (None,"") and value not in ids[table]:
         errors.append(f"{label}: missing {table} reference {value}")
+for w in d["weeks"]:
+    for section in w.get("publication_sections",[]):
+        if not section.get("heading") or not section.get("markdown"):
+            errors.append(f"{w['date']}: missing approved publication section content")
+        for aid in section.get("artifact_ids",[]): ref(aid,"artifacts",w["date"])
 for p in d["projects"]:
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]*",p["id"]) or p["id"] in ("index","detail"):
         errors.append(f"Invalid project route {p['id']}")

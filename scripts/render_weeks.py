@@ -2,6 +2,46 @@
 import html,json,re,posixpath
 from urllib.parse import urlsplit
 def esc(v): return html.escape(str(v or ''),quote=True)
+
+# Approved report text uses the small Markdown subset needed by the journal:
+# paragraphs, unordered lists, inline emphasis and public links.
+INLINE = re.compile(r'\[([^\]\n]+)\]\((https?://[^\s)]+)\)|\*\*([^*\n]+)\*\*|\*([^*\n]+)\*')
+
+def approved_inline(markdown):
+    parts = []
+    offset = 0
+    for match in INLINE.finditer(markdown):
+        parts.append(esc(markdown[offset:match.start()]))
+        label, url, strong, italic = match.groups()
+        if url:
+            target = urlsplit(url)
+            if not target.hostname or target.username or target.password:
+                raise ValueError('Invalid approved publication link')
+            parts.append(f'<a href="{esc(url)}">{esc(label)}</a>')
+        elif strong:
+            parts.append(f'<strong>{esc(strong)}</strong>')
+        else:
+            parts.append(f'<em>{esc(italic)}</em>')
+        offset = match.end()
+    parts.append(esc(markdown[offset:]))
+    return ''.join(parts)
+
+def approved_body(markdown):
+    parts = []
+    items = []
+    for block in re.split(r'\n\s*\n', markdown.strip()):
+        lines = block.splitlines()
+        if all(line.startswith('- ') for line in lines):
+            items.extend(f'<li>{approved_inline(line[2:])}</li>' for line in lines)
+            continue
+        if items:
+            parts.append('<ul>'+''.join(items)+'</ul>')
+            items.clear()
+        parts.append(f'<p>{approved_inline(block)}</p>')
+    if items:
+        parts.append('<ul>'+''.join(items)+'</ul>')
+    return ''.join(parts)
+
 def render_weeks(dest):
     d=json.loads((dest/'data/journal.json').read_text())
     weeks=sorted(d['weeks'],key=lambda w:w['date'],reverse=True)
@@ -19,7 +59,28 @@ def render_weeks(dest):
         return prefix+local
     def preview(src,href,title):
         return f'<a class="journal-thumb" href="{esc(href)}"><img loading="lazy" src="{esc(src)}" alt=""><span>{esc(title)}</span></a>'
+    def approved_content(w,prefix):
+        sections=[]
+        shown=set()
+        for section in w['publication_sections']:
+            thumbs=[]
+            for ident in section.get('artifact_ids',[]):
+                item=artifacts[ident]
+                if item['display'] in ('hidden','archived') or ident in shown:
+                    continue
+                src=preview_src(item.get('thumbnail'),'artifacts',prefix)
+                if src and len(thumbs)<3:
+                    thumbs.append(preview(src,f'{prefix}artifacts/index.html#{ident}',item['title']))
+                    shown.add(ident)
+            gallery='<div class="journal-thumbs" aria-label="Related artifact and project previews">'+''.join(thumbs)+'</div>' if thumbs else ''
+            body=approved_body(section['markdown'])
+            if len(section['markdown'])>600:
+                body=f'<details class="journal-more"><summary>Read full section</summary><div class="journal-expanded">{body}</div></details>'
+            sections.append(f'<section class="journal-section"><h2>{esc(section["heading"])}</h2>{body}{gallery}</section>')
+        return ''.join(sections)
     def content(w,prefix):
+        if 'publication_sections' in w:
+            return approved_content(w,prefix)
         sections=[]
         shown=set()
         for a in d['activities']:

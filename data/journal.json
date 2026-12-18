@@ -2,6 +2,44 @@
   "schema_version": 1,
   "weeks": [
     {
+      "date": "2026-12-18",
+      "title": "December 11 – December 18, 2026",
+      "overview": "The Student AI Guidebook is ready for counselor feedback, and OLLI accepted *Making Sense of AI* for spring 2027. Work on the AI Fluency Certificate and Summer AI Studio focused on improving existing materials and clarifying how to evaluate their use. The AI Fluency Toolkit now has its own project record for reuse beyond the AAC&U presentation.",
+      "next_steps": "Select a first toolkit example for external testing ahead of AAC&U. Confirm what the Summer AI Studio follow-up survey should measure before distribution. Invite a small group of counselors to try the guidebook before broader circulation.",
+      "render_mode": "canonical",
+      "publication_sections": [
+        {
+          "heading": "Executive summary",
+          "markdown": "The Student AI Guidebook is ready for counselor feedback, and OLLI accepted *Making Sense of AI* for spring 2027. Work on the AI Fluency Certificate and Summer AI Studio focused on improving existing materials and clarifying how to evaluate their use. The AI Fluency Toolkit now has its own project record for reuse beyond the AAC&U presentation."
+        },
+        {
+          "heading": "Key projects",
+          "markdown": "- **Student AI Guidebook and IACAC.** Published nine interactive lessons with videos and accompanying transcripts. The guide gives counselors a concrete resource for conversations about when AI supports learning and when students need to do the thinking themselves. [Interactive guidebook](https://student-ai-guidebook-jw.jimwentworth.chatgpt.site/) · [December 12 journal](https://jimwentworth.github.io/citl-work-journal/journal/2026-12-12.html)\n\n- **AI Fluency Certificate and Toolkit.** Planned a course-by-course review of content, navigation and the learning journal. The separate toolkit project gives other institutions a place to start when adapting the materials. [Toolkit](https://jimwentworth.github.io/AI-Fluency-Toolkit/) · [December 14 journal](https://jimwentworth.github.io/citl-work-journal/journal/2026-12-14.html)\n\n- **Summer AI Studio.** Reviewed the fit of the post-integration faculty survey. The next step is to check whether it captures what faculty actually implemented, what changed, and what support would help them continue. [December 14 journal](https://jimwentworth.github.io/citl-work-journal/journal/2026-12-14.html)\n\n- **OLLI.** The curriculum committee accepted *Making Sense of AI*. A reusable slide master and eight-session roadmap are drafted. The spring schedule is tentative. [December 12 journal](https://jimwentworth.github.io/citl-work-journal/journal/2026-12-12.html)\n\n- **Journal and artifact discovery.** Jetson 3030 now offers a Projection Room for The Learning Brain and a Curiosity Cabinet that connects questions to existing resources. These features offer two ways to revisit the same collection. Full playlist playback still needs checking. [December 15 journal](https://jimwentworth.github.io/citl-work-journal/journal/2026-12-15.html) · [December 17 journal](https://jimwentworth.github.io/citl-work-journal/journal/2026-12-17.html)",
+          "artifact_ids": [
+            "artifact-student-ai-guidebook-interactive",
+            "artifact-ai-fluency-toolkit-aacu-20261206",
+            "artifact-jetson-3030"
+          ]
+        },
+        {
+          "heading": "New discoveries",
+          "markdown": "- A five-round debate provides a reusable prompt for discussing when an AI tutor preserves productive struggle. [Learning with AI debate](https://drive.google.com/file/d/174v1-Ernn1G-07F6EPqbzhdwf7dSs4nm/view)\n\n- A new interactive guide lets faculty explore the resource demands and policy trade-offs of data centers. [Data center impacts guide](https://jimwentworth.github.io/aIStudio/data-center-impacts/)",
+          "artifact_ids": [
+            "artifact-learning-with-ai-debate",
+            "artifact-data-center-impacts-visual-guide"
+          ]
+        },
+        {
+          "heading": "Priorities and decisions",
+          "markdown": "Select a first toolkit example for external testing ahead of AAC&U. Confirm what the Summer AI Studio follow-up survey should measure before distribution. Invite a small group of counselors to try the guidebook before broader circulation."
+        },
+        {
+          "heading": "Source coverage",
+          "markdown": "December 11–18. This synthesis draws on dated journal posts and supporting project evidence. The [December 13 journal](https://jimwentworth.github.io/citl-work-journal/journal/2026-12-13.html) holds the detailed media and preservation log. Adoption and learning outcomes were unavailable for this review."
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "entry_kind": "daily",
       "title": "December 17, 2026 — Projection Room and Curiosity Cabinet",
@@ -1766,6 +1804,18 @@
       "artifact_ids": [
         "artifact-jetson-3030"
       ]
+    },
+    {
+      "id": "2026-12-18-data-center-impacts",
+      "date": "2026-12-11",
+      "section": "Data center impacts guide",
+      "project_id": "ai-fluency",
+      "summary": "Developed an interactive visual guide to the environmental impacts of AI data centers, drawing on Andrew Rehn’s talk and covering facility scale, resource demands, ratepayer impacts and policy responses.",
+      "artifact_ids": [
+        "artifact-data-center-impacts-visual-guide"
+      ],
+      "journal_date": "2026-12-18",
+      "classification_status": "confirmed"
     }
   ],
   "artifacts": [
@@ -18536,6 +18586,33 @@
       "attribution_evidence": "User identified this public Google Sites guide as a separate work and approved its registration.",
       "contribution": "Guide design and development",
       "access_status": "Approved public-safe link"
+    },
+    {
+      "id": "artifact-data-center-impacts-visual-guide",
+      "title": "Environmental Impacts of Data Centers — Visual Guide",
+      "description": "Interactive visual guide based on Andrew Rehn’s talk on AI data centers, with explorations of facility scale, cooling trade-offs, grid and ratepayer impacts, and policy safeguards.",
+      "type": "Website",
+      "date": "2026-12-11",
+      "date_basis": "Initial source commit dated December 11, 2026; original creation date unverified.",
+      "projects": [
+        "ai-fluency"
+      ],
+      "collection": "AI instructional resources",
+      "destination": "https://jimwentworth.github.io/aIStudio/data-center-impacts/",
+      "source_platform": "GitHub Pages",
+      "registered_at": "2026-12-18T14:34:12Z",
+      "registered_date": "2026-12-18",
+      "attribution_status": "verified",
+      "attribution_evidence": "Visual guide developed in the user-owned aIStudio repository; guide credits Andrew Rehn’s source talk. Public landing page and deployed application assets verified.",
+      "contribution": "Interactive educational guide development based on a credited source talk",
+      "access_status": "Approved public-safe link",
+      "year": "2026",
+      "url": "../artifacts/index.html#artifact-data-center-impacts-visual-guide",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/data-center-impacts-guide.jpg",
+      "thumbnail_status": "Verified source preview",
+      "search_text": "Environmental Impacts of Data Centers — Visual Guide · Interactive visual guide based on Andrew Rehn’s talk on AI data centers, with explorations of facility scale, cooling trade-offs, grid and ratepayer impacts, and policy safeguards. · AI instructional resources · Website"
     }
   ],
   "metrics": [

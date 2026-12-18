@@ -25,7 +25,7 @@ def apply(registry,package,approved=False):
     require(set(package)<= {'schema','base_digest','week','activities','artifacts','project_updates'},'Unsupported package fields')
     out=copy.deepcopy(registry)
     week=package['week']
-    require(set(week)<= {'date','title','overview','next_steps'},'Unsupported week fields')
+    require(set(week)<= {'date','title','overview','next_steps','publication_sections'},'Unsupported week fields')
     end=date(week['date'])
     prior=max(date(w['date']) for w in out['weeks'] if w.get('entry_kind') != 'daily')
     require(end==prior+dt.timedelta(days=7) and end.weekday()==4,'Week must follow latest recorded Friday')
@@ -64,7 +64,15 @@ def apply(registry,package,approved=False):
         require(isinstance(a.get('artifact_ids',[]),list) and set(a.get('artifact_ids',[]))<=artifacts.keys(),'Unknown activity artifact')
         a.update(journal_date=week['date'],classification_status='confirmed' if a.get('project_id') else 'unclassified')
         out['activities'].append(a)
-    require(bool(seen),'Weekly review must contain approved activities')
+    sections=week.get('publication_sections',[])
+    if 'publication_sections' in week:
+        require(isinstance(sections,list) and bool(sections),'Missing approved publication sections')
+        for section in sections:
+            require(set(section)<= {'heading','markdown','artifact_ids'},'Unsupported publication section fields')
+            plain(section.get('heading'),'publication section heading')
+            plain(section.get('markdown'),'approved publication Markdown')
+            require(isinstance(section.get('artifact_ids',[]),list) and set(section.get('artifact_ids',[]))<=artifacts.keys(),'Unknown publication preview artifact')
+    require(bool(seen) or bool(sections),'Weekly review must contain approved activities or a synthesis')
     updated=set()
     for edit in package.get('project_updates',[]):
         require(set(edit)=={'id','base','changes'},'Invalid project update')

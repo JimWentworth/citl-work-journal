@@ -1,7 +1,7 @@
 """Synthetic round trip, no production data mutation."""
 import copy, datetime as dt, json, pathlib, tempfile, unittest
 from apply_weekly_review import apply,digest
-from render_weeks import render_weeks
+from render_weeks import render_weeks, approved_body
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 class WeeklyReview(unittest.TestCase):
     def setUp(self):
@@ -40,6 +40,20 @@ class WeeklyReview(unittest.TestCase):
             self.assertIn('Synthetic test week',(dest/'archive'/f'{year}.html').read_text())
     def test_approval(self):
         with self.assertRaises(ValueError):apply(self.base,self.pkg)
+    def test_synthesis_preserves_markup_without_duplicate_activity(self):
+        self.pkg['activities']=[]
+        self.pkg['week']['publication_sections']=[{
+            'heading':'Key projects',
+            'markdown':'- **Project.** Review *the work*. [Deliverable](https://example.invalid/test-week)\n\n- Second item.',
+            'artifact_ids':['artifact-test-week'],
+        }]
+        candidate=apply(self.base,self.pkg,True)
+        self.assertEqual(candidate['activities'],self.base['activities'])
+        section=candidate['weeks'][0]['publication_sections'][0]
+        self.assertEqual(section,self.pkg['week']['publication_sections'][0])
+        self.assertEqual(approved_body(section['markdown']),
+            '<ul><li><strong>Project.</strong> Review <em>the work</em>. <a href="https://example.invalid/test-week">Deliverable</a></li><li>Second item.</li></ul>')
+        self.assertEqual(approved_body('Literal <script>'),'<p>Literal &lt;script&gt;</p>')
     def test_stale(self):
         self.pkg['base_digest']='stale'
         with self.assertRaises(ValueError):apply(self.base,self.pkg,True)

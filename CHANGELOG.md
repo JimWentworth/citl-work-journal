@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-18 — Weekly synthesis and data center guide
+
+Published the approved December 11–18 weekly synthesis using the canonical registry, with the original report headings, wording, lists and deliverable links. Reused four existing artifact previews and registered the separate environmental impacts of data centers visual guide with a source preview. Updated the project-level annual retrospective and journal links. Daily activity records were retained without duplicating them in the weekly synthesis. Registry validation, metadata and weekly review tests, JavaScript syntax, staged build, and browser checks for exact narrative and link parity, collapse controls, thumbnails, archive, artifact search, registration ordering and project association passed. Full embedded video playback remains unverified. Rollback baseline is commit `12ac5507`.
+
 ## 2026-12-17 — Jetson 3030 dashboard updates
 
 Added the December 17 entry and annual archive link, and updated the Weekly Journal project with the Projection Room and Curiosity Cabinet. The entry links to the existing dashboard artifact. Registry validation, Python tests, staged build, and browser checks for the journal entry, homepage, archive and project passed. Full playlist playback remains to be checked. Rollback baseline is commit `23785e31`.
