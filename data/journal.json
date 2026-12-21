@@ -2,6 +2,14 @@
   "schema_version": 1,
   "weeks": [
     {
+      "date": "2026-12-20",
+      "entry_kind": "daily",
+      "title": "December 19–20, 2026 — Mapping and navigating Jetson 3030",
+      "overview": "Expanded Jetson 3030 with an illustrated park map, a broader Explorer’s Passport and new ways to explore archival media and earlier design work.",
+      "next_steps": "Check that the map, passport and shortcuts lead to the same destinations. Continue testing the Academic Years previews before integrating them into the main experience.",
+      "render_mode": "canonical"
+    },
+    {
       "date": "2026-12-18",
       "title": "December 11 – December 18, 2026",
       "overview": "The Student AI Guidebook is ready for counselor feedback, and OLLI accepted *Making Sense of AI* for spring 2027. Work on the AI Fluency Certificate and Summer AI Studio focused on improving existing materials and clarifying how to evaluate their use. The AI Fluency Toolkit now has its own project record for reuse beyond the AAC&U presentation.",
@@ -1816,6 +1824,42 @@
       ],
       "journal_date": "2026-12-18",
       "classification_status": "confirmed"
+    },
+    {
+      "id": "2026-12-20-map-passport",
+      "date": "2026-12-20",
+      "journal_date": "2026-12-20",
+      "section": "Map and passport",
+      "project_id": "professional-journal",
+      "classification_status": "confirmed",
+      "summary": "Published an illustrated map organized into four regions, with a searchable attraction directory and zoom and pan controls. Updated the route atlas and expanded the Explorer’s Passport to cover more activities and destinations.",
+      "artifact_ids": [
+        "artifact-jetson-3030"
+      ]
+    },
+    {
+      "id": "2026-12-20-interactive-scenes",
+      "date": "2026-12-20",
+      "journal_date": "2026-12-20",
+      "section": "Interactive scenes",
+      "project_id": "professional-journal",
+      "classification_status": "confirmed",
+      "summary": "Refined The Nursery, an adaptation of The Veldt, by testing warning and pounce audio and adjusting the return to the library. Reworked the Midway entry so the Ferris wheel shortcut becomes available after the first Beer Garden visit.",
+      "artifact_ids": [
+        "artifact-jetson-3030"
+      ]
+    },
+    {
+      "id": "2026-12-20-academic-years",
+      "date": "2026-12-20",
+      "journal_date": "2026-12-20",
+      "section": "Academic Years prototypes",
+      "project_id": "professional-journal",
+      "classification_status": "confirmed",
+      "summary": "Grouped earlier design work from Parkland, CU Denver and Southern Illinois University. Developed previews for the Card Reader and Tape Edit Suite alongside the Darkroom, Portrait Gallery and Type Room. Continued exploring how a campus map could connect the collections.",
+      "artifact_ids": [
+        "artifact-jetson-3030"
+      ]
     }
   ],
   "artifacts": [

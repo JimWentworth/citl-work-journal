@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-20 — Jetson 3030 weekend entry
+
+Documented the map, passport, interactive scenes and Academic Years prototypes. Reused the existing dashboard artifact. Registry checks, Python tests and staged build passed. Individual Jetson scene interactions were not retested. Rollback baseline is commit `2d2d3179`.
+
 ## 2026-12-18 — Weekly synthesis and data center guide
 
 Published the approved December 11–18 weekly synthesis using the canonical registry, with the original report headings, wording, lists and deliverable links. Reused four existing artifact previews and registered the separate environmental impacts of data centers visual guide with a source preview. Updated the project-level annual retrospective and journal links. Daily activity records were retained without duplicating them in the weekly synthesis. Registry validation, metadata and weekly review tests, JavaScript syntax, staged build, and browser checks for exact narrative and link parity, collapse controls, thumbnails, archive, artifact search, registration ordering and project association passed. Full embedded video playback remains unverified. Rollback baseline is commit `12ac5507`.
