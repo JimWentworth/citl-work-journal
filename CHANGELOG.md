@@ -1,5 +1,9 @@
 # Change log
 
+## 2026-12-26 — December 25 personal-project follow-up
+
+Added three explicitly approved public personal AI experiments to a separate December 25 section and annual archive subsection. Registered three individual artifacts with distinct illustrative cover previews; did not assign them to strategic projects or add CITL activity/impact claims. Preserved the earlier approved synthesis and its six public links. The three new destination pages returned HTTP 200. Registry checks (823 artifacts, 13 projects, 65 activities, 14 entries; zero warnings/errors), eight metadata tests, nine weekly tests, JavaScript syntax, staged build, static heading/Markdown link/preview/archive parity passed. Local Chromium launch unavailable; CI staged browser check and independent deployment verification remain required. Rollback baseline: `5345e9a`.
+
 ## 2026-12-25 — Approved weekly synthesis and two artifact registrations (released December 26)
 
 Added the approved December 18–25 synthesis, Markdown, annual retrospective and project updates. Registered two separate public artifacts with source previews (faculty model-selection guide and Academic Years campus index); updated the existing Jetson record to the new publishing destination while retaining its original checkpoint, date, ID and registration timestamp. Reused the Toolkit landing-page preview. Week and daily activity records stay separate. The two new records retain December 21 and 22 source-date bases and actual December 26 registration timestamps.

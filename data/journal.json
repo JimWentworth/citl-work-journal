@@ -35,6 +35,15 @@
         {
           "heading": "Source coverage",
           "markdown": "December 18 at 8 a.m. Central through the December 25 Friday morning review. The [December 19–20 daily entry](https://jimwentworth.github.io/citl-work-journal/journal/2026-12-20.html) captures the weekend detail. The [December 18 weekly report](https://jimwentworth.github.io/citl-work-journal/journal/2026-12-18.html) is the prior baseline. Additional work was corroborated through accessible project records, dated source history and public pages. There was no new evidence of formal implementation, adoption, or learning impact during this period."
+        },
+        {
+          "heading": "Personal AI experiments",
+          "markdown": "The following three personal projects are documented separately from CITL work. They are self-directed experiments, not institutional deliverables or evidence of adoption.\n\n- A personal history narrative and interactive catalogue based on a found historical document. [The Wentworth Family Card Catalogue](https://wentworth-family-catalogue.jimwentworth.chatgpt.site/)\n\n- A personal digital archive search and recovery project exploring earlier creative and educational work. [Digital Archaeology](https://digital-archaeology.jimwentworth.chatgpt.site/)\n\n- A personalized interactive upright bass tutor for self-directed practice and learning. [Bass with Mae — Upright Bass Tutor](https://jimwentworth.github.io/demos/bass-with-mae/)",
+          "artifact_ids": [
+            "artifact-wentworth-family-catalogue",
+            "artifact-digital-archaeology",
+            "artifact-bass-with-mae"
+          ]
         }
       ]
     },
@@ -18801,6 +18810,93 @@
       "thumbnail": "../thumbnails/dec25-academic-campus-index.jpg",
       "thumbnail_status": "Verified source preview",
       "search_text": "Academic Years — Campus Index · Illustrated, navigable index of academic institutions and professional teaching history, a prototype for organizing an educational design portfolio. · Experimental and prototype resources · Website"
+    },
+    {
+      "id": "artifact-wentworth-family-catalogue",
+      "title": "The Wentworth Family Card Catalogue",
+      "description": "A personal history narrative and interactive catalogue based on a found historical document.",
+      "type": "Website",
+      "date": "2026-12-22",
+      "date_basis": "December 22 public Site creation and documented development; underlying historical material has separate dates.",
+      "year": "2026",
+      "projects": [],
+      "collection": "Personal AI experiments",
+      "destination": "https://wentworth-family-catalogue.jimwentworth.chatgpt.site/",
+      "source_platform": "ChatGPT Sites",
+      "registered_at": "2026-12-26T11:35:34Z",
+      "registered_date": "2026-12-26",
+      "attribution_status": "verified",
+      "attribution_evidence": "User explicitly approved this public personal-project destination; public landing page verified.",
+      "contribution": "Personal exploratory design and development",
+      "access_status": "Approved public-safe link",
+      "url": "../artifacts/index.html#artifact-wentworth-family-catalogue",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/dec25-family-catalogue.jpg",
+      "thumbnail_status": "Custom title-card preview (illustrative)",
+      "search_text": "The Wentworth Family Card Catalogue · A personal history narrative and interactive catalogue based on a found historical document. · Personal AI experiments · Website",
+      "tags": [
+        "Personal AI experiment",
+        "Approved public link"
+      ]
+    },
+    {
+      "id": "artifact-digital-archaeology",
+      "title": "Digital Archaeology",
+      "description": "A personal digital archive search and recovery project exploring earlier creative and educational work.",
+      "type": "Website",
+      "date": "2026-12-23",
+      "date_basis": "December 23 public Site creation and documented archive-search work. Recovered material has its own dates.",
+      "year": "2026",
+      "projects": [],
+      "collection": "Personal AI experiments",
+      "destination": "https://digital-archaeology.jimwentworth.chatgpt.site/",
+      "source_platform": "ChatGPT Sites",
+      "registered_at": "2026-12-26T11:35:34Z",
+      "registered_date": "2026-12-26",
+      "attribution_status": "verified",
+      "attribution_evidence": "User explicitly approved this public personal-project destination; public landing page verified.",
+      "contribution": "Personal exploratory design and development",
+      "access_status": "Approved public-safe link",
+      "url": "../artifacts/index.html#artifact-digital-archaeology",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/dec25-digital-archaeology.jpg",
+      "thumbnail_status": "Custom title-card preview (illustrative)",
+      "search_text": "Digital Archaeology · A personal digital archive search and recovery project exploring earlier creative and educational work. · Personal AI experiments · Website",
+      "tags": [
+        "Personal AI experiment",
+        "Approved public link"
+      ]
+    },
+    {
+      "id": "artifact-bass-with-mae",
+      "title": "Bass with Mae — Upright Bass Tutor",
+      "description": "A personalized interactive upright bass tutor for self-directed practice and learning.",
+      "type": "Website",
+      "date": "2026-12-24",
+      "date_basis": "December 24 documented tutor development and lesson collaboration; public destination verified.",
+      "year": "2026",
+      "projects": [],
+      "collection": "Personal AI experiments",
+      "destination": "https://jimwentworth.github.io/demos/bass-with-mae/",
+      "source_platform": "GitHub Pages",
+      "registered_at": "2026-12-26T11:35:34Z",
+      "registered_date": "2026-12-26",
+      "attribution_status": "verified",
+      "attribution_evidence": "User explicitly approved this public personal-project destination; public landing page verified.",
+      "contribution": "Personal exploratory design and development",
+      "access_status": "Approved public-safe link",
+      "url": "../artifacts/index.html#artifact-bass-with-mae",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/dec25-bass-with-mae.jpg",
+      "thumbnail_status": "Custom title-card preview (illustrative)",
+      "search_text": "Bass with Mae — Upright Bass Tutor · A personalized interactive upright bass tutor for self-directed practice and learning. · Personal AI experiments · Website",
+      "tags": [
+        "Personal AI experiment",
+        "Approved public link"
+      ]
     }
   ],
   "metrics": [
