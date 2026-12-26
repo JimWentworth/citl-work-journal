@@ -78,6 +78,35 @@ try{
   assert.equal(await page.locator('.journal-quality-row').count(),5);
   console.log('PASS Weekly Journal dynamic registry dashboard');
  }
+ // Verify the approved weekly narrative on both generated journal routes.
+ const latest=data.weeks.slice().sort((a,b)=>b.date.localeCompare(a.date))[0];
+ if(latest?.publication_sections?.length){
+  const sections=latest.publication_sections;
+  const expectedLinks=sections.flatMap(s=>[...s.markdown.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map(m=>m[1]));
+  for(const route of ['index.html','journal/'+latest.date+'.html']){
+   const response=await page.goto(new URL(route,base).href);assert.ok(response?.ok(),route);
+   const scope=page.locator(route==='index.html'?'[id="'+latest.date+'"]':'main');
+   assert.deepEqual(await scope.locator('.journal-section > h2').allTextContents(),sections.map(s=>s.heading));
+   assert.deepEqual(await scope.locator('.journal-section a[href^="http"]').evaluateAll(els=>els.map(e=>e.getAttribute('href'))),expectedLinks);
+   const details=scope.locator('details.journal-more');
+   assert.equal(await scope.locator('details.journal-more[open]').count(),0);
+   for(const item of await details.all()){
+    await item.locator('summary').press('Enter');
+    assert.ok(await item.evaluate(e=>e.open),'keyboard opens weekly details');
+    await item.locator('summary').press('Enter');
+    assert.ok(!await item.evaluate(e=>e.open),'keyboard closes weekly details');
+   }
+   const previewImages=scope.locator('.journal-thumb img');
+   for(const img of await previewImages.all()){
+    await img.scrollIntoViewIfNeeded();
+    await img.evaluate(e=>e.decode());
+    assert.ok(await img.evaluate(e=>e.naturalWidth>0),'weekly artifact preview loads');
+   }
+   console.log('PASS approved weekly headings, links, keyboard controls and previews '+route);
+  }
+  const archive=await page.goto(new URL('archive/'+latest.date.slice(0,4)+'.html',base).href);assert.ok(archive?.ok());
+  assert.ok(await page.locator('a[href="../journal/'+latest.date+'.html"]').isVisible(),'annual archive links latest week');
+ }
  const reviewSample=data.artifacts.find(a=>a.title&&a.display==='standard'&&(!a.projects||!a.projects.length));
  if(reviewSample){
   await page.goto(new URL('artifacts/quality.html',base).href);

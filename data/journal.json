@@ -2,6 +2,43 @@
   "schema_version": 1,
   "weeks": [
     {
+      "date": "2026-12-25",
+      "title": "December 18 – December 25, 2026",
+      "overview": "The holiday week produced one new, practical faculty-facing AI resource and continued work on the infrastructure that makes our teaching and learning artifacts discoverable and reusable. The new model-selection guide gives instructors a way to compare AI tools against real teaching tasks. The Jetson archive now has a reproducible GitHub publishing and recovery workflow. January priorities remain the AI Fluency Toolkit, evidence from Summer AI Studio, and testing resources with their intended audiences.",
+      "next_steps": "- Review the model-selection guide for campus data-handling language, accessibility, and practical usefulness before promoting it broadly.\n\n- Select a bounded, reusable AI Fluency Toolkit example for external feedback at AAC&U. Align the example with credible evidence from the Summer AI Studio and establish what would count as success.\n\n- Keep the archive experiments distinct from institutional implementation and validate the migrated site's key media and navigation paths.",
+      "render_mode": "canonical",
+      "publication_sections": [
+        {
+          "heading": "Executive summary",
+          "markdown": "The holiday week produced one new, practical faculty-facing AI resource and continued work on the infrastructure that makes our teaching and learning artifacts discoverable and reusable. The new model-selection guide gives instructors a way to compare AI tools against real teaching tasks. The Jetson archive now has a reproducible GitHub publishing and recovery workflow. January priorities remain the AI Fluency Toolkit, evidence from Summer AI Studio, and testing resources with their intended audiences."
+        },
+        {
+          "heading": "Key projects",
+          "markdown": "- **AI Fluency — faculty model selection.** Developed and published an Illinois-branded guide explaining model labels (including LLMs, SLMs, VLMs, mixture-of-experts, and masked language modeling). Its central decision method starts with the teaching task, campus data guidance, and a small comparison trial. It gives faculty a way to assess accuracy, accessibility, fit with the learning goal, correction effort, time, and cost. The next step is to review it with faculty and consider incorporating it into fluency training. [Choosing an AI model for teaching](https://jimwentworth.github.io/CITL/choosing-an-ai-model.html)\n\n- **AI Fluency Toolkit and AAC&U.** The existing Toolkit development preview remains the foundation for January’s work on reusable faculty support. This week’s planning explored ways to extend the toolkit and build an evidence-informed approach to future opportunities. No new toolkit release or confirmed external funding was established during this window. [AI Fluency Toolkit](https://jimwentworth.github.io/AI-Fluency-Toolkit/)\n\n- **Journal and artifact discovery — Jetson 3030.** The illustrated four-region map, expanded Explorer’s Passport, navigation shortcuts, and Academic Years prototypes were documented in the weekend entry. On December 21, Jetson moved to GitHub Pages with its original site retained as a checkpoint and a documented recovery procedure for the original media. The campus index and related teaching-history previews were extended on December 22. The site offers a testbed for navigating an extensive collection of teaching and learning materials. It remains an exploratory interface; classroom adoption and learning outcomes have not been measured. [December 19–20 journal](https://jimwentworth.github.io/citl-work-journal/journal/2026-12-20.html) · [Jetson 3030](https://jimwentworth.github.io/CommingledBits/) · [Academic Years campus index](https://jimwentworth.github.io/CommingledBits/campuses.html)",
+          "artifact_ids": [
+            "artifact-choosing-ai-model-teaching",
+            "artifact-ai-fluency-toolkit-aacu-20261206",
+            "artifact-jetson-3030"
+          ]
+        },
+        {
+          "heading": "New discoveries",
+          "markdown": "- Model labels describe different attributes of a model, including its inputs, size, architecture and training. Efficiency for a teaching task should be measured by the time and effort needed to reach a usable result at an acceptable quality level. The guide offers a public-chart exercise to test that approach; comparative faculty outcomes are not yet available.\n\n- A versioned static-site archive and checksum-based media recovery can preserve a complex educational prototype while making future updates more manageable. The migration also highlighted an important limitation: browser-local progress belongs to its original site address. Confirm the experience and accessibility after a migration before treating it as fully validated.",
+          "artifact_ids": [
+            "artifact-academic-years-campus-index"
+          ]
+        },
+        {
+          "heading": "Priorities and decisions",
+          "markdown": "- Review the model-selection guide for campus data-handling language, accessibility, and practical usefulness before promoting it broadly.\n\n- Select a bounded, reusable AI Fluency Toolkit example for external feedback at AAC&U. Align the example with credible evidence from the Summer AI Studio and establish what would count as success.\n\n- Keep the archive experiments distinct from institutional implementation and validate the migrated site's key media and navigation paths."
+        },
+        {
+          "heading": "Source coverage",
+          "markdown": "December 18 at 8 a.m. Central through the December 25 Friday morning review. The [December 19–20 daily entry](https://jimwentworth.github.io/citl-work-journal/journal/2026-12-20.html) captures the weekend detail. The [December 18 weekly report](https://jimwentworth.github.io/citl-work-journal/journal/2026-12-18.html) is the prior baseline. Additional work was corroborated through accessible project records, dated source history and public pages. There was no new evidence of formal implementation, adoption, or learning impact during this period."
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "entry_kind": "daily",
       "title": "December 19–20, 2026 — Mapping and navigating Jetson 3030",
@@ -539,7 +576,7 @@
       "status": "ongoing",
       "display": "featured",
       "objective": "Develop practical, responsible generative AI fluency for campus audiences through modular learning and applied activities.",
-      "progress": "The certificate has moved through pilot development and feedback review into continued module and badge development. Registered resources include Canvas learning materials, presentations, instructional documents and a participant-feedback analysis. November journal entries document framework-alignment preparation, assessment design and a coordinated module visual identity. Prepared a structured module review plan covering content, Canvas navigation, learning journals and ongoing maintenance.",
+      "progress": "The certificate has moved through pilot development and feedback review into continued module and badge development. Registered resources include Canvas learning materials, presentations, instructional documents and a participant-feedback analysis. November journal entries document framework-alignment preparation, assessment design and a coordinated module visual identity. Prepared a structured module review plan covering content, Canvas navigation, learning journals and ongoing maintenance. Published a new faculty guide to choosing an AI model for teaching on December 21. The resource is available for review and future training use.",
       "next_steps": "Continue refinement of the learning experience and establish an evidence base for participation, completion and application. Proposed actions are not assigned deadlines.",
       "workstreams": [
         {
@@ -564,13 +601,15 @@
         "Refine learning outcomes, knowledge checks and applied activities",
         "Continue module and badge resource development",
         "Review alignment with AI literacy frameworks and library expertise",
-        "Establish a verified enrollment, completion and learning-application evidence baseline"
+        "Establish a verified enrollment, completion and learning-application evidence baseline",
+        "Review the new model-selection guide with faculty for clarity, accessibility and campus data-handling guidance."
       ],
       "key_artifact_ids": [
         "artifact-44c4b568afdef90e",
         "artifact-9f81f6025e95134d",
         "artifact-09ddc315e43245e8",
-        "artifact-notebooklm-20688444-6bc8-49e0-8ee2-a4484f4d2509"
+        "artifact-notebooklm-20688444-6bc8-49e0-8ee2-a4484f4d2509",
+        "artifact-choosing-ai-model-teaching"
       ],
       "milestones": [
         {
@@ -594,7 +633,7 @@
           "status": "Documented"
         }
       ],
-      "snapshot_updated": "2026-12-14",
+      "snapshot_updated": "2026-12-25",
       "dashboard_type": "visual",
       "metric_targets": [
         "Enrollment",
@@ -611,8 +650,8 @@
       "status": "development",
       "display": "standard",
       "objective": "Maintain a searchable, evidence-grounded professional record that captures weekly work, preserves reusable artifacts, tracks project development and supports contextual reporting for leadership.",
-      "progress": "Canonical registry, searchable artifact library, project dashboards, metadata editing and reviewed weekly publication processor are established. Publication processor deployment and automated validation passed. A partial-week discovery rehearsal has identified the need for incremental updates to existing weeks. Published Jetson 3030 as a themed dashboard for exploring journal highlights, project updates and artifact previews. Expanded Jetson 3030 with a Projection Room for The Learning Brain and a twelve-drawer Curiosity Cabinet for artifact discovery.",
-      "next_steps": "Complete the December 11 routine weekly discovery and approved publication test; continue attribution review and implement controlled existing-week update support.",
+      "progress": "Canonical registry, searchable artifact library, project dashboards, metadata editing and reviewed weekly publication processor are established. Publication processor deployment and automated validation passed. A partial-week discovery rehearsal has identified the need for incremental updates to existing weeks. Published Jetson 3030 as a themed dashboard for exploring journal highlights, project updates and artifact previews. Expanded Jetson 3030 with a Projection Room for The Learning Brain and a twelve-drawer Curiosity Cabinet for artifact discovery. The December 19–20 entry documented expanded mapping and navigation; Jetson 3030 migrated to GitHub Pages on December 21 with a documented recovery checkpoint. Extended the Academic Years campus index on December 22.",
+      "next_steps": "Continue artifact attribution review and controlled journal updates; validate the migrated dashboard’s key media and navigation paths.",
       "workstreams": [
         {
           "title": "Central registry and generated site",
@@ -644,7 +683,8 @@
         "Backfill historical work after the operational workflow is stable"
       ],
       "key_artifact_ids": [
-        "artifact-jetson-3030"
+        "artifact-jetson-3030",
+        "artifact-academic-years-campus-index"
       ],
       "milestones": [
         {
@@ -676,9 +716,14 @@
           "date": "2027-01",
           "title": "Routine operational use",
           "status": "Planned"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "Jetson 3030 GitHub Pages migration and recovery checkpoint",
+          "status": "Documented"
         }
       ],
-      "snapshot_updated": "2026-12-17",
+      "snapshot_updated": "2026-12-25",
       "dashboard_type": "visual",
       "registry_monitor": true,
       "metric_targets": [
@@ -902,7 +947,8 @@
       "next_actions": [
         "Walk through the adopt, adapt and create pathways with sample institutional contexts.",
         "Prepare Canvas exports for the four core modules and guidance for other learning management systems.",
-        "Use feedback from the January AAC&U session to inform the spring rollout."
+        "Use feedback from the January AAC&U session to inform the spring rollout.",
+        "Select a bounded toolkit example for external feedback at AAC&U, aligned with credible Summer AI Studio evidence."
       ],
       "key_artifact_ids": [
         "artifact-ai-fluency-toolkit-aacu-20261206",
@@ -914,7 +960,7 @@
         "artifact-toolkit-reuse-guide",
         "artifact-ai-fluency-toolkit-sitemap-20261207"
       ],
-      "snapshot_updated": "2026-12-11"
+      "snapshot_updated": "2026-12-25"
     },
     {
       "id": "olli-spring-2027",
@@ -1114,11 +1160,12 @@
       "status": "ongoing",
       "display": "standard",
       "objective": "Develop concise, practical guides to generative AI tools and workflows.",
-      "progress": "The registry includes 15 Quick Tips artifact records, including the collection page. The journal documents an image-to-JSON example.",
+      "progress": "The registry includes 16 Quick Tips artifact records, including the collection page. The journal documents an image-to-JSON example. The December 21 faculty model-selection guide adds practical starting guidance.",
       "next_steps": "Maintain the collection and document new tips as they are developed.",
       "key_artifact_ids": [
         "artifact-4799069f0bfe89df",
-        "artifact-9494a5649b4ac786"
+        "artifact-9494a5649b4ac786",
+        "artifact-choosing-ai-model-teaching"
       ],
       "milestones": [
         {
@@ -1127,7 +1174,7 @@
           "status": "Documented"
         }
       ],
-      "snapshot_updated": "2026-12-05",
+      "snapshot_updated": "2026-12-25",
       "thumbnail": "../thumbnails/4799069f0bfe89df.jpg",
       "dashboard_type": "visual",
       "workstreams": [
@@ -1859,6 +1906,42 @@
       "summary": "Grouped earlier design work from Parkland, CU Denver and Southern Illinois University. Developed previews for the Card Reader and Tape Edit Suite alongside the Darkroom, Portrait Gallery and Type Room. Continued exploring how a campus map could connect the collections.",
       "artifact_ids": [
         "artifact-jetson-3030"
+      ]
+    },
+    {
+      "id": "2026-12-25-faculty-model-guide",
+      "date": "2026-12-21",
+      "journal_date": "2026-12-25",
+      "section": "Faculty model selection guide",
+      "project_id": "ai-fluency",
+      "classification_status": "confirmed",
+      "summary": "Developed and published an Illinois-branded faculty guide to model labels and comparing AI tools against teaching tasks, data guidance, accuracy, accessibility, time and cost. Faculty feedback and adoption remain to be assessed.",
+      "artifact_ids": [
+        "artifact-choosing-ai-model-teaching"
+      ]
+    },
+    {
+      "id": "2026-12-25-jetson-migration",
+      "date": "2026-12-21",
+      "journal_date": "2026-12-25",
+      "section": "Jetson archive migration",
+      "project_id": "professional-journal",
+      "classification_status": "confirmed",
+      "summary": "Moved Jetson 3030 to GitHub Pages with a documented original-media recovery procedure, retaining the previous site as a checkpoint. Full migrated media and navigation verification remain open.",
+      "artifact_ids": [
+        "artifact-jetson-3030"
+      ]
+    },
+    {
+      "id": "2026-12-25-academic-campus-index",
+      "date": "2026-12-22",
+      "journal_date": "2026-12-25",
+      "section": "Academic Years campus index",
+      "project_id": "professional-journal",
+      "classification_status": "confirmed",
+      "summary": "Extended the Academic Years campus index and teaching-history previews as an exploratory way to organize educational design and archival work.",
+      "artifact_ids": [
+        "artifact-academic-years-campus-index"
       ]
     }
   ],
@@ -18530,10 +18613,10 @@
     {
       "id": "artifact-jetson-3030",
       "title": "Jetson 3030 Dashboard",
-      "description": "An interactive flight-themed view of the journal with themed dashboards, artifact browsing and a guided highlights route.",
+      "description": "An interactive flight-themed view of the journal with themed dashboards, artifact browsing and a guided highlights route. The GitHub Pages edition became the current publishing destination on December 21; the original ChatGPT site remains a historical checkpoint.",
       "type": "Website",
-      "source_platform": "ChatGPT Sites",
-      "destination": "https://jetson-3030-jw26.jimwentworth.chatgpt.site/",
+      "source_platform": "GitHub Pages",
+      "destination": "https://jimwentworth.github.io/CommingledBits/",
       "url": "../artifacts/index.html#artifact-jetson-3030",
       "date": "2026-12-15",
       "year": "2026",
@@ -18548,11 +18631,17 @@
       "pin_order": 0,
       "thumbnail": "../thumbnails/jetson-3030-dashboard.jpg",
       "thumbnail_status": "Source preview",
-      "search_text": "Jetson 3030 Dashboard · An interactive flight-themed view of the journal with themed dashboards, artifact browsing and a guided highlights route.",
+      "search_text": "Jetson 3030 Dashboard · An interactive flight-themed view of the journal with themed dashboards, artifact browsing and a guided highlights route. · CommingledBits · GitHub Pages · historical ChatGPT Site checkpoint",
       "attribution_status": "verified",
-      "attribution_evidence": "User-led production with independently verified public destination.",
+      "attribution_evidence": "User-led production; initial public site and migrated GitHub Pages destination verified. Original date and registration preserved.",
       "contribution": "Design, production and publication",
-      "access_status": "Approved public-safe link"
+      "access_status": "Approved public-safe link",
+      "source_links": [
+        {
+          "title": "Original Jetson 3030 site — retained December 2026 checkpoint",
+          "url": "https://jetson-3030-jw26.jimwentworth.chatgpt.site/"
+        }
+      ]
     },
     {
       "id": "artifact-learning-with-ai-debate",
@@ -18657,6 +18746,61 @@
       "thumbnail": "../thumbnails/data-center-impacts-guide.jpg",
       "thumbnail_status": "Verified source preview",
       "search_text": "Environmental Impacts of Data Centers — Visual Guide · Interactive visual guide based on Andrew Rehn’s talk on AI data centers, with explorations of facility scale, cooling trade-offs, grid and ratepayer impacts, and policy safeguards. · AI instructional resources · Website"
+    },
+    {
+      "id": "artifact-choosing-ai-model-teaching",
+      "title": "Choosing an AI model for teaching",
+      "description": "Illinois faculty guide to model labels, selecting an approved tool for a teaching task, and comparing quality, accessibility, time and cost using a small trial.",
+      "type": "Website",
+      "date": "2026-12-21",
+      "date_basis": "December 21 source commit and documented development; exact creation time not established.",
+      "year": "2026",
+      "projects": [
+        "ai-fluency",
+        "quick-tips"
+      ],
+      "collection": "AI instructional resources",
+      "destination": "https://jimwentworth.github.io/CITL/choosing-an-ai-model.html",
+      "source_platform": "GitHub Pages",
+      "registered_at": "2026-12-26T11:11:24Z",
+      "registered_date": "2026-12-26",
+      "attribution_status": "verified",
+      "attribution_evidence": "Public deliverable in the user-owned project; source history and rendered page verified.",
+      "contribution": "Design, development and publication",
+      "access_status": "Approved public-safe link",
+      "url": "../artifacts/index.html#artifact-choosing-ai-model-teaching",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/dec25-choosing-ai-model.jpg",
+      "thumbnail_status": "Verified source preview",
+      "search_text": "Choosing an AI model for teaching · Illinois faculty guide to model labels, selecting an approved tool for a teaching task, and comparing quality, accessibility, time and cost using a small trial. · AI instructional resources · Website"
+    },
+    {
+      "id": "artifact-academic-years-campus-index",
+      "title": "Academic Years — Campus Index",
+      "description": "Illustrated, navigable index of academic institutions and professional teaching history, a prototype for organizing an educational design portfolio.",
+      "type": "Website",
+      "date": "2026-12-22",
+      "date_basis": "December 22 source history and documented public campus-index update; historical materials retain their own dates.",
+      "year": "2026",
+      "projects": [
+        "professional-journal"
+      ],
+      "collection": "Experimental and prototype resources",
+      "destination": "https://jimwentworth.github.io/CommingledBits/campuses.html",
+      "source_platform": "GitHub Pages",
+      "registered_at": "2026-12-26T11:11:24Z",
+      "registered_date": "2026-12-26",
+      "attribution_status": "verified",
+      "attribution_evidence": "Public deliverable in the user-owned project; source history and rendered page verified.",
+      "contribution": "Design, development and publication",
+      "access_status": "Approved public-safe link",
+      "url": "../artifacts/index.html#artifact-academic-years-campus-index",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/dec25-academic-campus-index.jpg",
+      "thumbnail_status": "Verified source preview",
+      "search_text": "Academic Years — Campus Index · Illustrated, navigable index of academic institutions and professional teaching history, a prototype for organizing an educational design portfolio. · Experimental and prototype resources · Website"
     }
   ],
   "metrics": [

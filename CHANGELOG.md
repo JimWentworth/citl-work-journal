@@ -1,5 +1,11 @@
 # Change log
 
+## 2026-12-25 — Approved weekly synthesis and two artifact registrations (released December 26)
+
+Added the approved December 18–25 synthesis, Markdown, annual retrospective and project updates. Registered two separate public artifacts with source previews (faculty model-selection guide and Academic Years campus index); updated the existing Jetson record to the new publishing destination while retaining its original checkpoint, date, ID and registration timestamp. Reused the Toolkit landing-page preview. Week and daily activity records stay separate. The two new records retain December 21 and 22 source-date bases and actual December 26 registration timestamps.
+
+Registry validation passed (820 artifacts, 13 projects, 65 activities, 14 weeks; zero integrity warnings/errors), eight metadata tests, nine weekly-review tests, JavaScript checks, and fresh staged build passed. Verified the exact approved narrative, six distinct links, four preview references and annual archive link in both generated journal routes. Added a CI browser gate for latest approved weekly headings, links, native keyboard-operated details and preview loading. Local browser execution was unavailable (Chromium absent, browser could not connect to local stage, installer download blocked); CI performs browser validation before deployment. Full Jetson media and navigation validation remains open. Rollback baseline: `42f9f14`.
+
 ## 2026-12-20 — Jetson 3030 weekend entry
 
 Documented the map, passport, interactive scenes and Academic Years prototypes. Reused the existing dashboard artifact. Registry checks, Python tests and staged build passed. Individual Jetson scene interactions were not retested. Rollback baseline is commit `2d2d3179`.
