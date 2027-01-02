@@ -2,6 +2,53 @@
   "schema_version": 1,
   "weeks": [
     {
+      "date": "2027-01-01",
+      "title": "December 25, 2026 – January 1, 2027",
+      "overview": "The holiday week’s most significant verified development was the December 26 reconciliation of the CITL work journal with its public artifact-discovery interface. The approved December 25 review is now live, and the subsequent archive refresh recovered missing public records while applying a more selective review process. The January focus is to turn existing AI fluency resources into tested, reusable faculty-development examples and prepare for AAC&U; no new instructional implementation or evidence of learning impact was confirmed this week.",
+      "next_steps": "- Confirm the January 15 Toolkit MVP scope, choose the conference example and determine what evidence of usefulness the team will collect at AAC&U.\n\n- Decide whether to proceed with the overdue AI in Practice issues after an editorial, accessibility and destination check. Repair the artifact link or provide a public-ready alternative where necessary.\n\n- Review the model-selection guide and agree on the next evidence-based Certificate/Studio improvement. Reserve time for testing the actual faculty-facing work rather than adding material solely to increase the artifact count.",
+      "publication_sections": [
+        {
+          "heading": "Executive summary",
+          "markdown": "The holiday week’s most significant verified development was the December 26 reconciliation of the CITL work journal with its public artifact-discovery interface. The approved December 25 review is now live, and the subsequent archive refresh recovered missing public records while applying a more selective review process. The January focus is to turn existing AI fluency resources into tested, reusable faculty-development examples and prepare for AAC&U; no new instructional implementation or evidence of learning impact was confirmed this week."
+        },
+        {
+          "heading": "Key projects",
+          "markdown": "- **Journal and artifact discovery — completed workflow milestone.** The approved December 25 journal and follow-up were published on December 26. The archive interface was then reconciled with the public registry so previously approved records missing from its indexes became discoverable. Uncertain items are held separately rather than blocking unrelated verified changes. The next step is to test the interface as a discovery tool with its intended audience, rather than treating the size of the archive as evidence of use. [December 25 journal](https://jimwentworth.github.io/citl-work-journal/journal/2026-12-25.html) · [Artifact library](https://jimwentworth.github.io/citl-work-journal/artifacts/index.html) · [Jetson 3030](https://jimwentworth.github.io/CommingledBits/)\n\n- **AI in Practice — editorial readiness, not a new release.** Two prepared issues are reachable at their direct page addresses, including the December 31 issue on metacognition and self-regulated learning. The homepage still labels them upcoming and identifies December 10 as the latest issue. Resolve that discrepancy and check the activity and media destinations before announcing either issue. [AI in Practice](https://jimwentworth.github.io/ai-in-practice/index.html) · [The Reflective Brain](https://jimwentworth.github.io/ai-in-practice/posts/reflective-brain.html) · [Building AI fluency, one concept at a time](https://jimwentworth.github.io/ai-in-practice/posts/ai-concepts-for-faculty.html)\n\n- **AI Fluency Toolkit / AAC&U — January readiness.** The existing development preview and example-led approach are the starting point for the January 15 MVP target. No new toolkit release was verified within the holiday interval. Identify one bounded faculty-development package that can be tried, adapted and evaluated by conference participants, then validate the download, instructions and accessibility before promotion. [AI Fluency Toolkit](https://jimwentworth.github.io/AI-Fluency-Toolkit/)\n\n- **AI Fluency Certificate and Summer AI Studio — continuity.** The faculty model-selection guide from the preceding review is now registered and discoverable; its development is not counted again. Use the Studio evaluation evidence and instructor feedback to prioritize fluency module improvements, with a clear distinction between participation, completion and educational impact. No new evaluation results or OLLI course delivery were confirmed in the interval. [Choosing an AI model for teaching](https://jimwentworth.github.io/CITL/choosing-an-ai-model.html)",
+          "artifact_ids": [
+            "artifact-jetson-3030",
+            "artifact-practice-reflective-brain",
+            "artifact-ai-fluency-toolkit-aacu-20261206"
+          ]
+        },
+        {
+          "heading": "New discoveries",
+          "markdown": "- **A registry total is not a discovery metric.** A cross-index reconciliation recovered public records that were present in the journal but absent from the exploratory interface. Each index needs an independent completeness check and visibility review; a count alone does not demonstrate usability or adoption.\n\n- **A dated article is not necessarily a published issue.** The two direct AI in Practice pages load, but their scheduled status in the homepage is inconsistent with the calendar. Release readiness needs checks of the navigation, featured status and usable teaching resources, not only an HTTP response.",
+          "artifact_ids": [
+            "artifact-practice-ai-concepts-for-faculty"
+          ]
+        },
+        {
+          "heading": "Priorities and decisions",
+          "markdown": "- Confirm the January 15 Toolkit MVP scope, choose the conference example and determine what evidence of usefulness the team will collect at AAC&U.\n\n- Decide whether to proceed with the overdue AI in Practice issues after an editorial, accessibility and destination check. Repair the artifact link or provide a public-ready alternative where necessary.\n\n- Review the model-selection guide and agree on the next evidence-based Certificate/Studio improvement. Reserve time for testing the actual faculty-facing work rather than adding material solely to increase the artifact count.",
+          "artifact_ids": [
+            "artifact-choosing-ai-model-teaching"
+          ]
+        },
+        {
+          "heading": "Source coverage",
+          "markdown": "Reviewed the previously approved [December 25 report](https://jimwentworth.github.io/citl-work-journal/journal/2026-12-25.html), published [2026 archive](https://jimwentworth.github.io/citl-work-journal/archive/2026.html), public registry, accessible project records, saved work and connected sources through Friday morning. No additional dated daily journal post was found; missing daily posts are not treated as missing work. The holiday interval had limited confirmed new professional activity. Historical evidence and the separate personal archive work are not counted as CITL accomplishments."
+        },
+        {
+          "heading": "Personal AI experiments",
+          "markdown": "The following three personal projects are documented separately from CITL work. They are self-directed AI experiments, not institutional deliverables or evidence of adoption.\n\n- **A Life in Media (December 27–30).** Developed a new web presentation of a career and creative-work archive, with linked galleries, recovered historical media and timeline navigation. This extends an earlier timeline. [A Life in Media](https://jimwentworth.github.io/CommingledBits/life-in-media/)\n\n- **Family history website (started December 30).** Began a separate private digital archive and website for family history.\n\n- **Historical property research (December 28).** Began researching the history and original builder of a property, gathering historical records and maps. The builder remains unresolved.",
+          "artifact_ids": [
+            "artifact-a-life-in-media-web-archive"
+          ]
+        }
+      ],
+      "render_mode": "canonical"
+    },
+    {
       "date": "2026-12-25",
       "title": "December 18 – December 25, 2026",
       "overview": "The holiday week produced one new, practical faculty-facing AI resource and continued work on the infrastructure that makes our teaching and learning artifacts discoverable and reusable. The new model-selection guide gives instructors a way to compare AI tools against real teaching tasks. The Jetson archive now has a reproducible GitHub publishing and recovery workflow. January priorities remain the AI Fluency Toolkit, evidence from Summer AI Studio, and testing resources with their intended audiences.",
@@ -659,7 +706,7 @@
       "status": "development",
       "display": "standard",
       "objective": "Maintain a searchable, evidence-grounded professional record that captures weekly work, preserves reusable artifacts, tracks project development and supports contextual reporting for leadership.",
-      "progress": "Canonical registry, searchable artifact library, project dashboards, metadata editing and reviewed weekly publication processor are established. Publication processor deployment and automated validation passed. A partial-week discovery rehearsal has identified the need for incremental updates to existing weeks. Published Jetson 3030 as a themed dashboard for exploring journal highlights, project updates and artifact previews. Expanded Jetson 3030 with a Projection Room for The Learning Brain and a twelve-drawer Curiosity Cabinet for artifact discovery. The December 19–20 entry documented expanded mapping and navigation; Jetson 3030 migrated to GitHub Pages on December 21 with a documented recovery checkpoint. Extended the Academic Years campus index on December 22.",
+      "progress": "Canonical registry, searchable artifact library, project dashboards, metadata editing and reviewed weekly publication processor are established. Publication processor deployment and automated validation passed. A partial-week discovery rehearsal has identified the need for incremental updates to existing weeks. Published Jetson 3030 as a themed dashboard for exploring journal highlights, project updates and artifact previews. Expanded Jetson 3030 with a Projection Room for The Learning Brain and a twelve-drawer Curiosity Cabinet for artifact discovery. The December 19–20 entry documented expanded mapping and navigation; Jetson 3030 migrated to GitHub Pages on December 21 with a documented recovery checkpoint. Extended the Academic Years campus index on December 22. On December 26, reconciled the public registry with Jetson’s separate discovery indexes and isolated uncertain items while preserving unrelated verified updates.",
       "next_steps": "Continue artifact attribution review and controlled journal updates; validate the migrated dashboard’s key media and navigation paths.",
       "workstreams": [
         {
@@ -732,7 +779,7 @@
           "status": "Documented"
         }
       ],
-      "snapshot_updated": "2026-12-25",
+      "snapshot_updated": "2027-01-01",
       "dashboard_type": "visual",
       "registry_monitor": true,
       "metric_targets": [
@@ -1083,8 +1130,8 @@
       "category": "AI fluency and literacy",
       "status": "ongoing",
       "objective": "Maintain an independent weekly field guide to AI in education that helps educators explore experimental teaching resources, understand how they were built, and adapt them for their own practice.",
-      "progress": "The blog has a public home, archive and editorial schedule. Four issues dated November 19 through December 10, 2026, are published in the source site schedule, and three upcoming issues are prepared for December 17, 24 and 31. Recent work refined explanations, thumbnails, visual identity and conventions for linking to interactive examples.",
-      "next_steps": "Maintain the Thursday editorial cadence, develop future issues and accompanying interactive artifacts, test accessibility and links, and explore privacy-conscious readership analytics.",
+      "progress": "The blog has a public home, archive and editorial schedule. Four issues dated November 19 through December 10, 2026, are published in the source site schedule, and three upcoming issues are prepared for December 17, 24 and 31. Recent work refined explanations, thumbnails, visual identity and conventions for linking to interactive examples. The January 1 review found that the December 24 and 31 article pages were reachable, but the homepage still identified December 10 as the latest issue. A new issue release was not confirmed.",
+      "next_steps": "Maintain the Thursday editorial cadence, develop future issues and accompanying interactive artifacts, test accessibility and links, and explore privacy-conscious readership analytics. Reconcile the overdue issue status and verify actual activity/media access before promoting the prepared articles.",
       "display": "standard",
       "dashboard_type": "visual",
       "thumbnail": "../thumbnails/dec11-practice-home.jpg",
@@ -1154,7 +1201,7 @@
         "artifact-practice-ai-concepts-for-faculty",
         "artifact-practice-reflective-brain"
       ],
-      "snapshot_updated": "2026-12-12",
+      "snapshot_updated": "2027-01-01",
       "metric_targets": [
         "Published issues",
         "Prepared upcoming issues",
@@ -1952,6 +1999,19 @@
       "artifact_ids": [
         "artifact-academic-years-campus-index"
       ]
+    },
+    {
+      "id": "2027-01-01-jetson-cross-index-reconciliation",
+      "date": "2026-12-26",
+      "section": "Journal and archive cross-index reconciliation",
+      "project_id": "professional-journal",
+      "summary": "Reconciled Jetson 3030 with the public journal registry, recovering previously approved records absent from independent discovery indexes and isolating uncertain items. Published and verified the reconciled archive refresh.",
+      "outcome": "Improved completeness of discovery indexes; audience usability and learning impact remain unmeasured.",
+      "artifact_ids": [
+        "artifact-jetson-3030"
+      ],
+      "journal_date": "2027-01-01",
+      "classification_status": "confirmed"
     }
   ],
   "artifacts": [
@@ -18897,6 +18957,35 @@
         "Personal AI experiment",
         "Approved public link"
       ]
+    },
+    {
+      "id": "artifact-a-life-in-media-web-archive",
+      "title": "A Life in Media — Web Archive",
+      "description": "Personal media archive with linked galleries, recovered creative work and timeline navigation, extending the earlier interactive chronology.",
+      "type": "Website",
+      "date": "2026-12-27",
+      "date_basis": "December 27 documented landing-page development and public source history; the interactive timeline and recovered works have separate dates.",
+      "projects": [],
+      "collection": "Personal AI experiments",
+      "destination": "https://jimwentworth.github.io/CommingledBits/life-in-media/",
+      "source_platform": "GitHub Pages",
+      "registered_at": "2027-01-02T12:33:59Z",
+      "registered_date": "2027-01-02",
+      "attribution_status": "verified",
+      "attribution_evidence": "User-owned published website; December 27 source history and public landing page verified.",
+      "contribution": "Personal exploratory archive design and development",
+      "access_status": "Approved public-safe link",
+      "tags": [
+        "Personal AI experiment",
+        "Approved public link"
+      ],
+      "year": "2026",
+      "url": "../artifacts/index.html#artifact-a-life-in-media-web-archive",
+      "display": "standard",
+      "pin_order": 0,
+      "thumbnail": "../thumbnails/jan01-life-in-media-web-archive.jpg",
+      "thumbnail_status": "Custom title-card preview (illustrative)",
+      "search_text": "A Life in Media — Web Archive · Personal media archive with linked galleries, recovered creative work and timeline navigation, extending the earlier interactive chronology. · Personal AI experiments · Website"
     }
   ],
   "metrics": [
